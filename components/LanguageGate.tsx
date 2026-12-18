@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
+import { Logo } from "@/components/Logo";
+import { LanguageFlag } from "@/components/LanguageFlag";
 import { locales, type Locale } from "@/config/site";
 import { content, getLocalizedPath } from "@/content";
 
@@ -131,6 +133,14 @@ export function LanguageGate() {
           }
         }}
       >
+        <div className="language-gate__brand">
+          <Logo
+            variant="dark"
+            size="sm"
+            className="language-gate__logo"
+            ariaLabel="Kanzlei Keles"
+          />
+        </div>
         <span className="language-gate__eyebrow">{languageCopy.eyebrow}</span>
         <span className="language-gate__rule" aria-hidden="true" />
         <h1 id="language-gate-title">{languageCopy.title}</h1>
@@ -149,6 +159,7 @@ export function LanguageGate() {
               onClick={() => chooseLanguage(locale)}
               autoFocus={ready && locale === currentLocale}
             >
+              <LanguageFlag locale={locale} className="language-gate__flag" />
               <span className="language-gate__name">
                 {content[locale].languageName}
               </span>
