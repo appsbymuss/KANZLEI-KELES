@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { locales, type Locale } from "@/config/site";
 import { content, getLocalizedPath } from "@/content";
 
@@ -35,7 +35,6 @@ const copy: Record<
 
 export function LanguageGate() {
   const pathname = usePathname() ?? "/de/";
-  const router = useRouter();
   const [open, setOpen] = useState(true);
   const [ready, setReady] = useState(false);
 
@@ -57,12 +56,20 @@ export function LanguageGate() {
   }, [pathname]);
 
   useEffect(() => {
+    let savedLocale: string | null = null;
     try {
-      const savedLocale = window.localStorage.getItem(STORAGE_KEY);
-      setOpen(pathname === "/" || !locales.includes(savedLocale as Locale));
+      savedLocale = window.localStorage.getItem(STORAGE_KEY);
     } catch {
-      setOpen(true);
+      // Fall back to the tab's session storage on browsers that block local storage.
     }
+    if (!savedLocale) {
+      try {
+        savedLocale = window.sessionStorage.getItem(STORAGE_KEY);
+      } catch {
+        // The visitor can still choose a language for this page view.
+      }
+    }
+    setOpen(pathname === "/" || !locales.includes(savedLocale as Locale));
     setReady(true);
   }, [pathname]);
 
@@ -79,21 +86,25 @@ export function LanguageGate() {
 
   const languageCopy = copy[currentLocale];
 
-  function chooseLanguage(locale: Locale) {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, locale);
-    } catch {
-      // The visitor can still continue if browser storage is unavailable.
-    }
-
-    const href = isSliderLab
+  function languageHref(locale: Locale) {
+    return isSliderLab
       ? `/${locale}/slider-lab/`
       : getLocalizedPath(
           locale,
           targetPageKey in content[locale].routes ? targetPageKey : "home",
         );
-    setOpen(false);
-    if (href !== pathname) router.push(href);
+  }
+
+  function chooseLanguage(locale: Locale) {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, locale);
+    } catch {
+      try {
+        window.sessionStorage.setItem(STORAGE_KEY, locale);
+      } catch {
+        // Native navigation still works if storage is unavailable.
+      }
+    }
   }
 
   return (
@@ -107,9 +118,10 @@ export function LanguageGate() {
         dir={currentLocale === "ar" ? "rtl" : "ltr"}
         onKeyDown={(event) => {
           if (event.key !== "Tab") return;
-          const buttons = event.currentTarget.querySelectorAll("button");
-          const first = buttons.item(0);
-          const last = buttons.item(buttons.length - 1);
+          const options =
+            event.currentTarget.querySelectorAll<HTMLAnchorElement>("a[href]");
+          const first = options.item(0);
+          const last = options.item(options.length - 1);
           if (event.shiftKey && document.activeElement === first) {
             event.preventDefault();
             last.focus();
@@ -128,9 +140,9 @@ export function LanguageGate() {
           aria-label={content[currentLocale].ui.languageSwitcher}
         >
           {locales.map((locale) => (
-            <button
+            <a
               key={locale}
-              type="button"
+              href={languageHref(locale)}
               className="language-gate__option"
               lang={locale}
               dir={locale === "ar" ? "rtl" : "ltr"}
@@ -143,7 +155,7 @@ export function LanguageGate() {
               <span className="language-gate__code" aria-hidden="true">
                 {locale.toUpperCase()}
               </span>
-            </button>
+            </a>
           ))}
         </div>
         <span className="language-gate__footnote">
