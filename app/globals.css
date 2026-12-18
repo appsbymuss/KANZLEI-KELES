@@ -226,11 +226,6 @@
     block-size: auto;
     opacity: 1;
   }
-  .legal-toc {
-    position: sticky;
-    inset-block-start: 6rem;
-  }
-
   /* Rechtsgebiete service carousel */
   .service-slider__watermark {
     color: rgb(15 32 55 / 4%);
