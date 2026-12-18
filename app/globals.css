@@ -620,6 +620,13 @@
   display: none;
 }
 
+.mobile-menu-scroll {
+  min-height: 0;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+}
+
 /* First-visit language choice */
 .language-gate {
   position: fixed;
