@@ -1,0 +1,711 @@
+{
+  "locale": "de",
+  "languageName": "Deutsch",
+  "nav": {
+    "home": "Startseite",
+    "about": "Über mich",
+    "fees": "Kosten und Honorar",
+    "contact": "Kontakt",
+    "downloads": "Downloads",
+    "appointment": "Termin vereinbaren",
+    "services": "Rechtsgebiete",
+    "languages": "Sprachen",
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "cookies": "Cookie-Einstellungen",
+    "convenience": "Diese Übersetzung dient der Orientierung; maßgeblich ist die deutsche Fassung."
+  },
+  "routes": {
+    "home": "",
+    "about": "ueber-mich",
+    "fees": "kosten-honorar",
+    "contact": "kontakt",
+    "downloads": "downloads",
+    "imprint": "impressum",
+    "privacy": "datenschutz",
+    "cookies": "cookie-einstellungen",
+    "vcard": "visitenkarte",
+    "services": "rechtsgebiete",
+    "auslaenderrecht": "auslaenderrecht",
+    "verkehrsrecht": "verkehrsrecht",
+    "arbeitsrecht": "arbeitsrecht",
+    "familienrecht": "familienrecht-scheidung",
+    "mietrecht": "mietrecht",
+    "strafrecht": "strafrecht",
+    "languages": "sprachen",
+    "designSystem": "design-system",
+    "motionLab": "motion-lab",
+    "sliderLab": "slider-lab"
+  },
+  "ui": {
+    "homeIntro": "Unsere Kanzlei mit Sitz in Augsburg betreut Mandantinnen und Mandanten in ganz Deutschland. Dank digitaler Kommunikationsmöglichkeiten können wir Sie unabhängig von Ihrem Wohnort umfassend beraten und vertreten. Beratungsgespräche finden nach vorheriger Terminvereinbarung telefonisch oder per Videokonferenz statt. Der Austausch von Unterlagen erfolgt bequem auf digitalem oder postalischem Wege.",
+    "aboutTeaser": "Persönliche, transparente und verständliche Beratung auf Augenhöhe – bundesweit und in vier Sprachen.",
+    "language": "Sprachen",
+    "contactCta": "Nehmen Sie Kontakt auf",
+    "formTitle": "Kontaktanfrage",
+    "noSensitive": "Bitte übermitteln Sie über dieses Formular keine vertraulichen Unterlagen oder besonders sensiblen Daten. Die Kontaktaufnahme begründet noch kein Mandatsverhältnis.",
+    "consentTitle": "Ihre Datenschutzeinstellungen",
+    "consentText": "Wir verwenden ausschließlich notwendige Funktionen. Mit Ihrer Einwilligung laden wir Google Analytics zur Reichweitenmessung. Sie können Ihre Auswahl jederzeit ändern.",
+    "accept": "Akzeptieren",
+    "reject": "Ablehnen",
+    "settings": "Einstellungen",
+    "save": "Auswahl speichern",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "email": "E-Mail-Adresse",
+    "phone": "Telefon (optional)",
+    "area": "Rechtsgebiet",
+    "subject": "Betreff",
+    "message": "Ihre Nachricht",
+    "preferredLanguage": "Bevorzugte Sprache",
+    "privacyConsent": "Ich habe die Datenschutzerklärung zur Kenntnis genommen und willige in die Verarbeitung meiner Angaben zur Bearbeitung der Anfrage ein.",
+    "send": "Anfrage senden",
+    "success": "Vielen Dank. Ihre Anfrage wurde übermittelt.",
+    "error": "Die Anfrage konnte nicht gesendet werden. Bitte nutzen Sie E-Mail oder Telefon.",
+    "allServices": "Unsere Rechtsgebiete",
+    "appointmentIntro": "Beratung nach Terminvereinbarung telefonisch oder per Videokonferenz.",
+    "stepperTitle": "So läuft die Begleitung ab",
+    "skipLink": "Zum Inhalt springen",
+    "mainNavigation": "Hauptnavigation",
+    "languageSwitcher": "Sprache auswählen",
+    "lawyerLabel": "Rechtsanwältin Huriye Keles",
+    "professionalTitle": "Rechtsanwältin",
+    "countryName": "Deutschland",
+    "openingHoursTodo": "[TODO: Mandantin muss Öffnungszeiten mitteilen]",
+    "menuLabel": "Menü",
+    "legalLinks": "Rechtliche Informationen",
+    "quickContact": "Schnellkontakt",
+    "analyticsDisabled": "Google Analytics ist derzeit deaktiviert. Es werden keine nicht notwendigen Analysefunktionen geladen.",
+    "sliderPrevious": "Vorherige Rechtsgebiete",
+    "sliderNext": "Nächste Rechtsgebiete",
+    "readMore": "Mehr erfahren",
+    "faqHeading": "Häufige Fragen",
+    "faqDraft": "Die Antworten sind redaktionelle Entwürfe und vor Veröffentlichung anwaltlich zu prüfen.",
+    "downloadPdf": "PDF-Platzhalter herunterladen",
+    "downloadVcard": "vCard herunterladen",
+    "analyticsLabel": "Google Analytics 4 (Reichweitenmessung)",
+    "notFoundHeading": "Diese Seite wurde nicht gefunden.",
+    "notFoundBody": "Die gewünschte Seite ist möglicherweise nicht mehr verfügbar.",
+    "call": "Anrufen",
+    "websiteField": "Dieses Feld leer lassen",
+    "homeLocation": "Augsburg · Deutschlandweit",
+    "slideRole": "Karussell-Folie",
+    "carouselRole": "Karussell",
+    "hero": {
+      "carouselLabel": "Kanzlei Keles – Hero-Slideshow",
+      "slideLabel": "Folie",
+      "ofLabel": "von",
+      "controlsLabel": "Slideshow-Steuerung",
+      "prevLabel": "Vorherige Folie",
+      "nextLabel": "Nächste Folie",
+      "playLabel": "Autoplay starten",
+      "pauseLabel": "Autoplay pausieren",
+      "progressLabel": "Slideshow-Fortschritt",
+      "progressAriaLabel": "Folie-Fortschritt",
+      "reducedMotionLabel": "Autoplay deaktiviert",
+      "alt1": "Rechtsanwältin Huriye Keles im Büro in Augsburg",
+      "alt2": "Kanzlei Keles Augsburg – modernes Besprechungszimmer",
+      "alt3": "Rechtsberatung per Videokonferenz – digital und bundesweit",
+      "alt4": "Gesprächssituation – vertrauensvolle Beratung auf Augenhöhe",
+      "alt5": "Kanzlei Keles – Eingangssituation Landwehrstraße 26, Augsburg",
+      "caption1": "Persönlich. Kompetent. In Augsburg zu Hause.",
+      "caption2": "Raum für Ihre rechtlichen Anliegen.",
+      "caption3": "Digital beraten – bundesweit vertreten.",
+      "caption4": "Vertrauen beginnt im Gespräch.",
+      "caption5": "Ihre Kanzlei in der Landwehrstraße 26.",
+      "label": "Willkommen bei Kanzlei Keles",
+      "prev": "Vorherige Folie",
+      "next": "Nächste Folie",
+      "pause": "Automatische Wiedergabe anhalten",
+      "play": "Automatische Wiedergabe starten",
+      "goTo": "Zu Folie {n}",
+      "status": "Folie {current} von {total}",
+      "call": "Jetzt anrufen",
+      "slides": {
+        "kanzlei": {
+          "eyebrow": "Rechtsanwältin · Augsburg",
+          "title": "Klarheit in <em>schwierigen</em> Fragen.",
+          "text": "Persönliche, verständliche Rechtsberatung, bundesweit per Telefon und Video.",
+          "cta": "Kanzlei kennenlernen"
+        },
+        "ausland": {
+          "eyebrow": "Ausländerrecht",
+          "title": "Der Weg nach <em>Deutschland</em>, rechtlich begleitet.",
+          "text": "Fachkräfteverfahren nach § 81a AufenthG, Studium und Aufenthaltsrecht.",
+          "cta": "Ausländerrecht ansehen"
+        },
+        "arbeit": {
+          "eyebrow": "Arbeitsrecht",
+          "title": "Ihre Rechte im <em>Arbeitsverhältnis</em>.",
+          "text": "Kündigung, Abrechnung, offene Lohnansprüche: Wir prüfen Ihren Fall sorgfältig.",
+          "cta": "Arbeitsrecht ansehen"
+        },
+        "familie": {
+          "eyebrow": "Familienrecht",
+          "title": "Wenn das Leben eine <em>Neuordnung</em> braucht.",
+          "text": "Trennung, Scheidung und Familienfragen, einfühlsam und klar begleitet.",
+          "cta": "Familienrecht ansehen"
+        },
+        "kontakt": {
+          "eyebrow": "Erstkontakt",
+          "title": "Sprechen wir <em>darüber</em>.",
+          "text": "Vereinbaren Sie einen Termin, telefonisch oder per Video.",
+          "cta": "Termin vereinbaren"
+        }
+      }
+    },
+    "Services": {
+      "eyebrow": "RECHTSGEBIETE",
+      "title": "Unsere <em>Rechtsgebiete</em>",
+      "intro": "Wir beraten und vertreten Sie in den folgenden Rechtsgebieten – persönlich, digital und bundesweit nach Terminvereinbarung.",
+      "prev": "Vorherige Rechtsgebiete",
+      "next": "Nächste Rechtsgebiete",
+      "page": "Seite {n} von {total}",
+      "goTo": "Zu Seite {n}",
+      "all": "Alle Rechtsgebiete",
+      "items": {
+        "auslaenderrecht": {
+          "title": "Ausländerrecht",
+          "description": "Fachkräfteverfahren nach § 81a AufenthG, Studium und Aufenthaltsrecht.",
+          "topics": ["Fachkräfteverfahren", "Studienvisum", "Aufenthaltstitel"],
+          "cta": "Mehr erfahren"
+        },
+        "verkehrsrecht": {
+          "title": "Verkehrsrecht",
+          "description": "Beratung und Vertretung bei Bußgeld, Unfall und Verkehrsverstößen.",
+          "topics": ["Bußgeld", "Unfall", "Fahrerlaubnis"],
+          "cta": "Mehr erfahren"
+        },
+        "arbeitsrecht": {
+          "title": "Arbeitsrecht",
+          "description": "Kündigung, Abrechnung und offene Lohnansprüche sorgfältig geprüft.",
+          "topics": ["Kündigung", "Lohnansprüche", "Abrechnung"],
+          "cta": "Mehr erfahren"
+        },
+        "familienrecht": {
+          "title": "Familienrecht und Scheidung",
+          "description": "Trennung, Scheidung und Familienfragen – einfühlsam und klar begleitet.",
+          "topics": ["Scheidung", "Unterhalt", "Sorgerecht"],
+          "cta": "Mehr erfahren"
+        },
+        "mietrecht": {
+          "title": "Mietrecht",
+          "description": "Rechtsberatung für Mieter und Vermieter rund um das Mietverhältnis.",
+          "topics": ["Mietvertrag", "Nebenkosten", "Kündigung"],
+          "cta": "Mehr erfahren"
+        },
+        "strafrecht": {
+          "title": "Strafrecht",
+          "description": "Verteidigung und Beratung in Strafverfahren.",
+          "topics": ["Ermittlungsverfahren", "Verteidigung"],
+          "cta": "Mehr erfahren"
+        }
+      },
+      "carousel": "Karussell"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Rechtsanwältin Huriye Keles in Augsburg | Beratung bundesweit",
+      "description": "Persönliche Rechtsberatung in Ausländerrecht, Verkehrsrecht, Arbeitsrecht, Familienrecht, Mietrecht und Strafrecht. Kanzlei Keles, Augsburg und bundesweit.",
+      "heading": "Persönliche Beratung – flexibel und bundesweit",
+      "intro": "Rechtsberatung mit Sitz in Augsburg – persönlich, digital und bundesweit.",
+      "items": [
+        {
+          "title": "Über mich",
+          "text": "Mein juristischer Werdegang führte mich über die Friedrich-Alexander-Universität Erlangen-Nürnberg und die Universität Augsburg ins Referendariat in Augsburg. Heute berate und vertrete ich Mandantinnen und Mandanten bundesweit."
+        }
+      ],
+      "faqs": []
+    },
+    "about": {
+      "title": "Über mich | Rechtsanwältin Huriye Keles",
+      "description": "Lernen Sie Rechtsanwältin Huriye Keles und ihre Arbeitsweise kennen.",
+      "heading": "Über mich",
+      "intro": "Mein juristischer Werdegang begann mit dem Studium der Rechtswissenschaften an der Friedrich-Alexander-Universität Erlangen-Nürnberg, das ich an der Universität Augsburg fortführte und erfolgreich abschloss. Anschließend absolvierte ich mein juristisches Referendariat in Augsburg. Während meiner Wahlstation bei einem international tätigen Unternehmen in Hannover gewann ich wertvolle Einblicke in die unternehmensjuristische Praxis. Nach meiner Zulassung zur Rechtsanwaltschaft sammelte ich zunächst Berufserfahrung in einer Anwaltskanzlei, bevor ich meine eigene Kanzlei gründete. Heute berate und vertrete ich Mandantinnen und Mandanten bundesweit – sowohl außergerichtlich als auch gerichtlich. Für mich bedeutet anwaltliche Tätigkeit mehr als die reine Anwendung des Rechts. Jedes Mandat bringt individuelle Herausforderungen mit sich. Besonderen Wert lege ich auf eine vertrauensvolle Zusammenarbeit, eine transparente Kommunikation und eine verständliche Beratung auf Augenhöhe.",
+      "items": [],
+      "faqs": []
+    },
+    "fees": {
+      "title": "Kosten und Honorar | Kanzlei Keles Augsburg",
+      "description": "Informationen zu RVG, Vergütungsvereinbarung, Rechtsschutzversicherung und Beratungshilfe.",
+      "heading": "Kosten und Honorar",
+      "intro": "Transparenz ist für uns ein wichtiger Bestandteil einer vertrauensvollen Zusammenarbeit. Die Kosten der anwaltlichen Tätigkeit richten sich nach dem Rechtsanwaltsvergütungsgesetz (RVG) oder einer individuellen Vergütungsvereinbarung. Vor der Mandatserteilung informieren wir Sie über die voraussichtlichen Kosten und besprechen mit Ihnen die Möglichkeiten der Finanzierung. Sofern eine Rechtsschutzversicherung besteht, prüfen wir gerne die Möglichkeiten einer Kostenübernahme. Auch hinsichtlich der Voraussetzungen für Beratungs- und Prozesskostenhilfe beraten wir Sie gerne.",
+      "items": [],
+      "faqs": []
+    },
+    "contact": {
+      "title": "Kontakt | Rechtsanwältin Huriye Keles Augsburg",
+      "description": "Kontaktieren Sie die Kanzlei Keles in Augsburg. Telefonische und digitale Beratung nach Terminvereinbarung.",
+      "heading": "Kontakt",
+      "intro": "Beratungsgespräche finden nach vorheriger Terminvereinbarung telefonisch oder per Videokonferenz statt. Unterlagen können digital oder postalisch ausgetauscht werden.",
+      "items": [],
+      "faqs": []
+    },
+    "downloads": {
+      "title": "Downloads | Kanzlei Keles",
+      "description": "Vollmacht für das beschleunigte Fachkräfteverfahren und digitale Visitenkarte der Kanzlei Keles.",
+      "heading": "Downloads",
+      "intro": "Hier finden Sie ausgewählte Dokumente zum Herunterladen.",
+      "items": [
+        {
+          "title": "Vollmachten beschleunigtes Fachkräfteverfahren",
+          "text": "PDF-Platzhalter – vor Veröffentlichung durch die Kanzlei mit dem finalen Formular zu ersetzen."
+        },
+        {
+          "title": "Online-Visitenkarte",
+          "text": "Kontaktdaten der Kanzlei als vCard-Datei herunterladen."
+        }
+      ],
+      "faqs": []
+    },
+    "imprint": {
+      "title": "Impressum | Kanzlei Keles",
+      "description": "Gesetzliche Anbieterkennzeichnung der Kanzlei Keles, Rechtsanwältin Huriye Keles, Augsburg.",
+      "heading": "Impressum",
+      "intro": "Angaben gemäß § 5 DDG",
+      "items": [
+        {
+          "title": "Betreiberin der Webseite",
+          "text": "Rechtsanwältin Huriye Keles\nLandwehrstraße 26\n86165 Augsburg\n\nVertreten durch:\nHuriye Keles\n\nKontakt\nTelefon: +49 1525 4673186\nE-Mail-Adresse: kanzleikeles@gmail.com"
+        },
+        {
+          "title": "Zuständige Berufskammer/Aufsichtsbehörde",
+          "text": "Rechtsanwaltskammer für den Oberlandesbezirk München\nTal 33\n80331 München\nTelefon: (089) 53 29 44-0\nTelefax: (089) 53 29 44-28\nE-Mail: info(at)rak-m.de"
+        },
+        {
+          "title": "Berufshaftpflichtversicherung",
+          "text": "Zurich Insurance Europe AG\nPlatz der Einheit 2\n60327 Frankfurt am Main\n\nDer Versicherungsschutz genügt mindestens den Anforderungen des § 51 BRAO"
+        },
+        {
+          "title": "Umsatzsteuer-Identifikationsnummer",
+          "text": "[TODO: Mandantin muss angeben oder bestätigen, dass keine USt-IdNr. vorliegt]"
+        },
+        {
+          "title": "Berufsbezeichnung",
+          "text": "Die Betreiberin dieser Website führt die gesetzliche Berufsbezeichnung „Rechtsanwältin“. Diese Berufsbezeichnung wurde in der Bundesrepublik Deutschland verliehen."
+        },
+        {
+          "title": "Berufsrechtliche Regelungen",
+          "text": "Es gelten die für Anwälte maßgeblichen berufsrechtlichen Regelungen:\n• die Bundesrechtsanwaltsordnung (BRAO)\n• die Berufsordnung der Rechtsanwälte (BORA)\n• die Standesregeln der Rechtsanwälte der Europäischen Gemeinschaft\n• die Fachanwaltsordnung (FAO)\n• das Rechtsanwaltsvergütungsgesetz (RVG)\n\nDie Texte dieser Regelungen können Sie auf der Homepage der Bundesrechtsanwaltskammer unter der Rubrik “Berufsrecht\" einsehen: www.brak.de."
+        },
+        {
+          "title": "Online-Streitschlichtung",
+          "text": "Bei Streitigkeiten zwischen Rechtsanwälten und ihren Auftraggebern besteht auf Antrag die Möglichkeit der außergerichtlichen Streitschlichtung bei der regionalen Rechtsanwaltskammer (gemäß § 73 Abs. 2 Nr. 3 i.V.m. § 73 Abs. 5 BRAO) oder bei der Schlichtungsstelle der Rechtsanwaltschaft (§ 191f. BRAO) bei der Bundesrechtsanwaltskammer, im Internet zu finden über die Webseite der Bundesrechtsanwaltskammer (www.brak.de) in der Rubrik „Schlichtungsstelle der Rechtsanwaltschaft“, E-Mail: schlichtungsstelle@s-d-r.org"
+        },
+        {
+          "title": "Haftung für Inhalte",
+          "text": "Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen."
+        },
+        {
+          "title": "Haftung für Links",
+          "text": "Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen."
+        },
+        {
+          "title": "Urheberrecht",
+          "text": "Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. Soweit Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir diese Inhalte umgehend entfernen."
+        }
+      ],
+      "faqs": []
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung | Kanzlei Keles",
+      "description": "Informationen zur Verarbeitung personenbezogener Daten durch die Kanzlei Keles.",
+      "heading": "Datenschutzerklärung",
+      "intro": "ENTWURF – vor Veröffentlichung durch die Rechtsanwältin zu bestätigen. Hosting-Anbieter: [Hosting-Anbieter: noch zu ergänzen]. Server-Logfile-Speicherdauer: [Speicherdauer: noch zu ergänzen]. Im geprüften Build sind EmailJS und Google Analytics 4 nicht konfiguriert; das Kontaktformular bietet den E-Mail-Fallback. Angaben zu einer späteren Aktivierung sind Vorschläge und durch die Rechtsanwältin zu bestätigen.",
+      "items": [
+        {
+          "title": "Verantwortliche Stelle",
+          "text": "Verantwortlich im Sinne der Datenschutz-Grundverordnung ist Rechtsanwältin Huriye Keles, Kanzlei Keles, Landwehrstraße 26, 86165 Augsburg, Deutschland. Telefon: +49 1525 4673186 · E-Mail: kanzleikeles@gmail.com."
+        },
+        {
+          "title": "Hosting und Server-Logfiles",
+          "text": "Der tatsächliche Hosting-Anbieter steht noch nicht fest. Beim Seitenaufruf verarbeitet der Host technisch erforderliche Zugriffsdaten, insbesondere IP-Adresse, Datum/Uhrzeit, aufgerufene Dateien, Browser, Betriebssystem, Referrer und HTTP-Statuscode, zur Bereitstellung und Sicherheit. Anbieter und Anschrift: [Hosting-Anbieter: noch zu ergänzen]. Logfile-Löschung: [Speicherdauer: noch zu ergänzen]. Rechtsgrundlage und Auftragsverarbeitung sind vor Veröffentlichung anhand des tatsächlich eingesetzten Hosts anwaltlich zu bestätigen."
+        },
+        {
+          "title": "Kontaktaufnahme und Kontaktformular",
+          "text": "Bei Kontakt per E-Mail, Telefon oder Post verarbeiten wir Ihre mitgeteilten Kontaktdaten und den Inhalt zur Bearbeitung der Anfrage; freiwillig übermittelte Unterlagen können besondere Kategorien personenbezogener Daten enthalten. Die Kontaktaufnahme begründet kein Mandat. Das Website-Formular verarbeitet Name, E-Mail, optional Telefonnummer, Rechtsgebiet, Betreff, Nachricht, bevorzugte Sprache und die Bestätigung des Datenschutzhinweises. Im geprüften Build sind keine EmailJS-Zugangswerte konfiguriert; ein Versand über das Formular findet daher nicht statt. Bei späterer Aktivierung wäre EmailJS ein möglicher Auftragsverarbeiter; Vertrag, Zugriffe, Datenflüsse, eine mögliche US-Übermittlung sowie deren Grundlage und Garantien müssen vorab anwaltlich geprüft werden. Rechtsgrundlage als Entwurf: Art. 6 Abs. 1 lit. b DSGVO bei Mandatsanbahnung, sonst Art. 6 Abs. 1 lit. f DSGVO; besondere Kategorien nur nach den Voraussetzungen des Art. 9 DSGVO. Bitte keine vertraulichen Unterlagen übermitteln."
+        },
+        {
+          "title": "WhatsApp",
+          "text": "Der externe WhatsApp-Link übermittelt beim bloßen Seitenaufruf keine Daten. Erst beim Anklicken wird WhatsApp Ireland Limited, Merrion Road, Dublin 4, Irland, aufgerufen. Drittlandverarbeitung kann nicht ausgeschlossen werden. Bitte keine vertraulichen Unterlagen oder besonders sensiblen Daten senden."
+        },
+        {
+          "title": "Cookies, Einwilligung und Google Analytics 4",
+          "text": "Im aktuellen Build ist Google Analytics 4 deaktiviert; es wird keine GA-Mess-ID geladen und es werden keine Analyse-Cookies gesetzt. Eine künftige Aktivierung ist nur nach vorheriger Einwilligung vorgesehen. Die bisherige Datenschutzfassung nennt § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO als mögliche Rechtsgrundlagen; dies ist vor Aktivierung anwaltlich zu prüfen. Eine Übermittlung an Google LLC in den USA kann abhängig von der Konfiguration nicht ausgeschlossen werden. Übermittlungsgrundlage und Garantien: [durch die Rechtsanwältin zu bestätigen]. Datenaufbewahrung: [Speicherdauer: noch zu ergänzen]."
+        },
+        {
+          "title": "Einwilligungsverwaltung",
+          "text": "Einwilligungsverwaltung: Weil analytics.enabled derzeit false ist, sind Banner, Einstellungsdialog und Analytics-Skript vollständig deaktiviert. Die Website speichert derzeit keine Analytics-Einwilligung. Bei einer späteren Aktivierung soll die Auswahl (Einwilligung/Ablehnung und Zeitpunkt) im localStorage des Browsers unter „kanzlei-keles-consent-v1“ gespeichert und über die Cookie-Einstellungen änder- oder widerrufbar sein; es wird dabei kein Cookie gesetzt und keine serverseitige Einwilligungsakte geführt. Vor einer Aktivierung sind Anbieter, technische Umsetzung, Nachweisführung und Aufbewahrungsdauer anwaltlich zu prüfen: [Details und Speicherdauer zu bestätigen]. Das Kontaktformular speichert nach erfolgreichem Versand zusätzlich einen Zeitstempel für eine einfache 30-Sekunden-Browser-Drosselung; serverseitig wirkt diese nicht."
+        },
+        {
+          "title": "Empfänger und Drittlandübermittlungen",
+          "text": "Mögliche Empfänger sind Hosting- und IT-Dienstleister, E-Mail- und Kommunikationsanbieter, technische Website-Dienste, Analyseanbieter (nur nach Einwilligung) sowie Behörden bei gesetzlicher Verpflichtung. Auftragsverarbeiter müssen nach Art. 28 DSGVO eingebunden werden. Drittlandübermittlungen dürfen nur nach Art. 44 ff. DSGVO erfolgen, etwa auf Grundlage eines Angemessenheitsbeschlusses oder geeigneter Garantien. Die konkrete Grundlage für jeden tatsächlich eingesetzten Dienst ist zu ergänzen: [Drittlandgrundlage und Garantien prüfen]. Im aktuellen Build sind EmailJS und GA4 nicht konfiguriert."
+        },
+        {
+          "title": "Anwaltliche Verschwiegenheit",
+          "text": "Es gelten insbesondere § 43a Abs. 2 BRAO, § 2 BORA, § 203 StGB und bei externen Dienstleistern § 43e BRAO. Die Übermittlung anwaltlicher Anfragen über einen Drittland-Formulardienst wie EmailJS wirft besondere Verschwiegenheits- und Geheimnisschutzfragen auf. Vor Einsatz sind Mandantengeheimnisse, Dienstleisterzugriff, Vertraulichkeitsverpflichtungen und § 43e BRAO zu prüfen. EU-gehostetes Formular/E-Mail oder direkte, verschlüsselte Übermittlung sollte als Alternative geprüft werden."
+        },
+        {
+          "title": "Rechte, Speicherdauer und Aufsicht",
+          "text": "Sie haben nach Maßgabe der DSGVO Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch, Widerruf sowie Beschwerde. Daten werden zweckgebunden gespeichert; konkrete Fristen: [Speicherdauer: noch zu ergänzen]. Zuständige Aufsicht: Bayerisches Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, https://www.lda.bayern.de."
+        },
+        {
+          "title": "Weitere Hinweise",
+          "text": "Die Website verwendet TLS-Verschlüsselung. Es findet keine automatisierte Entscheidungsfindung nach Art. 22 DSGVO statt. Stand: November 2026. Abweichungen zwischen diesem Entwurf und der tatsächlich eingerichteten Website sind vor Veröffentlichung zu korrigieren; insbesondere Hosting, E-Mail, EmailJS, Analytics, Consent und Aufbewahrungsfristen."
+        }
+      ],
+      "faqs": []
+    },
+    "cookies": {
+      "title": "Cookie-Einstellungen | Kanzlei Keles",
+      "description": "Google-Analytics-Einwilligung jederzeit ändern oder widerrufen.",
+      "heading": "Cookie-Einstellungen",
+      "intro": "Notwendige Funktionen sind immer aktiv. Analyse wird nur nach Ihrer Einwilligung geladen.",
+      "items": [],
+      "faqs": []
+    },
+    "vcard": {
+      "title": "Online-Visitenkarte | Kanzlei Keles",
+      "description": "Kontaktdaten der Rechtsanwältin Huriye Keles als vCard herunterladen.",
+      "heading": "Online-Visitenkarte",
+      "intro": "Laden Sie die Kontaktdaten der Kanzlei auf Ihr Gerät.",
+      "items": [],
+      "faqs": []
+    },
+    "services": {
+      "title": "Rechtsgebiete | Kanzlei Keles Augsburg",
+      "description": "Überblick über die Rechtsgebiete der Kanzlei Keles in Augsburg und bundesweit.",
+      "heading": "Unsere Rechtsgebiete",
+      "intro": "Wir beraten und vertreten Sie in den folgenden Rechtsgebieten – persönlich, digital und bundesweit nach Terminvereinbarung.",
+      "items": [],
+      "faqs": []
+    },
+    "languages": {
+      "title": "Sprachen | Kanzlei Keles Augsburg",
+      "description": "Beratung auf Deutsch, Englisch, Türkisch und Arabisch in Augsburg und bundesweit.",
+      "heading": "Sprachen",
+      "intro": "Beratung auf Deutsch, Englisch, Türkisch und Arabisch.",
+      "items": [],
+      "faqs": []
+    },
+    "designSystem": {
+      "title": "Design-System | Kanzlei Keles",
+      "description": "Interne Designsystem-Vorschau der Kanzlei Keles.",
+      "heading": "Design-System",
+      "intro": "Interne Designsystem-Vorschau der Kanzlei Keles.",
+      "items": [],
+      "faqs": []
+    },
+    "motionLab": {
+      "title": "Motion-Labor | Kanzlei Keles",
+      "description": "Interne Vorschau der dezenten Bewegungs- und Interaktionsmuster.",
+      "heading": "Motion-Labor",
+      "intro": "Interne Vorschau der dezenten Bewegungs- und Interaktionsmuster.",
+      "items": [],
+      "faqs": []
+    }
+  },
+  "services": [
+    {
+      "id": "auslaenderrecht",
+      "title": "Ausländerrecht",
+      "summary": "Aufenthalt, Visa, Einbürgerung und Asyl – mit Beratung in vier Sprachen.",
+      "slug": "auslaenderrecht",
+      "intro": "Das Ausländerrecht unterliegt ständigen gesetzlichen Änderungen und ist von umfangreicher Rechtsprechung geprägt. Eine frühzeitige rechtliche Beratung kann entscheidend sein, um Ihre Rechte effektiv durchzusetzen und aufenthaltsrechtliche Nachteile zu vermeiden. Wir begleiten Sie in allen Fragen des Ausländerrechts und setzen Ihre Interessen außergerichtlich sowie gerichtlich durch.",
+      "subservices": [
+        {
+          "title": "Aufenthaltserlaubnis",
+          "text": "Beratung und Vertretung bei Erteilung, Verlängerung und Änderung von Aufenthaltstiteln.",
+          "anchor": "aufenthaltserlaubnis"
+        },
+        {
+          "title": "Asylrecht",
+          "text": "Vertretung im Asylverfahren sowie bei Klagen gegen Entscheidungen des BAMF.",
+          "anchor": "asylrecht"
+        },
+        {
+          "title": "Einbürgerung",
+          "text": "Unterstützung im Einbürgerungsverfahren bis zum Erwerb der deutschen Staatsangehörigkeit.",
+          "anchor": "einbuergerung"
+        },
+        {
+          "title": "Visa",
+          "text": "Unterstützung bei Visumverfahren, insbesondere Familiennachzug, Arbeits-, Ausbildungs- und Studienvisa.",
+          "anchor": "visa"
+        },
+        {
+          "title": "Beschleunigtes Fachkräfteverfahren nach § 81a AufenthG",
+          "text": "Für Arbeitgeber, Fachkräfte und Auszubildende: Unterlagen vorbereiten, Kontakt mit der zuständigen Behörde und Verfahrenskorrespondenz, Anerkennung der Qualifikation, Beschäftigungszustimmung sowie Vorbereitung des Visumantrags. Bewerberinnen und Bewerber mit konkretem Angebot können sich ebenfalls melden; das Vorgehen wird mit dem künftigen Arbeitgeber abgestimmt.",
+          "anchor": "fachkraefteverfahren"
+        },
+        {
+          "title": "Studium und Studienvisum",
+          "text": "Orientierung zu Studienweg, Hochschule oder Studienkolleg, Bewerbungen, Finanzierungsnachweis und Visumsunterlagen. Bei einer Verpflichtungserklärung unterstützen wir bei Unterlagen und Behördenkontakt; die verpflichtende Person gibt sie selbst ab. Bei Visumanträgen unterstützen wir bei den Terminschritten nach Vorgaben der Auslandsvertretung.",
+          "anchor": "studium-studienvisum"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Beraten Sie auch bundesweit im Ausländerrecht?",
+          "answer": "Ja. Gespräche finden nach Terminvereinbarung telefonisch oder per Videokonferenz statt; Unterlagen können digital oder postalisch ausgetauscht werden."
+        },
+        {
+          "question": "Was ist das beschleunigte Fachkräfteverfahren nach § 81a AufenthG?",
+          "answer": "Es ist ein Verfahren, mit dem Arbeitgeber die Einreise einer Fachkraft aus einem Drittstaat für eine Beschäftigung in Deutschland beschleunigt begleiten lassen können. Die konkreten Voraussetzungen hängen vom Einzelfall ab."
+        },
+        {
+          "question": "Unterstützen Sie bei Studienvisa und Studienkolleg?",
+          "answer": "Wir beraten zur Orientierung des Studienwegs und unterstützen bei Bewerbungs- und Visumsunterlagen sowie beim Finanzierungsnachweis."
+        }
+      ]
+    },
+    {
+      "id": "verkehrsrecht",
+      "title": "Verkehrsrecht",
+      "summary": "Unfallregulierung, Kaskoschäden und Bußgeldverfahren.",
+      "slug": "verkehrsrecht",
+      "intro": "Wir vertreten Sie bei der Regulierung von Verkehrsunfällen gegenüber der gegnerischen Haftpflichtversicherung sowie Ihrer Voll- oder Teilkaskoversicherung und unterstützen Sie in Bußgeldverfahren.",
+      "subservices": [
+        {
+          "title": "Unfallregulierung",
+          "text": "Durchsetzung Ihrer Ansprüche nach einem Verkehrsunfall, insbesondere Schadensersatz und Schmerzensgeld.",
+          "anchor": "unfallregulierung"
+        },
+        {
+          "title": "Voll- und Teilkaskoschaden",
+          "text": "Unterstützung bei der Durchsetzung Ihrer Ansprüche gegenüber Ihrer Kaskoversicherung.",
+          "anchor": "kaskoschaden"
+        },
+        {
+          "title": "Bußgeldverfahren",
+          "text": "Vertretung in Bußgeldverfahren, insbesondere bei drohendem Fahrverbot oder Punkten in Flensburg.",
+          "anchor": "bussgeldverfahren"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Wann sollte ich nach einem Unfall anwaltlichen Rat einholen?",
+          "answer": "Eine frühzeitige Prüfung kann helfen, Ansprüche und Fristen im Blick zu behalten. Bewahren Sie Belege auf und lassen Sie sich zum weiteren Vorgehen beraten."
+        },
+        {
+          "question": "Können Sie gegen einen Bußgeldbescheid vorgehen?",
+          "answer": "Wir prüfen den Bescheid und beraten zu den möglichen nächsten Schritten. Fristen sind zu beachten."
+        },
+        {
+          "question": "Vertreten Sie auch bei Kaskoschäden?",
+          "answer": "Ja, wir unterstützen bei Ansprüchen aus Voll- und Teilkaskoversicherungen."
+        }
+      ]
+    },
+    {
+      "id": "arbeitsrecht",
+      "title": "Arbeitsrecht",
+      "summary": "Beratung für Arbeitnehmer und Arbeitgeber bei arbeitsrechtlichen Fragen.",
+      "slug": "arbeitsrecht",
+      "intro": "Das Arbeitsrecht regelt die Rechte und Pflichten von Arbeitnehmern und Arbeitgebern. Ob Kündigung, Abmahnung oder offene Lohnansprüche – wir unterstützen Arbeitnehmer und Arbeitgeber bei der Durchsetzung ihrer arbeitsrechtlichen Interessen.",
+      "subservices": [
+        {
+          "title": "Kündigung",
+          "text": "Prüfung Ihrer Kündigung und Vertretung im Kündigungsschutzverfahren.",
+          "anchor": "kuendigung"
+        },
+        {
+          "title": "Abmahnung",
+          "text": "Prüfung der Wirksamkeit von Abmahnungen sowie Beratung zu weiteren Handlungsmöglichkeiten.",
+          "anchor": "abmahnung"
+        },
+        {
+          "title": "Aufhebungsvertrag",
+          "text": "Prüfung und Gestaltung von Aufhebungsverträgen unter Berücksichtigung Ihrer Interessen.",
+          "anchor": "aufhebungsvertrag"
+        },
+        {
+          "title": "Arbeitszeugnis",
+          "text": "Prüfung und Durchsetzung eines wohlwollenden qualifizierten Arbeitszeugnisses.",
+          "anchor": "arbeitszeugnis"
+        },
+        {
+          "title": "Lohn- und Gehaltsansprüche",
+          "text": "Durchsetzung offener Vergütungsansprüche einschließlich Überstundenvergütung.",
+          "anchor": "lohn-gehalt"
+        },
+        {
+          "title": "Urlaub und Überstunden",
+          "text": "Beratung und Vertretung bei Arbeitszeit, Überstunden, Urlaubsansprüchen und Freizeitausgleich.",
+          "anchor": "urlaub-ueberstunden"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Welche Frist gilt nach Erhalt einer Kündigung?",
+          "answer": "Für eine Kündigungsschutzklage gilt grundsätzlich eine Dreiwochenfrist ab Zugang der schriftlichen Kündigung. Lassen Sie den Einzelfall unverzüglich prüfen."
+        },
+        {
+          "question": "Prüfen Sie Aufhebungsverträge vor der Unterschrift?",
+          "answer": "Ja. Eine Prüfung vor Unterzeichnung ermöglicht es, Folgen und Gestaltungsmöglichkeiten zu besprechen."
+        },
+        {
+          "question": "Vertreten Sie Arbeitnehmer und Arbeitgeber?",
+          "answer": "Wir unterstützen beide Seiten bei der Wahrnehmung ihrer jeweiligen arbeitsrechtlichen Interessen."
+        }
+      ]
+    },
+    {
+      "id": "familienrecht",
+      "title": "Familienrecht und Scheidung",
+      "summary": "Begleitung bei Trennung, Unterhalt, Sorge- und Vermögensfragen.",
+      "slug": "familienrecht-scheidung",
+      "intro": "Familienrechtliche Auseinandersetzungen sind häufig emotional belastend und erfordern neben juristischer Kompetenz auch eine lösungsorientierte Beratung. Wir begleiten Sie außergerichtlich und gerichtlich bei familienrechtlichen Angelegenheiten.",
+      "subservices": [
+        {
+          "title": "Scheidung",
+          "text": "Begleitung während des Scheidungsverfahrens – von der Trennung über eine außergerichtliche Einigung bis zur gerichtlichen Scheidung.",
+          "anchor": "scheidung"
+        },
+        {
+          "title": "Unterhalt",
+          "text": "Prüfung und Durchsetzung von Kindesunterhalt, Trennungsunterhalt und nachehelichem Unterhalt.",
+          "anchor": "unterhalt"
+        },
+        {
+          "title": "Sorgerecht",
+          "text": "Vertretung in Fragen des Sorgerechts und des Umgangsrechts.",
+          "anchor": "sorgerecht"
+        },
+        {
+          "title": "Zugewinnausgleich",
+          "text": "Beratung und Vertretung bei Vermögensauseinandersetzung und Zugewinnausgleich.",
+          "anchor": "zugewinnausgleich"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kann eine Scheidung online durchgeführt werden?",
+          "answer": "Die Beratung kann telefonisch oder per Video stattfinden. Das gerichtliche Scheidungsverfahren unterliegt gesetzlichen Verfahrensregeln; die konkrete Vorgehensweise besprechen wir individuell."
+        },
+        {
+          "question": "Beraten Sie zu Kindes- und Ehegattenunterhalt?",
+          "answer": "Ja, wir prüfen Fragen zu Kindesunterhalt, Trennungsunterhalt und nachehelichem Unterhalt."
+        },
+        {
+          "question": "Unterstützen Sie bei Sorge- und Umgangsrecht?",
+          "answer": "Ja, wir beraten und vertreten bei Fragen des Sorge- und Umgangsrechts."
+        }
+      ]
+    },
+    {
+      "id": "mietrecht",
+      "title": "Mietrecht",
+      "summary": "Rechte und Pflichten von Mietern und Vermietern verständlich klären.",
+      "slug": "mietrecht",
+      "intro": "Das Mietrecht regelt die Rechte und Pflichten von Mietern und Vermietern. Wir beraten und vertreten Sie außergerichtlich sowie gerichtlich bei wesentlichen mietrechtlichen Fragestellungen.",
+      "subservices": [
+        {
+          "title": "Mietvertrag",
+          "text": "Prüfung, Gestaltung und Durchsetzung von Rechten aus Mietverträgen.",
+          "anchor": "mietvertrag"
+        },
+        {
+          "title": "Mietminderung",
+          "text": "Durchsetzung von Mietminderungsansprüchen bei Mängeln der Mietsache.",
+          "anchor": "mietminderung"
+        },
+        {
+          "title": "Kündigung",
+          "text": "Beratung und Vertretung bei ordentlichen und außerordentlichen Kündigungen von Mietverhältnissen.",
+          "anchor": "kuendigung"
+        },
+        {
+          "title": "Nebenkosten",
+          "text": "Prüfung von Betriebskostenabrechnungen.",
+          "anchor": "nebenkosten"
+        },
+        {
+          "title": "Mietkaution",
+          "text": "Durchsetzung oder Abwehr von Ansprüchen im Zusammenhang mit der Mietkaution.",
+          "anchor": "mietkaution"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Prüfen Sie Betriebskostenabrechnungen?",
+          "answer": "Ja, wir prüfen Betriebskostenabrechnungen und beraten zu den möglichen Handlungsschritten."
+        },
+        {
+          "question": "Darf ich bei Mängeln die Miete mindern?",
+          "answer": "Ob und in welcher Höhe eine Mietminderung in Betracht kommt, hängt von den Umständen ab. Lassen Sie den konkreten Mangel und die Anzeige prüfen."
+        },
+        {
+          "question": "Beraten Sie Mieter und Vermieter?",
+          "answer": "Wir beraten und vertreten zu mietrechtlichen Fragestellungen; die konkrete Mandatsannahme klären wir im Einzelfall."
+        }
+      ]
+    },
+    {
+      "id": "strafrecht",
+      "title": "Strafrecht",
+      "summary": "Verteidigung im Ermittlungsverfahren und vor Gericht.",
+      "slug": "strafrecht",
+      "intro": "Ein strafrechtliches Ermittlungsverfahren kann erhebliche persönliche und berufliche Konsequenzen haben. Eine frühzeitige anwaltliche Beratung ist daher besonders wichtig. Wir verteidigen Sie im Ermittlungs- und Strafverfahren und setzen uns für die Wahrung Ihrer Rechte ein.",
+      "subservices": [
+        {
+          "title": "Strafverteidigung",
+          "text": "Beratung und Verteidigung im Ermittlungsverfahren sowie im gerichtlichen Strafverfahren.",
+          "anchor": "strafverteidigung"
+        },
+        {
+          "title": "Strafbefehl",
+          "text": "Prüfung von Strafbefehlen und Vertretung im Einspruchsverfahren.",
+          "anchor": "strafbefehl"
+        },
+        {
+          "title": "Polizeiliche Vorladung",
+          "text": "Beratung bei polizeilichen Vorladungen sowie Unterstützung im Umgang mit den Ermittlungsbehörden.",
+          "anchor": "polizeiliche-vorladung"
+        },
+        {
+          "title": "Akteneinsicht",
+          "text": "Beantragung der Akteneinsicht, Prüfung der erhobenen Vorwürfe und Entwicklung einer individuellen Verteidigungsstrategie.",
+          "anchor": "akteneinsicht"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Muss ich einer polizeilichen Vorladung folgen?",
+          "answer": "Ob eine Pflicht zum Erscheinen besteht, hängt unter anderem davon ab, wer geladen hat. Holen Sie vor einer Aussage rechtlichen Rat ein."
+        },
+        {
+          "question": "Was sollte ich nach Erhalt eines Strafbefehls tun?",
+          "answer": "Beachten Sie die kurze Einspruchsfrist und lassen Sie den Strafbefehl zeitnah prüfen."
+        },
+        {
+          "question": "Wann ist Akteneinsicht möglich?",
+          "answer": "Die Verteidigung kann im Rahmen der gesetzlichen Voraussetzungen Akteneinsicht beantragen und danach die Vorwürfe bewerten."
+        }
+      ]
+    }
+  ],
+  "studySteps": [
+    {
+      "heading": "Studienweg klären",
+      "text": "Wir prüfen Schulabschluss, Sprachkenntnisse und Studienziel. Danach besprechen wir, ob eine Hochschule, ein Studienkolleg oder ein vorbereitender Sprachkurs passt."
+    },
+    {
+      "heading": "Bewerbungen vorbereiten",
+      "text": "Wir stellen die benötigten Unterlagen zusammen und unterstützen bei Bewerbungen über Hochschulportale oder uni-assist, soweit dies erforderlich ist."
+    },
+    {
+      "heading": "Finanzierung nachweisen",
+      "text": "Wir besprechen den Finanzierungsnachweis, etwa durch ein Sperrkonto oder eine Verpflichtungserklärung, und prüfen die Unterlagen für das konkrete Visumverfahren."
+    },
+    {
+      "heading": "Studienvisum vorbereiten",
+      "text": "Wir prüfen Antrag und Unterlagen und begleiten die Schritte zur Terminvereinbarung nach den Vorgaben der zuständigen Auslandsvertretung."
+    },
+    {
+      "heading": "Einreise planen",
+      "text": "Nach der Visumentscheidung besprechen wir die nächsten organisatorischen Schritte für die Ankunft und den Studienbeginn in Deutschland."
+    }
+  ]
+}

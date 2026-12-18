@@ -1,0 +1,14 @@
+<svg width="640" height="853" viewBox="0 0 640 853" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="853" fill="#0F2037"/>
+  <rect x="160" y="161" width="320" height="280" rx="20" stroke="#9A7D4F" stroke-width="2"/>
+  <path d="M200 201L440 201" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M200 261L440 261" stroke="#9A7D4F" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M200 321L440 321" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <rect x="220" y="361" width="200" height="80" rx="10" stroke="#9A7D4F" stroke-width="2"/>
+  <text x="320" y="415" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#9A7D4F">€</text>
+  <path d="M240 481L400 481" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M360 441L400 481L360 521" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="320" cy="720" rx="80" ry="30" stroke="#9A7D4F" stroke-width="2"/>
+  <path d="M240 720L240 780" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M400 720L400 780" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+</svg>

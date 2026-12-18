@@ -1,0 +1,715 @@
+{
+  "locale": "en",
+  "languageName": "English",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "fees": "Fees",
+    "contact": "Contact",
+    "downloads": "Downloads",
+    "appointment": "Arrange an appointment",
+    "services": "Areas of law",
+    "languages": "Languages",
+    "imprint": "Legal notice",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie settings",
+    "convenience": "This is a convenience translation; the German version is binding."
+  },
+  "routes": {
+    "home": "",
+    "about": "about",
+    "fees": "fees",
+    "contact": "contact",
+    "downloads": "downloads",
+    "imprint": "legal-notice",
+    "privacy": "privacy",
+    "cookies": "cookie-settings",
+    "vcard": "business-card",
+    "services": "areas-of-law",
+    "auslaenderrecht": "immigration-law",
+    "verkehrsrecht": "traffic-law",
+    "arbeitsrecht": "employment-law",
+    "familienrecht": "family-law-divorce",
+    "mietrecht": "tenancy-law",
+    "strafrecht": "criminal-law",
+    "languages": "languages",
+    "designSystem": "design-system",
+    "motionLab": "motion-lab",
+    "sliderLab": "slider-lab"
+  },
+  "ui": {
+    "homeIntro": "Based in Augsburg, our law firm advises and represents clients throughout Germany. Digital communication allows us to assist you regardless of where you live. Consultations take place by telephone or video conference by prior appointment. Documents can be exchanged digitally or by post.",
+    "aboutTeaser": "Personal, transparent and clear legal advice on equal terms—in four languages and throughout Germany.",
+    "language": "Languages",
+    "contactCta": "Get in touch",
+    "formTitle": "Contact enquiry",
+    "noSensitive": "Please do not send confidential documents or particularly sensitive data through this form. Contacting us does not establish a lawyer-client relationship.",
+    "consentTitle": "Your privacy settings",
+    "consentText": "We use only essential functions. With your consent, Google Analytics is loaded to measure audience reach. You can change your choice at any time.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "settings": "Settings",
+    "save": "Save choice",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email address",
+    "phone": "Telephone (optional)",
+    "area": "Area of law",
+    "subject": "Subject",
+    "message": "Your message",
+    "preferredLanguage": "Preferred language",
+    "privacyConsent": "I have read the privacy policy and consent to processing of my details to handle this enquiry.",
+    "send": "Send enquiry",
+    "success": "Thank you. Your enquiry has been sent.",
+    "error": "The enquiry could not be sent. Please contact us by email or telephone.",
+    "allServices": "Our areas of law",
+    "appointmentIntro": "Consultations by telephone or video conference by prior appointment.",
+    "stepperTitle": "How we guide you",
+    "skipLink": "Skip to content",
+    "mainNavigation": "Main navigation",
+    "languageSwitcher": "Choose language",
+    "lawyerLabel": "Attorney-at-law Huriye Keles",
+    "professionalTitle": "Attorney-at-law",
+    "countryName": "Germany",
+    "openingHoursTodo": "[TODO: client to provide opening hours]",
+    "menuLabel": "Menu",
+    "legalLinks": "Legal information",
+    "quickContact": "Quick contact",
+    "analyticsDisabled": "Google Analytics is currently disabled. No non-essential analytics features are loaded.",
+    "sliderPrevious": "Previous areas of law",
+    "sliderNext": "Next areas of law",
+    "readMore": "Learn more",
+    "faqHeading": "Frequently asked questions",
+    "faqDraft": "These answers are editorial drafts and must be reviewed by the lawyer before publication.",
+    "downloadPdf": "Download PDF placeholder",
+    "downloadVcard": "Download vCard",
+    "analyticsLabel": "Google Analytics 4 (audience measurement)",
+    "notFoundHeading": "This page could not be found.",
+    "notFoundBody": "The requested page may no longer be available.",
+    "call": "Call",
+    "websiteField": "Leave this field empty",
+    "homeLocation": "Augsburg · Nationwide",
+    "slideRole": "carousel slide",
+    "carouselRole": "carousel",
+    "hero": {
+      "carouselLabel": "Kanzlei Keles – Hero Slideshow",
+      "slideLabel": "Slide",
+      "ofLabel": "of",
+      "controlsLabel": "Slideshow controls",
+      "prevLabel": "Previous slide",
+      "nextLabel": "Next slide",
+      "playLabel": "Start autoplay",
+      "pauseLabel": "Pause autoplay",
+      "progressLabel": "Slideshow progress",
+      "progressAriaLabel": "Slide progress",
+      "reducedMotionLabel": "Autoplay disabled",
+      "alt1": "Lawyer Huriye Keles in her office in Augsburg",
+      "alt2": "Kanzlei Keles Augsburg – modern conference room",
+      "alt3": "Legal advice via video conference – digital and nationwide",
+      "alt4": "Consultation meeting – trusted advice at eye level",
+      "alt5": "Kanzlei Keles – entrance at Landwehrstraße 26, Augsburg",
+      "caption1": "Personal. Competent. Based in Augsburg.",
+      "caption2": "Space for your legal matters.",
+      "caption3": "Digital advice – nationwide representation.",
+      "caption4": "Trust begins with conversation.",
+      "caption5": "Your law firm at Landwehrstraße 26.",
+      "label": "Welcome to Kanzlei Keles",
+      "prev": "Previous slide",
+      "next": "Next slide",
+      "pause": "Pause automatic slideshow",
+      "play": "Start automatic slideshow",
+      "goTo": "Go to slide {n}",
+      "status": "Slide {current} of {total}",
+      "call": "Call now",
+      "slides": {
+        "kanzlei": {
+          "eyebrow": "Attorney at law · Augsburg",
+          "title": "Clarity in <em>difficult</em> matters.",
+          "text": "Personal, understandable legal advice, nationwide by phone and video.",
+          "cta": "Get to know the firm"
+        },
+        "ausland": {
+          "eyebrow": "Immigration law",
+          "title": "Your path to <em>Germany</em>, legally supported.",
+          "text": "Skilled worker procedure under § 81a AufenthG, studies and residence law.",
+          "cta": "View immigration law"
+        },
+        "arbeit": {
+          "eyebrow": "Employment law",
+          "title": "Your rights at <em>work</em>.",
+          "text": "Dismissal, final pay, outstanding wages: we review your case carefully.",
+          "cta": "View employment law"
+        },
+        "familie": {
+          "eyebrow": "Family law",
+          "title": "When life needs a <em>new order</em>.",
+          "text": "Separation, divorce and family matters, handled with care and clarity.",
+          "cta": "View family law"
+        },
+        "kontakt": {
+          "eyebrow": "First contact",
+          "title": "Let's <em>talk</em>.",
+          "text": "Book an appointment by phone or video.",
+          "cta": "Book an appointment"
+        }
+      }
+    },
+    "Services": {
+      "eyebrow": "AREAS OF LAW",
+      "title": "Our <em>practice</em> areas",
+      "intro": "We advise and represent you in the following areas – personally, digitally and nationwide by appointment.",
+      "prev": "Previous areas of law",
+      "next": "Next areas of law",
+      "page": "Page {n} of {total}",
+      "goTo": "Go to page {n}",
+      "all": "All areas of law",
+      "items": {
+        "auslaenderrecht": {
+          "title": "Immigration law",
+          "description": "Skilled worker procedures under Section 81a of the Residence Act, studies and residence law.",
+          "topics": [
+            "Skilled worker procedure",
+            "Study visa",
+            "Residence permit"
+          ],
+          "cta": "Learn more"
+        },
+        "verkehrsrecht": {
+          "title": "Traffic law",
+          "description": "Advice and representation in fine proceedings, accidents and traffic violations.",
+          "topics": ["Fines", "Accidents", "Driving licence"],
+          "cta": "Learn more"
+        },
+        "arbeitsrecht": {
+          "title": "Employment law",
+          "description": "Careful review of dismissal, pay statements and outstanding wage claims.",
+          "topics": ["Dismissal", "Wage claims", "Pay statements"],
+          "cta": "Learn more"
+        },
+        "familienrecht": {
+          "title": "Family law and divorce",
+          "description": "Clear, empathetic guidance on separation, divorce and family matters.",
+          "topics": ["Divorce", "Maintenance", "Parental responsibility"],
+          "cta": "Learn more"
+        },
+        "mietrecht": {
+          "title": "Tenancy law",
+          "description": "Legal advice for tenants and landlords on tenancy matters.",
+          "topics": ["Tenancy agreements", "Service charges", "Termination"],
+          "cta": "Learn more"
+        },
+        "strafrecht": {
+          "title": "Criminal law",
+          "description": "Advice and defence in criminal proceedings.",
+          "topics": ["Criminal investigations", "Defence"],
+          "cta": "Learn more"
+        }
+      },
+      "carousel": "carousel"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Lawyer Huriye Keles in Augsburg | Nationwide advice",
+      "description": "Legal advice in immigration, traffic, employment, family, tenancy and criminal law. Kanzlei Keles, Augsburg and nationwide.",
+      "heading": "Personal advice – flexible and nationwide",
+      "intro": "Legal advice based in Augsburg, provided personally and digitally throughout Germany.",
+      "items": [
+        {
+          "title": "About me",
+          "text": "I studied law at Friedrich-Alexander University Erlangen-Nuremberg and the University of Augsburg, completed my legal traineeship in Augsburg, and now advise and represent clients throughout Germany."
+        }
+      ],
+      "faqs": []
+    },
+    "about": {
+      "title": "About | Lawyer Huriye Keles",
+      "description": "Meet lawyer Huriye Keles and learn about her approach.",
+      "heading": "About me",
+      "intro": "My legal career began with law studies at Friedrich-Alexander University Erlangen-Nuremberg, which I continued and successfully completed at the University of Augsburg. I then completed my legal traineeship in Augsburg. During an elective placement with an internationally active company in Hanover, I gained valuable insight into in-house legal practice. After admission to the bar, I first gained professional experience at a law firm before founding my own practice. Today I advise and represent clients throughout Germany, both out of court and in court. Legal practice means more to me than simply applying the law. Each matter brings individual challenges. I place particular importance on a relationship of trust, transparent communication and clear advice on equal terms.",
+      "items": [],
+      "faqs": []
+    },
+    "fees": {
+      "title": "Fees | Kanzlei Keles Augsburg",
+      "description": "Information about statutory legal fees, fee agreements, legal expenses insurance and legal aid.",
+      "heading": "Fees and remuneration",
+      "intro": "Transparency is an important part of a relationship of trust. Legal fees are based on the German Lawyers' Remuneration Act (RVG) or an individual fee agreement. Before accepting a matter, we explain the anticipated costs and discuss financing options. If you have legal expenses insurance, we will be glad to review possible cover. We can also advise you on the requirements for legal advice and litigation aid.",
+      "items": [],
+      "faqs": []
+    },
+    "contact": {
+      "title": "Contact | Lawyer Huriye Keles Augsburg",
+      "description": "Contact Kanzlei Keles in Augsburg. Telephone and online consultations by appointment.",
+      "heading": "Contact",
+      "intro": "Consultations are held by telephone or video conference by prior appointment. Documents can be exchanged digitally or by post.",
+      "items": [],
+      "faqs": []
+    },
+    "downloads": {
+      "title": "Downloads | Kanzlei Keles",
+      "description": "Download the power of attorney for the accelerated skilled-worker procedure and the firm's digital business card.",
+      "heading": "Downloads",
+      "intro": "Selected documents are available for download here.",
+      "items": [
+        {
+          "title": "Powers of attorney – accelerated skilled-worker procedure",
+          "text": "PDF placeholder. Replace with the final firm-approved form before publication."
+        },
+        {
+          "title": "Digital business card",
+          "text": "Download the firm's contact details as a vCard file."
+        }
+      ],
+      "faqs": []
+    },
+    "imprint": {
+      "title": "Legal notice | Kanzlei Keles",
+      "description": "Legal provider information for Kanzlei Keles, lawyer Huriye Keles, Augsburg.",
+      "heading": "Legal notice",
+      "intro": "Convenience translation; the German version is binding. Provider information pursuant to § 5 DDG. Operator: lawyer Huriye Keles, Landwehrstraße 26, 86165 Augsburg, Germany. Represented by Huriye Keles. Telephone: +49 1525 4673186. Email: kanzleikeles@gmail.com. Supervisory bar: Munich Bar Association, Tal 33, 80331 Munich, Germany. Professional indemnity: Zurich Insurance Europe AG, Platz der Einheit 2, 60327 Frankfurt am Main, Germany. Professional title: Rechtsanwältin (lawyer), awarded in Germany. Applicable rules include BRAO, BORA, European Community lawyers' professional rules, FAO and RVG; see brak.de. Further liability, dispute resolution and copyright information is set out in the binding German version.",
+      "items": [
+        {
+          "title": "VAT identification number",
+          "text": "[TODO: client to provide or confirm not applicable]"
+        },
+        {
+          "title": "Website operator",
+          "text": "Huriye Keles, Attorney-at-Law\nLandwehrstraße 26\n86165 Augsburg, Germany\n\nRepresented by: Huriye Keles\n\nContact\nPhone: +49 1525 4673186\nEmail: kanzleikeles@gmail.com"
+        },
+        {
+          "title": "Bar association / supervisory authority",
+          "text": "Munich Bar Association for the Higher Regional Court District\nTal 33\n80331 Munich, Germany\nPhone: (089) 53 29 44-0\nFax: (089) 53 29 44-28\nEmail: info(at)rak-m.de"
+        },
+        {
+          "title": "Professional indemnity insurance",
+          "text": "Zurich Insurance Europe AG\nPlatz der Einheit 2\n60327 Frankfurt am Main, Germany\n\nThe insurance cover meets at least the requirements of § 51 BRAO."
+        },
+        {
+          "title": "Professional title",
+          "text": "The operator of this website holds the statutory professional title “Rechtsanwältin” (German attorney-at-law), conferred in the Federal Republic of Germany."
+        },
+        {
+          "title": "Professional regulations",
+          "text": "The professional regulations applicable to lawyers apply:\n• Federal Lawyers’ Act (BRAO)\n• Professional Code for Lawyers (BORA)\n• CCBE Code of Conduct for European Lawyers\n• Specialist Lawyers’ Regulations (FAO)\n• Lawyers’ Remuneration Act (RVG)\n\nThe texts are available on the German Federal Bar Association website, www.brak.de, under “Berufsrecht” (professional law)."
+        },
+        {
+          "title": "Out-of-court dispute resolution",
+          "text": "In disputes between lawyers and their clients, on request, out-of-court dispute resolution may be available through the regional bar association (under § 73(2) no. 3 in conjunction with § 73(5) BRAO) or the Lawyers’ Arbitration Board (§ 191f BRAO) at the German Federal Bar Association. Details are available at www.brak.de under “Schlichtungsstelle der Rechtsanwaltschaft”. Email: schlichtungsstelle@s-d-r.org."
+        },
+        {
+          "title": "Liability for content",
+          "text": "We have prepared the content of our pages with the greatest care. However, we cannot guarantee its accuracy, completeness or currency. As a service provider, we are responsible for our own content on these pages under general law pursuant to § 7(1) DDG. Under §§ 8 to 10 DDG, we are not obliged to monitor transmitted or stored third-party information or investigate circumstances indicating unlawful activity. Obligations to remove or block the use of information under general law remain unaffected. Liability in this respect is possible only from the time we become aware of a specific infringement. Upon becoming aware of infringements, we will remove the relevant content without delay."
+        },
+        {
+          "title": "Liability for links",
+          "text": "Our website contains links to external third-party websites over whose content we have no control. We therefore cannot accept responsibility for that content. The respective provider or operator is responsible for the content of linked pages. The linked pages were checked for possible legal violations when the links were created; no unlawful content was apparent at that time. Ongoing monitoring of linked pages is not reasonable without specific evidence of an infringement. If we become aware of legal violations, we will remove such links without delay."
+        },
+        {
+          "title": "Copyright",
+          "text": "The content and works created by the website operators are subject to German copyright law. Reproduction, adaptation, distribution and any use beyond the limits of copyright law require the written consent of the respective author or creator. Downloads and copies of this website are permitted only for private, non-commercial use. Where content on this website was not created by the operator, third-party copyrights are respected and third-party content is identified as such. If you nevertheless become aware of a copyright infringement, please notify us. Upon becoming aware of infringements, we will remove the relevant content without delay."
+        }
+      ],
+      "faqs": []
+    },
+    "privacy": {
+      "title": "Privacy policy | Kanzlei Keles",
+      "description": "Information about personal-data processing by Kanzlei Keles.",
+      "heading": "Privacy policy",
+      "intro": "DRAFT — to be confirmed by the lawyer before publication. Hosting provider: [Hosting-Anbieter: noch zu ergänzen]. Server-log retention: [Speicherdauer: noch zu ergänzen]. In the reviewed build, EmailJS and Google Analytics 4 are not configured; the contact form provides an email fallback. Any details about later activation are proposals and must be confirmed by the lawyer.",
+      "items": [
+        {
+          "title": "Controller",
+          "text": "The controller for the purposes of the General Data Protection Regulation (GDPR) is Huriye Keles, Attorney-at-Law, Kanzlei Keles, Landwehrstraße 26, 86165 Augsburg, Germany. Phone: +49 1525 4673186 · Email: kanzleikeles@gmail.com."
+        },
+        {
+          "title": "Hosting and access logs",
+          "text": "The actual hosting provider has not yet been selected. When the site is accessed, the host processes technically necessary access data, including IP address, date/time, requested files, browser, operating system, referrer and HTTP status code, to deliver and secure the site. Provider and address: [Hosting-Anbieter: noch zu ergänzen]. Log deletion: [Speicherdauer: noch zu ergänzen]. The legal basis and processor terms must be confirmed by the lawyer for the host actually used."
+        },
+        {
+          "title": "Contact and EmailJS form",
+          "text": "If you contact us by email, telephone or post, we process the contact details and information you provide to handle the enquiry; voluntarily supplied documents may contain special-category data. Contact alone does not create a lawyer-client relationship. The website form processes name, email, optional phone number, area of law, subject, message, preferred language and acknowledgement of the privacy notice. No EmailJS credentials are configured in the reviewed build, so the form does not send messages. If enabled later, EmailJS may act as a processor; its contract, access, data flows, any US transfer and the transfer basis and safeguards must be reviewed by the lawyer first. Draft legal basis: Art. 6(1)(b) GDPR for steps before a mandate and otherwise Art. 6(1)(f); special-category data only under Art. 9 GDPR conditions. Do not send confidential documents."
+        },
+        {
+          "title": "WhatsApp",
+          "text": "No data is sent to WhatsApp merely by viewing the link. Clicking it takes you to WhatsApp Ireland Limited; processing outside the EEA cannot be ruled out. Do not send confidential documents or sensitive data."
+        },
+        {
+          "title": "Consent and Google Analytics 4",
+          "text": "Google Analytics 4 is disabled in the current build: no GA measurement ID is loaded and no analytics cookies are set. Any future activation is intended to occur only after prior consent. The existing privacy draft names § 25(1) TDDDG and Art. 6(1)(a) GDPR as possible legal bases; the lawyer must verify these before activation. Depending on configuration, a transfer to Google LLC in the US cannot be ruled out. Transfer basis and safeguards: [to be confirmed by the lawyer]. Retention: [Speicherdauer: noch zu ergänzen]."
+        },
+        {
+          "title": "Consent management",
+          "text": "Consent management: because analytics.enabled is currently false, the banner, settings dialog and analytics script are all disabled. The site currently stores no analytics-consent choice. If enabled later, the choice (acceptance/rejection and timestamp) is intended to be stored in browser localStorage under “kanzlei-keles-consent-v1” and to be changeable or withdrawable in Cookie Settings; this does not set a cookie or create a server-side consent record. The provider, implementation, evidence and retention period must be reviewed by the lawyer before activation: [details and retention to be confirmed]. After successful form delivery, the form also stores a timestamp for a simple 30-second browser throttle; this is not server-side protection."
+        },
+        {
+          "title": "Recipients and international transfers",
+          "text": "Potential recipients include hosting and IT providers, email and communications providers, technical website services, analytics providers (only after consent) and public authorities where legally required. Processors must be engaged under Art. 28 GDPR. Transfers outside the EEA may take place only under Chapter V GDPR, for example on the basis of an adequacy decision or appropriate safeguards. Add the basis for each service actually used: [review transfer basis and safeguards]. EmailJS and GA4 are not configured in the current build."
+        },
+        {
+          "title": "Professional confidentiality",
+          "text": "The professional duty of confidentiality applies, in particular under § 43a(2) BRAO, § 2 BORA and § 203 StGB; § 43e BRAO is relevant when engaging external service providers. Routing legal enquiries through a third-country form service such as EmailJS raises specific secrecy and confidentiality issues. Before use, review client secrets, provider access, confidentiality commitments and § 43e BRAO. An EU-hosted form/email service or an agreed direct, encrypted channel should be considered as an alternative."
+        },
+        {
+          "title": "Rights and supervisory authority",
+          "text": "Subject to statutory requirements, you may exercise rights of access, rectification, erasure, restriction, portability, objection, withdrawal of consent and complaint. Data is retained for its purpose; exact period: [Speicherdauer: noch zu ergänzen]. Bavarian State Office for Data Protection Supervision (BayLDA), Promenade 18, 91522 Ansbach, Germany."
+        },
+        {
+          "title": "Other disclosures",
+          "text": "The website uses TLS encryption and does not conduct automated decision-making under Art. 22 GDPR. This draft must be reconciled with the actual hosting, email, form, consent, analytics and retention configuration before publication. Status: November 2026."
+        }
+      ],
+      "faqs": []
+    },
+    "cookies": {
+      "title": "Cookie settings | Kanzlei Keles",
+      "description": "Change or withdraw Google Analytics consent at any time.",
+      "heading": "Cookie settings",
+      "intro": "Essential functions are always active. Analytics is loaded only with your consent.",
+      "items": [],
+      "faqs": []
+    },
+    "vcard": {
+      "title": "Digital business card | Kanzlei Keles",
+      "description": "Download contact details for lawyer Huriye Keles as a vCard.",
+      "heading": "Digital business card",
+      "intro": "Download the firm's contact details to your device.",
+      "items": [],
+      "faqs": []
+    },
+    "services": {
+      "title": "Areas of law | Kanzlei Keles",
+      "description": "Overview of the legal services offered by Kanzlei Keles in Augsburg and nationwide.",
+      "heading": "Our areas of law",
+      "intro": "We advise and represent clients in the following areas, by appointment in person, online and throughout Germany.",
+      "items": [],
+      "faqs": []
+    },
+    "languages": {
+      "title": "Languages | Kanzlei Keles Augsburg",
+      "description": "Consultations in German, English, Turkish and Arabic in Augsburg and throughout Germany.",
+      "heading": "Languages",
+      "intro": "Consultations in German, English, Turkish and Arabic.",
+      "items": [],
+      "faqs": []
+    },
+    "designSystem": {
+      "title": "Design system | Kanzlei Keles",
+      "description": "Internal design system preview for Kanzlei Keles.",
+      "heading": "Design system",
+      "intro": "Internal design system preview for Kanzlei Keles.",
+      "items": [],
+      "faqs": []
+    },
+    "motionLab": {
+      "title": "Motion lab | Kanzlei Keles",
+      "description": "Internal preview of subtle motion and interaction patterns.",
+      "heading": "Motion lab",
+      "intro": "Internal preview of subtle motion and interaction patterns.",
+      "items": [],
+      "faqs": []
+    }
+  },
+  "services": [
+    {
+      "id": "auslaenderrecht",
+      "title": "Immigration law",
+      "summary": "Residence, visas, naturalisation and asylum advice in four languages.",
+      "slug": "immigration-law",
+      "intro": "Immigration law is subject to ongoing legislative change and extensive case law. Early legal advice can be important to protect your rights and avoid disadvantages relating to residence status. We advise on immigration matters and represent your interests in and out of court.",
+      "subservices": [
+        {
+          "title": "Residence permits",
+          "text": "Advice and representation on the grant, renewal and amendment of residence permits.",
+          "anchor": "residence-permit"
+        },
+        {
+          "title": "Asylum law",
+          "text": "Representation in asylum proceedings and challenges to decisions by the Federal Office for Migration and Refugees (BAMF).",
+          "anchor": "asylum"
+        },
+        {
+          "title": "Naturalisation",
+          "text": "Support throughout the naturalisation process towards acquiring German citizenship.",
+          "anchor": "naturalisation"
+        },
+        {
+          "title": "Visas",
+          "text": "Support with visa procedures, including family reunification, work, vocational training and study visas.",
+          "anchor": "visas"
+        },
+        {
+          "title": "Accelerated skilled-worker procedure under § 81a AufenthG",
+          "text": "Support for employers, skilled workers and trainees: preparing documents, liaising with the competent authority, qualification recognition, employment approval and preparing the visa application. Candidates with a specific job or training offer may also contact us; next steps are coordinated with the future employer.",
+          "anchor": "skilled-worker"
+        },
+        {
+          "title": "Study and study visas",
+          "text": "Guidance on study pathways, universities or preparatory colleges, applications, proof of funding and visa documents. We can help compile documents for a declaration of commitment; the sponsor submits it personally. Visa appointment steps follow the relevant mission's requirements.",
+          "anchor": "study-visa"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you advise clients throughout Germany?",
+          "answer": "Yes. Consultations are by telephone or video by appointment, and documents can be exchanged digitally or by post."
+        },
+        {
+          "question": "What is the accelerated procedure under § 81a AufenthG?",
+          "answer": "It is a procedure through which employers may coordinate the immigration steps for a skilled worker from a third country. Eligibility depends on the individual case."
+        },
+        {
+          "question": "Can you assist with study visas?",
+          "answer": "We advise on study pathways and support application, funding and visa preparation."
+        }
+      ]
+    },
+    {
+      "id": "verkehrsrecht",
+      "title": "Traffic law",
+      "summary": "Accident claims, comprehensive and third-party fire and theft cover, and fines.",
+      "slug": "traffic-law",
+      "intro": "We represent you in claims arising from road accidents against the other party's liability insurer and your own comprehensive or third-party fire and theft insurer, and assist in fine proceedings.",
+      "subservices": [
+        {
+          "title": "Accident claims",
+          "text": "Pursuing claims after a road accident, including damages and compensation for pain and suffering.",
+          "anchor": "accidents"
+        },
+        {
+          "title": "Insurance damage claims",
+          "text": "Assistance in pursuing claims against your motor insurer.",
+          "anchor": "insurance-claims"
+        },
+        {
+          "title": "Fine proceedings",
+          "text": "Representation in fine proceedings, especially where a driving ban or points may be imposed.",
+          "anchor": "fines"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "When should I seek advice after an accident?",
+          "answer": "Early review can help identify claims and deadlines. Keep relevant records and obtain advice on next steps."
+        },
+        {
+          "question": "Can you challenge a penalty notice?",
+          "answer": "We can review the notice and advise on possible next steps; deadlines apply."
+        },
+        {
+          "question": "Do you handle motor insurance claims?",
+          "answer": "Yes, we assist with claims under comprehensive and third-party fire and theft policies."
+        }
+      ]
+    },
+    {
+      "id": "arbeitsrecht",
+      "title": "Employment law",
+      "summary": "Advice for employees and employers on workplace rights and obligations.",
+      "slug": "employment-law",
+      "intro": "Employment law governs the rights and obligations of employees and employers. Whether the issue is dismissal, a warning or unpaid wages, we assist both employees and employers in pursuing their employment-law interests.",
+      "subservices": [
+        {
+          "title": "Dismissal",
+          "text": "Review of dismissals and representation in unfair-dismissal proceedings.",
+          "anchor": "dismissal"
+        },
+        {
+          "title": "Warning",
+          "text": "Review of warnings and advice on available next steps.",
+          "anchor": "warning"
+        },
+        {
+          "title": "Termination agreement",
+          "text": "Review and preparation of termination agreements with your interests in mind.",
+          "anchor": "termination-agreement"
+        },
+        {
+          "title": "Employment reference",
+          "text": "Review and pursuit of a qualified, fair employment reference.",
+          "anchor": "reference"
+        },
+        {
+          "title": "Pay claims",
+          "text": "Pursuing unpaid remuneration, including overtime pay.",
+          "anchor": "pay"
+        },
+        {
+          "title": "Leave and overtime",
+          "text": "Advice on working time, overtime, leave entitlements and time off in lieu.",
+          "anchor": "leave-overtime"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the deadline after receiving a dismissal?",
+          "answer": "A claim for protection against dismissal generally must be filed within three weeks of receiving written notice. Seek prompt advice on your case."
+        },
+        {
+          "question": "Can you review a termination agreement before signing?",
+          "answer": "Yes. Review before signing allows consequences and options to be discussed."
+        },
+        {
+          "question": "Do you act for employees and employers?",
+          "answer": "We assist both sides in protecting their respective employment-law interests."
+        }
+      ]
+    },
+    {
+      "id": "familienrecht",
+      "title": "Family law and divorce",
+      "summary": "Support with separation, maintenance, parental responsibility and assets.",
+      "slug": "family-law-divorce",
+      "intro": "Family disputes are often emotionally demanding and call for practical advice as well as legal expertise. We support clients in and out of court in family-law matters.",
+      "subservices": [
+        {
+          "title": "Divorce",
+          "text": "Support through divorce, from separation and settlement discussions to court proceedings.",
+          "anchor": "divorce"
+        },
+        {
+          "title": "Maintenance",
+          "text": "Review and pursuit of child, separation and post-marital maintenance claims.",
+          "anchor": "maintenance"
+        },
+        {
+          "title": "Parental responsibility",
+          "text": "Representation on parental responsibility and contact arrangements.",
+          "anchor": "parental-responsibility"
+        },
+        {
+          "title": "Equalisation of accrued gains",
+          "text": "Advice and representation on financial separation and equalisation of accrued gains.",
+          "anchor": "assets"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can advice be provided remotely?",
+          "answer": "Consultations can take place by telephone or video. Court proceedings remain subject to statutory procedural requirements."
+        },
+        {
+          "question": "Do you advise on child and spousal maintenance?",
+          "answer": "Yes, including child, separation and post-marital maintenance."
+        },
+        {
+          "question": "Can you assist with parental responsibility and contact?",
+          "answer": "Yes, we advise and represent clients on parental responsibility and contact matters."
+        }
+      ]
+    },
+    {
+      "id": "mietrecht",
+      "title": "Tenancy law",
+      "summary": "Clear advice on tenants' and landlords' rights and obligations.",
+      "slug": "tenancy-law",
+      "intro": "Tenancy law governs the rights and obligations of tenants and landlords. We advise and represent clients in and out of court on key tenancy matters.",
+      "subservices": [
+        {
+          "title": "Tenancy agreement",
+          "text": "Review, drafting and enforcement of rights under tenancy agreements.",
+          "anchor": "agreement"
+        },
+        {
+          "title": "Rent reduction",
+          "text": "Pursuing rent-reduction claims where the property has defects.",
+          "anchor": "rent-reduction"
+        },
+        {
+          "title": "Termination",
+          "text": "Advice and representation on ordinary and extraordinary tenancy termination.",
+          "anchor": "termination"
+        },
+        {
+          "title": "Service charges",
+          "text": "Review of service-charge statements.",
+          "anchor": "service-charges"
+        },
+        {
+          "title": "Rental deposit",
+          "text": "Pursuing or defending claims relating to rental deposits.",
+          "anchor": "deposit"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you review service-charge statements?",
+          "answer": "Yes, we review statements and advise on possible next steps."
+        },
+        {
+          "question": "May I reduce rent because of a defect?",
+          "answer": "Whether and to what extent a reduction may apply depends on the circumstances. Have the defect and notice reviewed."
+        },
+        {
+          "question": "Do you advise tenants and landlords?",
+          "answer": "We advise on tenancy matters; acceptance of a specific case is assessed individually."
+        }
+      ]
+    },
+    {
+      "id": "strafrecht",
+      "title": "Criminal law",
+      "summary": "Defence during investigations and criminal court proceedings.",
+      "slug": "criminal-law",
+      "intro": "Criminal investigations can have significant personal and professional consequences. Early legal advice is therefore particularly important. We defend clients during investigations and criminal proceedings and work to protect their rights.",
+      "subservices": [
+        {
+          "title": "Criminal defence",
+          "text": "Advice and defence during investigations and court proceedings.",
+          "anchor": "defence"
+        },
+        {
+          "title": "Penalty order",
+          "text": "Review of penalty orders and representation in objection proceedings.",
+          "anchor": "penalty-order"
+        },
+        {
+          "title": "Police summons",
+          "text": "Advice on police summonses and dealings with investigating authorities.",
+          "anchor": "police-summons"
+        },
+        {
+          "title": "Access to the file",
+          "text": "Applying for file access, reviewing allegations and developing an individual defence strategy.",
+          "anchor": "file-access"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Must I attend a police summons?",
+          "answer": "Whether attendance is compulsory depends in part on who issued the summons. Obtain legal advice before making a statement."
+        },
+        {
+          "question": "What should I do after receiving a penalty order?",
+          "answer": "Observe the short objection deadline and have the order reviewed promptly."
+        },
+        {
+          "question": "When can the defence inspect the file?",
+          "answer": "The defence may apply for access under the statutory rules and then assess the allegations."
+        }
+      ]
+    }
+  ],
+  "studySteps": [
+    {
+      "heading": "Clarify the study pathway",
+      "text": "We review prior education, language skills and study plans, then discuss whether a university, preparatory college or language course is appropriate."
+    },
+    {
+      "heading": "Prepare applications",
+      "text": "We compile the required documents and assist with applications through university portals or uni-assist where required."
+    },
+    {
+      "heading": "Prove funding",
+      "text": "We discuss evidence such as a blocked account or declaration of commitment and review documents for the specific visa procedure."
+    },
+    {
+      "heading": "Prepare the study visa",
+      "text": "We review the application and documents and guide appointment steps under the relevant mission's requirements."
+    },
+    {
+      "heading": "Plan your arrival",
+      "text": "After the visa decision, we discuss practical steps for arrival and starting your studies in Germany."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg width="640" height="853" viewBox="0 0 640 853" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="853" fill="#0F2037"/>
+  <path d="M240 161L400 161" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M240 161L240 241" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M400 161L400 241" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M240 241L400 241" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M280 201L320 161L360 201" stroke="#9A7D4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M320 241L320 361" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M260 301L380 301" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <rect x="200" y="401" width="240" height="100" rx="15" stroke="#9A7D4F" stroke-width="2"/>
+  <path d="M240 441L280 401L320 441L360 401L400 441" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="320" cy="720" rx="80" ry="30" stroke="#9A7D4F" stroke-width="2"/>
+  <path d="M240 720L240 780" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M400 720L400 780" stroke="#9A7D4F" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="hero3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0F2037"/>
+      <stop offset="100%" style="stop-color:#091321"/>
+    </linearGradient>
+    <linearGradient id="hero3-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#9A7D4F"/>
+      <stop offset="100%" style="stop-color:#AE9772"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#hero3-bg)"/>
+  <ellipse cx="960" cy="540" rx="400" ry="200" fill="none" stroke="url(#hero3-accent)" stroke-width="2" opacity="0.3"/>
+  <text x="960" y="500" font-family="Georgia, serif" font-size="48" font-weight="300" fill="#AE9772" text-anchor="middle" opacity="0.6">HERO IMAGE 3</text>
+  <text x="960" y="560" font-family="Georgia, serif" font-size="24" fill="#9A7D4F" text-anchor="middle" opacity="0.4">Rechtsberatung per Videokonferenz</text>
+  <path d="M760 700 Q960 600 1160 700" fill="none" stroke="#AE9772" stroke-width="3" opacity="0.4" stroke-linecap="round"/>
+</svg>

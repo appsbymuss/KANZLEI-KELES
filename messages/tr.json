@@ -1,0 +1,715 @@
+{
+  "locale": "tr",
+  "languageName": "Türkçe",
+  "nav": {
+    "home": "Ana sayfa",
+    "about": "Hakkımda",
+    "fees": "Ücretler",
+    "contact": "İletişim",
+    "downloads": "İndirilebilir belgeler",
+    "appointment": "Randevu alın",
+    "services": "Hukuk alanları",
+    "languages": "Diller",
+    "imprint": "Künye",
+    "privacy": "Gizlilik bildirimi",
+    "cookies": "Çerez ayarları",
+    "convenience": "Bu çeviri bilgilendirme amaçlıdır; bağlayıcı olan Almanca metindir."
+  },
+  "routes": {
+    "home": "",
+    "about": "hakkimda",
+    "fees": "ucretler",
+    "contact": "iletisim",
+    "downloads": "indirmeler",
+    "imprint": "kunye",
+    "privacy": "gizlilik",
+    "cookies": "cerez-ayarlari",
+    "vcard": "dijital-kartvizit",
+    "services": "hukuk-alanlari",
+    "auslaenderrecht": "yabancilar-hukuku",
+    "verkehrsrecht": "trafik-hukuku",
+    "arbeitsrecht": "is-hukuku",
+    "familienrecht": "aile-hukuku-bosanma",
+    "mietrecht": "kira-hukuku",
+    "strafrecht": "ceza-hukuku",
+    "languages": "diller",
+    "designSystem": "tasarim-sistemi",
+    "motionLab": "hareket-laboratuvari",
+    "sliderLab": "slider-lab"
+  },
+  "ui": {
+    "homeIntro": "Augsburg merkezli hukuk büromuz Almanya'nın her yerindeki müvekkillere hizmet vermektedir. Dijital iletişim sayesinde ikamet yerinizden bağımsız olarak size kapsamlı danışmanlık ve temsil sunabiliriz. Görüşmeler önceden randevu alınarak telefonla veya görüntülü konferans yoluyla yapılır. Belgeler dijital ortamda veya posta yoluyla paylaşılabilir.",
+    "aboutTeaser": "Almanya genelinde ve dört dilde, güvene dayalı, şeffaf ve anlaşılır hukuki danışmanlık.",
+    "language": "Diller",
+    "contactCta": "Bizimle iletişime geçin",
+    "formTitle": "İletişim talebi",
+    "noSensitive": "Lütfen bu form üzerinden gizli belgeler veya özellikle hassas veriler göndermeyin. İletişime geçmeniz tek başına avukat-müvekkil ilişkisi kurmaz.",
+    "consentTitle": "Gizlilik tercihleriniz",
+    "consentText": "Yalnızca gerekli işlevleri kullanıyoruz. Onay vermeniz hâlinde ziyaret ölçümü için Google Analytics yüklenir. Tercihinizi istediğiniz zaman değiştirebilirsiniz.",
+    "accept": "Kabul et",
+    "reject": "Reddet",
+    "settings": "Ayarlar",
+    "save": "Tercihi kaydet",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "email": "E-posta adresi",
+    "phone": "Telefon (isteğe bağlı)",
+    "area": "Hukuk alanı",
+    "subject": "Konu",
+    "message": "Mesajınız",
+    "preferredLanguage": "Tercih edilen dil",
+    "privacyConsent": "Gizlilik bildirimini okudum ve talebimin yanıtlanması için bilgilerimin işlenmesine onay veriyorum.",
+    "send": "Talebi gönder",
+    "success": "Teşekkür ederiz. Talebiniz gönderildi.",
+    "error": "Talebiniz gönderilemedi. Lütfen e-posta veya telefonla iletişime geçin.",
+    "allServices": "Hukuk alanlarımız",
+    "appointmentIntro": "Görüşmeler randevu ile telefonla veya görüntülü konferans yoluyla yapılır.",
+    "stepperTitle": "Danışmanlık süreci",
+    "skipLink": "İçeriğe geç",
+    "mainNavigation": "Ana gezinme",
+    "languageSwitcher": "Dil seçin",
+    "lawyerLabel": "Avukat Huriye Keles",
+    "professionalTitle": "Avukat",
+    "countryName": "Almanya",
+    "openingHoursTodo": "[TODO: müvekkil çalışma saatlerini bildirmeli]",
+    "menuLabel": "Menü",
+    "legalLinks": "Yasal bilgiler",
+    "quickContact": "Hızlı iletişim",
+    "analyticsDisabled": "Google Analytics şu anda devre dışıdır. Gerekli olmayan analiz işlevleri yüklenmez.",
+    "sliderPrevious": "Önceki hukuk alanları",
+    "sliderNext": "Sonraki hukuk alanları",
+    "readMore": "Daha fazla bilgi",
+    "faqHeading": "Sık sorulan sorular",
+    "faqDraft": "Yanıtlar editoryal taslaktır ve yayımdan önce avukat tarafından incelenmelidir.",
+    "downloadPdf": "PDF yer tutucusunu indir",
+    "downloadVcard": "vCard indir",
+    "analyticsLabel": "Google Analytics 4 (ziyaret ölçümü)",
+    "notFoundHeading": "Bu sayfa bulunamadı.",
+    "notFoundBody": "İstenen sayfa artık mevcut olmayabilir.",
+    "call": "Ara",
+    "websiteField": "Bu alanı boş bırakın",
+    "homeLocation": "Augsburg · Almanya genelinde",
+    "slideRole": "karusel slaytı",
+    "carouselRole": "karusel",
+    "hero": {
+      "carouselLabel": "Kanzlei Keles – Hero Slayt Gösterisi",
+      "slideLabel": "Slayt",
+      "ofLabel": "/",
+      "controlsLabel": "Slayt gösterisi kontrolleri",
+      "prevLabel": "Önceki slayt",
+      "nextLabel": "Sonraki slayt",
+      "playLabel": "Otomatik oynatmayı başlat",
+      "pauseLabel": "Otomatik oynatmayı duraklat",
+      "progressLabel": "Slayt gösterisi ilerlemesi",
+      "progressAriaLabel": "Slayt ilerlemesi",
+      "reducedMotionLabel": "Otomatik oynatma devre dışı",
+      "alt1": "Augsburg'daki ofisinde Avukat Huriye Keles",
+      "alt2": "Kanzlei Keles Augsburg – modern toplantı odası",
+      "alt3": "Video konferansı ile hukuki danışmanlık – dijital ve Almanya geneli",
+      "alt4": "Danışma görüşmesi – göz dågöz güvenilir danışmanlık",
+      "alt5": "Kanzlei Keles – Landwehrstraße 26, Augsburg girişi",
+      "caption1": "Kişisel. Yetkinli. Augsburg merkezli.",
+      "caption2": "Hukuki ihtiyaçlarınız için alan.",
+      "caption3": "Dijital danışmanlık – Almanya geneli temsil.",
+      "caption4": "Güven konuşmada başlar.",
+      "caption5": "Landwehrstraße 26'daki hukuk büronuz.",
+      "label": "Kanzlei Keles'e Hoş Geldiniz",
+      "prev": "Önceki slayt",
+      "next": "Sonraki slayt",
+      "pause": "Otomatik slayt gösterisini duraklat",
+      "play": "Otomatik slayt gösterisini başlat",
+      "goTo": "{n}. slayta git",
+      "status": "{total} slaytın {current}. slaytı",
+      "call": "Hemen ara",
+      "slides": {
+        "kanzlei": {
+          "eyebrow": "Avukat · Augsburg",
+          "title": "<em>Zor</em> konularda netlik.",
+          "text": "Kişisel, anlaşılır hukuki danışmanlık, telefon ve video ile Almanya geneli.",
+          "cta": "Kanzleyi tanıyın"
+        },
+        "ausland": {
+          "eyebrow": "Yabancılar Hukuku",
+          "title": "<em>Almanya</em> yolu, hukuki rehberlikle.",
+          "text": "§ 81a AufenthG uyarınca uzman iş gücü prosedürü, öğrenim ve oturum hukuku.",
+          "cta": "Yabancılar hukukunu inceleyin"
+        },
+        "arbeit": {
+          "eyebrow": "İş Hukuku",
+          "title": "<em>İş</em> hayatınızdaki haklarınız.",
+          "text": "İşten çıkarma, hesaplaşma, açık maaş talepleri: Dosyanızı dikkatle inceliyoruz.",
+          "cta": "İş hukukunu inceleyin"
+        },
+        "familie": {
+          "eyebrow": "Aile Hukuku",
+          "title": "Hayat <em>yeni bir düzen</em> istediğinde.",
+          "text": "Ayrılık, boşanma ve aile meseleleri, anlayışlı ve net bir şekilde.",
+          "cta": "Aile hukukunu inceleyin"
+        },
+        "kontakt": {
+          "eyebrow": "İlk temas",
+          "title": "<em>Konuşalım</em>.",
+          "text": "Telefon veya video ile randevu alın.",
+          "cta": "Randevu alın"
+        }
+      }
+    },
+    "Services": {
+      "eyebrow": "HUKUK ALANLARI",
+      "title": "Hukuk <em>alanlarımız</em>",
+      "intro": "Aşağıdaki hukuk alanlarında randevu ile kişisel ve çevrim içi danışmanlık ve Almanya genelinde temsil sunuyoruz.",
+      "prev": "Önceki hukuk alanları",
+      "next": "Sonraki hukuk alanları",
+      "page": "{total} sayfanın {n}. sayfası",
+      "goTo": "{n}. sayfaya git",
+      "all": "Tüm hukuk alanları",
+      "items": {
+        "auslaenderrecht": {
+          "title": "Yabancılar hukuku",
+          "description": "§ 81a AufenthG kapsamındaki nitelikli iş gücü süreci, eğitim ve oturum hukuku.",
+          "topics": [
+            "Nitelikli iş gücü süreci",
+            "Eğitim vizesi",
+            "Oturum izni"
+          ],
+          "cta": "Daha fazla bilgi"
+        },
+        "verkehrsrecht": {
+          "title": "Trafik hukuku",
+          "description": "Para cezası, kaza ve trafik ihlallerinde danışmanlık ve hukuki temsil.",
+          "topics": ["Para cezası", "Kaza", "Sürücü belgesi"],
+          "cta": "Daha fazla bilgi"
+        },
+        "arbeitsrecht": {
+          "title": "İş hukuku",
+          "description": "Fesih, ücret bordrosu ve ödenmemiş ücret alacakları dikkatle incelenir.",
+          "topics": ["Fesih", "Ücret alacakları", "Ücret bordrosu"],
+          "cta": "Daha fazla bilgi"
+        },
+        "familienrecht": {
+          "title": "Aile hukuku ve boşanma",
+          "description": "Ayrılık, boşanma ve aile meselelerinde duyarlı ve açık hukuki destek.",
+          "topics": ["Boşanma", "Nafaka", "Velayet"],
+          "cta": "Daha fazla bilgi"
+        },
+        "mietrecht": {
+          "title": "Kira hukuku",
+          "description": "Kiracılar ve ev sahipleri için kira ilişkisi hakkında hukuki danışmanlık.",
+          "topics": ["Kira sözleşmesi", "Yan giderler", "Fesih"],
+          "cta": "Daha fazla bilgi"
+        },
+        "strafrecht": {
+          "title": "Ceza hukuku",
+          "description": "Ceza soruşturmaları ve yargılamalarında savunma ve hukuki danışmanlık.",
+          "topics": ["Soruşturma", "Savunma"],
+          "cta": "Daha fazla bilgi"
+        }
+      },
+      "carousel": "karusel"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Augsburg Avukatı Huriye Keles | Almanya genelinde danışmanlık",
+      "description": "Yabancılar, trafik, iş, aile, kira ve ceza hukuku alanlarında danışmanlık. Kanzlei Keles, Augsburg ve Almanya genelinde.",
+      "heading": "Kişisel danışmanlık – esnek ve Almanya genelinde",
+      "intro": "Augsburg merkezli hukuk büromuzdan kişisel ve dijital danışmanlık.",
+      "items": [
+        {
+          "title": "Hakkımda",
+          "text": "Hukuk eğitimimi Erlangen-Nürnberg Friedrich-Alexander Üniversitesi ve Augsburg Üniversitesi'nde tamamladım. Augsburg'daki hukuk stajımın ardından bugün Almanya genelindeki müvekkillere danışmanlık ve temsil sunuyorum."
+        }
+      ],
+      "faqs": []
+    },
+    "about": {
+      "title": "Hakkımda | Avukat Huriye Keles",
+      "description": "Avukat Huriye Keles ve çalışma yaklaşımı hakkında bilgi edinin.",
+      "heading": "Hakkımda",
+      "intro": "Hukuk eğitimime Erlangen-Nürnberg Friedrich-Alexander Üniversitesi'nde başladım ve Augsburg Üniversitesi'nde başarıyla tamamladım. Ardından Augsburg'da hukuk stajı yaptım. Hannover'de uluslararası faaliyet gösteren bir şirketteki seçmeli stajım sırasında şirket içi hukuk uygulamalarını yakından tanıma fırsatı buldum. Avukatlık ruhsatımı aldıktan sonra kendi büromu kurmadan önce bir hukuk bürosunda mesleki deneyim kazandım. Bugün Almanya genelinde müvekkillere mahkeme dışında ve mahkemede danışmanlık ve temsil sunuyorum. Avukatlık benim için hukuku uygulamaktan daha fazlasıdır; her dosyanın kendine özgü zorlukları vardır. Güvene dayalı iş birliğine, şeffaf iletişime ve eşit düzeyde anlaşılır danışmanlığa önem veriyorum.",
+      "items": [],
+      "faqs": []
+    },
+    "fees": {
+      "title": "Ücretler | Kanzlei Keles Augsburg",
+      "description": "Yasal ücretler, ücret sözleşmesi, hukuki koruma sigortası ve adli yardım hakkında bilgi.",
+      "heading": "Masraflar ve ücret",
+      "intro": "Şeffaflık, güvene dayalı iş birliğinin önemli bir parçasıdır. Avukatlık ücretleri Alman Avukatlık Ücret Tarifesi'ne (RVG) veya bireysel ücret sözleşmesine göre belirlenir. Vekâlet ilişkisi kurulmadan önce tahmini masraflar hakkında bilgi verir ve finansman olanaklarını görüşürüz. Hukuki koruma sigortanız varsa masrafların karşılanma olasılığını inceleyebiliriz. Danışmanlık ve yargılama yardımı şartları hakkında da bilgi veririz.",
+      "items": [],
+      "faqs": []
+    },
+    "contact": {
+      "title": "İletişim | Avukat Huriye Keles Augsburg",
+      "description": "Augsburg Kanzlei Keles ile iletişime geçin. Randevu ile telefon veya çevrim içi görüşme.",
+      "heading": "İletişim",
+      "intro": "Görüşmeler önceden randevu alınarak telefonla veya görüntülü konferans yoluyla yapılır. Belgeler dijital ortamda ya da posta ile paylaşılabilir.",
+      "items": [],
+      "faqs": []
+    },
+    "downloads": {
+      "title": "İndirilebilir belgeler | Kanzlei Keles",
+      "description": "Hızlandırılmış nitelikli iş gücü prosedürü vekâletnamesi ve dijital kartvizit.",
+      "heading": "İndirilebilir belgeler",
+      "intro": "Seçilmiş belgeleri buradan indirebilirsiniz.",
+      "items": [
+        {
+          "title": "Hızlandırılmış nitelikli iş gücü prosedürü vekâletnameleri",
+          "text": "PDF yer tutucusu. Yayından önce büro tarafından onaylanmış nihai belgeyle değiştirilmelidir."
+        },
+        {
+          "title": "Dijital kartvizit",
+          "text": "Büro iletişim bilgilerini vCard dosyası olarak indirin."
+        }
+      ],
+      "faqs": []
+    },
+    "imprint": {
+      "title": "Künye | Kanzlei Keles",
+      "description": "Kanzlei Keles ve avukat Huriye Keles için yasal sağlayıcı bilgileri.",
+      "heading": "Künye",
+      "intro": "Bilgilendirme amaçlı çeviri; Almanca metin bağlayıcıdır. § 5 DDG uyarınca sağlayıcı: Avukat Huriye Keles, Landwehrstraße 26, 86165 Augsburg, Almanya. Temsilci: Huriye Keles. Telefon: +49 1525 4673186. E-posta: kanzleikeles@gmail.com. Yetkili baro: Münih Üst Eyalet Mahkemesi Bölgesi Barosu, Tal 33, 80331 Münih. Mesleki sorumluluk sigortası: Zurich Insurance Europe AG, Platz der Einheit 2, 60327 Frankfurt am Main. Meslek unvanı „Rechtsanwältin“ Almanya'da verilmiştir. BRAO, BORA, Avrupa Topluluğu avukatlık meslek kuralları, FAO ve RVG uygulanır; brak.de adresine bakınız. Sorumluluk, uyuşmazlık çözümü ve telif hakkına ilişkin diğer bilgiler için bağlayıcı Almanca metni inceleyiniz.",
+      "items": [
+        {
+          "title": "Web sitesi işletmecisi",
+          "text": "Avukat Huriye Keles\nLandwehrstraße 26\n86165 Augsburg, Almanya\n\nTemsilci: Huriye Keles\n\nİletişim\nTelefon: +49 1525 4673186\nE-posta: kanzleikeles@gmail.com"
+        },
+        {
+          "title": "Yetkili meslek odası / denetim makamı",
+          "text": "Münih Yüksek Eyalet Mahkemesi Bölgesi Barosu\nTal 33\n80331 Münih, Almanya\nTelefon: (089) 53 29 44-0\nFaks: (089) 53 29 44-28\nE-posta: info(at)rak-m.de"
+        },
+        {
+          "title": "Mesleki sorumluluk sigortası",
+          "text": "Zurich Insurance Europe AG\nPlatz der Einheit 2\n60327 Frankfurt am Main, Almanya\n\nSigorta teminatı en az BRAO § 51 hükümlerini karşılamaktadır."
+        },
+        {
+          "title": "KDV kimlik numarası",
+          "text": "[TODO: müvekkil sağlamalı veya geçerli olmadığını teyit etmeli]"
+        },
+        {
+          "title": "Meslek unvanı",
+          "text": "Bu internet sitesinin işletmecisi, Almanya Federal Cumhuriyeti'nde verilmiş yasal “Rechtsanwältin” (avukat) meslek unvanını taşımaktadır."
+        },
+        {
+          "title": "Meslek kuralları",
+          "text": "Avukatlar için geçerli mesleki düzenlemeler uygulanır:\n• Federal Avukatlık Kanunu (BRAO)\n• Avukatlık Meslek Kuralları (BORA)\n• Avrupa Topluluğu Avukatlarının Meslek Kuralları\n• Uzman Avukatlık Yönetmeliği (FAO)\n• Avukatlık Ücret Kanunu (RVG)\n\nDüzenlemelerin metinleri Bundesrechtsanwaltskammer'ın www.brak.de adresinde “Berufsrecht” başlığı altında görülebilir."
+        },
+        {
+          "title": "Çevrim dışı uyuşmazlık çözümü",
+          "text": "Avukatlar ile müvekkilleri arasındaki uyuşmazlıklarda, talep üzerine bölgesel baroda (BRAO § 73/2 no. 3 ile § 73/5 bağlantılı olarak) veya Bundesrechtsanwaltskammer bünyesindeki Avukatlık Uyuşmazlık Çözüm Kurulunda (BRAO § 191f) yargı dışı çözüm olanağı bulunabilir. Bilgiler www.brak.de adresinde “Schlichtungsstelle der Rechtsanwaltschaft” başlığı altında yer alır. E-posta: schlichtungsstelle@s-d-r.org."
+        },
+        {
+          "title": "İçerikten sorumluluk",
+          "text": "Sayfalarımızın içeriğini büyük özenle hazırladık; ancak doğruluk, eksiksizlik ve güncellik konusunda garanti veremeyiz. Hizmet sağlayıcı olarak kendi içeriklerimizden DDG § 7/1 uyarınca genel hükümler kapsamında sorumluyuz. DDG §§ 8–10 uyarınca, iletilen veya saklanan üçüncü taraf bilgilerini izlemek ya da hukuka aykırı faaliyeti gösteren durumları araştırmakla yükümlü değiliz. Genel kanunlardaki kaldırma veya erişimi engelleme yükümlülükleri saklıdır. Bu kapsamdaki sorumluluk ancak belirli bir ihlalin öğrenilmesinden itibaren doğabilir. İhlal öğrenildiğinde ilgili içerik gecikmeksizin kaldırılır."
+        },
+        {
+          "title": "Bağlantılardan sorumluluk",
+          "text": "Sitemizde içeriğini kontrol edemediğimiz üçüncü taraf sitelere bağlantılar bulunur; bu içerikler için sorumluluk kabul edemeyiz. Bağlantı verilen sayfaların içeriğinden ilgili sağlayıcı veya işletmeci sorumludur. Bağlantı kurulurken sayfalar olası hukuk ihlallerine karşı incelenmiş ve o sırada hukuka aykırı içerik görülmemiştir. Somut bir ihlal belirtisi olmadan sürekli kontrol makul değildir. İhlal öğrenildiğinde bağlantı gecikmeksizin kaldırılır."
+        },
+        {
+          "title": "Telif hakkı",
+          "text": "Site işletmecilerinin oluşturduğu içerik ve eserler Alman telif hakkına tabidir. Çoğaltma, değiştirme, yayma ve telif hakkı sınırlarını aşan her türlü kullanım için ilgili yazarın veya eser sahibinin yazılı izni gerekir. İndirme ve kopyalama yalnızca özel ve ticari olmayan kullanım için serbesttir. İşletmeci tarafından oluşturulmayan içeriklerde üçüncü taraf telif haklarına saygı gösterilir ve bu içerikler belirtilir. Bir telif hakkı ihlali fark ederseniz lütfen bildirin; ihlal öğrenildiğinde ilgili içerik gecikmeksizin kaldırılır."
+        }
+      ],
+      "faqs": []
+    },
+    "privacy": {
+      "title": "Gizlilik bildirimi | Kanzlei Keles",
+      "description": "Kanzlei Keles tarafından kişisel verilerin işlenmesi hakkında bilgi.",
+      "heading": "Gizlilik bildirimi",
+      "intro": "TASLAK — yayımlanmadan önce avukat tarafından doğrulanmalıdır. Barındırma sağlayıcısı: [Hosting-Anbieter: noch zu ergänzen]. Sunucu kayıtlarının saklama süresi: [Speicherdauer: noch zu ergänzen]. İncelenen derlemede EmailJS ve Google Analytics 4 yapılandırılmamıştır; iletişim formu e-posta alternatifini gösterir. Sonradan etkinleştirmeye ilişkin bilgiler öneri niteliğindedir ve avukat tarafından doğrulanmalıdır.",
+      "items": [
+        {
+          "title": "Veri sorumlusu",
+          "text": "Genel Veri Koruma Tüzüğü (GDPR) kapsamında veri sorumlusu, Avukat Huriye Keles, Kanzlei Keles, Landwehrstraße 26, 86165 Augsburg, Almanya'dır. Telefon: +49 1525 4673186 · E-posta: kanzleikeles@gmail.com."
+        },
+        {
+          "title": "Barındırma ve erişim kayıtları",
+          "text": "Gerçek barındırma sağlayıcısı henüz seçilmemiştir. Siteye erişimde barındırma sağlayıcısı; IP adresi, tarih/saat, istenen dosyalar, tarayıcı, işletim sistemi, yönlendiren sayfa ve HTTP durum kodu dâhil teknik erişim verilerini siteyi sunmak ve güvenliğini sağlamak için işler. Sağlayıcı ve adresi: [Hosting-Anbieter: noch zu ergänzen]. Kayıtların silinme süresi: [Speicherdauer: noch zu ergänzen]. Hukuki dayanak ve veri işleme sözleşmesi, fiilen kullanılacak sağlayıcıya göre avukat tarafından doğrulanmalıdır."
+        },
+        {
+          "title": "İletişim ve EmailJS formu",
+          "text": "E-posta, telefon veya posta yoluyla iletişime geçmeniz hâlinde, talebi yanıtlamak için ilettiğiniz iletişim bilgileri ve içerik işlenir; gönüllü gönderilen belgeler özel nitelikli kişisel veri içerebilir. İletişim tek başına avukat-müvekkil ilişkisi kurmaz. Web formu ad, e-posta, isteğe bağlı telefon, hukuk alanı, konu, mesaj, tercih edilen dil ve gizlilik bildiriminin kabul bilgisini işler. İncelenen derlemede EmailJS bilgileri ayarlı olmadığından form mesaj göndermez. Sonradan etkinleştirilirse EmailJS olası veri işleyen olabilir; sözleşmesi, erişimler, veri akışları, olası ABD aktarımı ve aktarım dayanağı ile güvenceler avukatça önceden incelenmelidir. Taslak hukuki dayanak: vekâlet öncesi işlemler için GDPR md. 6/1-b, diğer hâllerde md. 6/1-f; özel nitelikli veriler yalnızca md. 9 şartlarında işlenir. Gizli belgeleri göndermeyin."
+        },
+        {
+          "title": "WhatsApp",
+          "text": "Bağlantının sayfada görüntülenmesi WhatsApp'a veri göndermez. Tıklama sizi WhatsApp Ireland Limited hizmetine yönlendirir; AEA dışına aktarım ihtimali göz ardı edilemez. Gizli belge veya hassas veri göndermeyin."
+        },
+        {
+          "title": "Onay ve Google Analytics 4",
+          "text": "Mevcut derlemede Google Analytics 4 devre dışıdır; GA ölçüm kimliği yüklenmez ve analiz çerezleri kullanılmaz. Gelecekte etkinleştirme yalnızca önceden onay alınarak planlanmaktadır. Mevcut gizlilik taslağı olası hukuki dayanak olarak TDDDG § 25/1 ve GDPR md. 6/1-a hükümlerini belirtir; etkinleştirmeden önce avukatça doğrulanmalıdır. Yapılandırmaya bağlı olarak Google LLC'ye ABD aktarımı dışlanamaz. Aktarım dayanağı ve güvenceler: [avukat tarafından doğrulanacak]. Saklama süresi: [Speicherdauer: noch zu ergänzen]."
+        },
+        {
+          "title": "Onay yönetimi",
+          "text": "Onay yönetimi: analytics.enabled şu anda false olduğundan bildirim bandı, ayarlar penceresi ve analiz betiği tamamen devre dışıdır. Site şu anda analiz onayı tercihi saklamaz. İleride etkinleştirilirse kabul/ret seçimi ve zaman damgasının tarayıcı localStorage alanında “kanzlei-keles-consent-v1” anahtarıyla saklanması ve Çerez Ayarlarından değiştirilebilir veya geri alınabilir olması planlanmaktadır; bu işlem çerez oluşturmaz ve sunucu tarafında onay kaydı tutmaz. Sağlayıcı, uygulama, ispat ve saklama süresi etkinleştirmeden önce avukat tarafından incelenmelidir: [ayrıntılar ve süre doğrulanacak]. Form başarılı gönderimden sonra basit 30 saniyelik tarayıcı sınırlaması için zaman damgası da saklar; bu sunucu taraflı koruma değildir."
+        },
+        {
+          "title": "Alıcılar ve üçüncü ülke aktarımları",
+          "text": "Olası alıcılar barındırma ve BT sağlayıcıları, e-posta ve iletişim hizmetleri, teknik site hizmetleri, analiz sağlayıcıları (yalnızca onaydan sonra) ve yasal zorunluluk hâlinde kamu makamlarıdır. Veri işleyenlerle GDPR md. 28 uyarınca sözleşme yapılmalıdır. AEA dışına aktarımlar yalnızca GDPR Bölüm V uyarınca, örneğin yeterlilik kararı veya uygun güvenceler temelinde yapılabilir. Fiilen kullanılan her hizmet için temel belirtilmelidir: [aktarım dayanağı ve güvenceler incelenecek]. Mevcut derlemede EmailJS ve GA4 ayarlı değildir."
+        },
+        {
+          "title": "Avukatlık sırrı",
+          "text": "Özellikle BRAO § 43a/2, BORA § 2 ve StGB § 203 kapsamındaki mesleki sır saklama yükümlülüğü geçerlidir; dış hizmet sağlayıcıların kullanılması hâlinde BRAO § 43e de dikkate alınmalıdır. EmailJS gibi üçüncü ülke form hizmetleri üzerinden hukuki taleplerin iletilmesi sır ve gizlilik açısından özel riskler doğurur. Kullanım öncesinde müvekkil sırları, sağlayıcı erişimi, gizlilik taahhütleri ve BRAO § 43e incelenmelidir. AB'de barındırılan form/e-posta veya kararlaştırılmış doğrudan ve şifreli bir kanal alternatif olarak değerlendirilmelidir."
+        },
+        {
+          "title": "Haklar ve denetim makamı",
+          "text": "Yasal koşullara bağlı olarak erişim, düzeltme, silme, kısıtlama, veri taşınabilirliği, itiraz, onayı geri çekme ve şikâyet haklarınız vardır. Veriler amaçla sınırlı tutulur; kesin süre: [Speicherdauer: noch zu ergänzen]. Bavyera Veri Koruma Denetim Dairesi (BayLDA), Promenade 18, 91522 Ansbach, Almanya."
+        },
+        {
+          "title": "Diğer bilgiler",
+          "text": "Web sitesi TLS şifrelemesi kullanır ve GDPR md. 22 anlamında otomatik karar verme yapmaz. Yayından önce bu taslak; gerçek barındırma, e-posta, form, onay, analiz ve saklama ayarlarıyla uyumlu hâle getirilmelidir. Tarih: Kasım 2026."
+        }
+      ],
+      "faqs": []
+    },
+    "cookies": {
+      "title": "Çerez ayarları | Kanzlei Keles",
+      "description": "Google Analytics onayınızı istediğiniz zaman değiştirin veya geri çekin.",
+      "heading": "Çerez ayarları",
+      "intro": "Gerekli işlevler her zaman etkindir. Analiz yalnızca onayınızla yüklenir.",
+      "items": [],
+      "faqs": []
+    },
+    "vcard": {
+      "title": "Dijital kartvizit | Kanzlei Keles",
+      "description": "Avukat Huriye Keles iletişim bilgilerini vCard olarak indirin.",
+      "heading": "Dijital kartvizit",
+      "intro": "Büro iletişim bilgilerini cihazınıza indirin.",
+      "items": [],
+      "faqs": []
+    },
+    "services": {
+      "title": "Hukuk alanları | Kanzlei Keles",
+      "description": "Kanzlei Keles'in Augsburg ve Almanya genelinde sunduğu hukuki hizmetlere genel bakış.",
+      "heading": "Hukuk alanlarımız",
+      "intro": "Aşağıdaki hukuk alanlarında randevu ile kişisel ve çevrim içi danışmanlık ve Almanya genelinde temsil sunuyoruz.",
+      "items": [],
+      "faqs": []
+    },
+    "languages": {
+      "title": "Diller | Kanzlei Keles Augsburg",
+      "description": "Augsburg'da ve Almanya genelinde Almanca, İngilizce, Türkçe ve Arapça danışmanlık.",
+      "heading": "Diller",
+      "intro": "Almanca, İngilizce, Türkçe ve Arapça danışmanlık.",
+      "items": [],
+      "faqs": []
+    },
+    "designSystem": {
+      "title": "Tasarım sistemi | Kanzlei Keles",
+      "description": "Kanzlei Keles için kurum içi tasarım sistemi önizlemesi.",
+      "heading": "Tasarım sistemi",
+      "intro": "Kanzlei Keles için kurum içi tasarım sistemi önizlemesi.",
+      "items": [],
+      "faqs": []
+    },
+    "motionLab": {
+      "title": "Hareket laboratuvarı | Kanzlei Keles",
+      "description": "Sade hareket ve etkileşim örüntülerinin kurum içi önizlemesi.",
+      "heading": "Hareket laboratuvarı",
+      "intro": "Sade hareket ve etkileşim örüntülerinin kurum içi önizlemesi.",
+      "items": [],
+      "faqs": []
+    }
+  },
+  "services": [
+    {
+      "id": "auslaenderrecht",
+      "title": "Yabancılar hukuku",
+      "summary": "Oturum, vize, vatandaşlığa kabul ve iltica konularında dört dilde danışmanlık.",
+      "slug": "yabancilar-hukuku",
+      "intro": "Yabancılar hukuku sürekli değişen mevzuat ve kapsamlı yargı kararlarıyla şekillenir. Haklarınızın korunması ve oturum hukukundan kaynaklanan dezavantajların önlenmesi için erken hukuki danışmanlık önem taşıyabilir. Yabancılar hukuku konularında danışmanlık veriyor, haklarınızı mahkeme dışında ve mahkemede savunuyoruz.",
+      "subservices": [
+        {
+          "title": "Oturma izni",
+          "text": "Oturma izinlerinin verilmesi, uzatılması ve değiştirilmesi hakkında danışmanlık ve temsil.",
+          "anchor": "oturma-izni"
+        },
+        {
+          "title": "İltica hukuku",
+          "text": "İltica sürecinde ve BAMF kararlarına karşı açılan davalarda temsil.",
+          "anchor": "iltica"
+        },
+        {
+          "title": "Vatandaşlığa kabul",
+          "text": "Alman vatandaşlığının kazanılmasına yönelik süreç boyunca destek.",
+          "anchor": "vatandaslik"
+        },
+        {
+          "title": "Vizeler",
+          "text": "Aile birleşimi, çalışma, mesleki eğitim ve öğrenim vizeleri dâhil vize işlemlerinde destek.",
+          "anchor": "vizeler"
+        },
+        {
+          "title": "AufenthG § 81a uyarınca hızlandırılmış nitelikli iş gücü prosedürü",
+          "text": "İşveren, nitelikli çalışan ve stajyerler için belge hazırlığı, yetkili makamla iletişim, yeterliliğin tanınması, çalışma izni ve vize başvurusu hazırlığında destek. Somut iş veya eğitim teklifi bulunan adaylar da başvurabilir; süreç gelecekteki işverenle koordine edilir.",
+          "anchor": "nitelikli-isgucu"
+        },
+        {
+          "title": "Öğrenim ve öğrenci vizesi",
+          "text": "Öğrenim yolu, üniversite veya Studienkolleg seçimi, başvurular, finansman kanıtı ve vize belgeleri hakkında danışmanlık. Taahhüt beyanı belgelerinin hazırlanmasına destek verilir; beyanı yükümlü kişi kendisi sunar. Vize randevusu adımları ilgili dış temsilciliğin kurallarına göre yürütülür.",
+          "anchor": "ogrenim-vizesi"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Almanya genelinde danışmanlık veriyor musunuz?",
+          "answer": "Evet. Görüşmeler randevu ile telefon veya görüntülü görüşme şeklinde yapılır; belgeler dijital veya posta yoluyla iletilebilir."
+        },
+        {
+          "question": "AufenthG § 81a kapsamındaki hızlandırılmış prosedür nedir?",
+          "answer": "İşverenlerin üçüncü ülkeden nitelikli iş gücünün göç işlemlerini koordine etmesine imkân tanıyan bir prosedürdür. Şartlar somut olaya göre değişir."
+        },
+        {
+          "question": "Öğrenci vizesi başvurusuna yardımcı oluyor musunuz?",
+          "answer": "Öğrenim yolu, başvuru belgeleri, finansman kanıtı ve vize hazırlığı konusunda destek sunuyoruz."
+        }
+      ]
+    },
+    {
+      "id": "verkehrsrecht",
+      "title": "Trafik hukuku",
+      "summary": "Kaza tazminatı, kasko hasarı ve idari para cezası işlemleri.",
+      "slug": "trafik-hukuku",
+      "intro": "Trafik kazalarında karşı tarafın sorumluluk sigortasına veya kendi tam/kısmi kasko sigortanıza karşı taleplerinizde temsil sağlıyor ve para cezası işlemlerinde destek oluyoruz.",
+      "subservices": [
+        {
+          "title": "Kaza tazminatı",
+          "text": "Trafik kazası sonrasında tazminat ve manevi tazminat dâhil taleplerin takibi.",
+          "anchor": "kaza"
+        },
+        {
+          "title": "Tam ve kısmi kasko hasarı",
+          "text": "Kasko sigortasına karşı hak taleplerinizin takibinde destek.",
+          "anchor": "kasko"
+        },
+        {
+          "title": "Para cezası işlemleri",
+          "text": "Özellikle sürüş yasağı veya Flensburg puanı riski bulunan işlemlerde temsil.",
+          "anchor": "para-cezasi"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Kazadan sonra ne zaman hukuki danışmanlık almalıyım?",
+          "answer": "Erken inceleme, taleplerin ve sürelerin belirlenmesine yardımcı olabilir. Belgeleri saklayıp sonraki adımlar için danışmanlık alın."
+        },
+        {
+          "question": "Para cezası kararına itiraz edebilir miyim?",
+          "answer": "Kararı inceleyip olası adımlar hakkında danışmanlık verebiliriz; süreler önemlidir."
+        },
+        {
+          "question": "Kasko hasarlarıyla ilgileniyor musunuz?",
+          "answer": "Evet, tam ve kısmi kasko sigortalarından kaynaklanan taleplerde destek sağlıyoruz."
+        }
+      ]
+    },
+    {
+      "id": "arbeitsrecht",
+      "title": "İş hukuku",
+      "summary": "İşçi ve işverenlere çalışma ilişkilerinde hukuki danışmanlık.",
+      "slug": "is-hukuku",
+      "intro": "İş hukuku, çalışan ve işverenlerin hak ve yükümlülüklerini düzenler. Fesih, ihtar veya ödenmemiş ücret gibi konularda her iki tarafın da hukuki menfaatlerini korumasına destek oluyoruz.",
+      "subservices": [
+        {
+          "title": "İş sözleşmesinin feshi",
+          "text": "Fesih incelemesi ve işe iade/işten çıkarma koruma davasında temsil.",
+          "anchor": "fesih"
+        },
+        {
+          "title": "İhtar",
+          "text": "İhtarın geçerliliğinin incelenmesi ve sonraki seçenekler hakkında danışmanlık.",
+          "anchor": "ihtar"
+        },
+        {
+          "title": "İş ilişkisini sona erdirme sözleşmesi",
+          "text": "Menfaatleriniz gözetilerek sona erdirme sözleşmesinin incelenmesi ve hazırlanması.",
+          "anchor": "sona-erdirme"
+        },
+        {
+          "title": "İş referansı",
+          "text": "Olumlu ve nitelikli iş referansının incelenmesi ve talep edilmesi.",
+          "anchor": "referans"
+        },
+        {
+          "title": "Ücret alacakları",
+          "text": "Fazla mesai ücreti dâhil ödenmemiş ücretlerin talep edilmesi.",
+          "anchor": "ucret"
+        },
+        {
+          "title": "İzin ve fazla mesai",
+          "text": "Çalışma süresi, fazla mesai, izin hakları ve serbest zaman konularında danışmanlık.",
+          "anchor": "izin-fazla-mesai"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Fesih bildirimi aldıktan sonra süre nedir?",
+          "answer": "Feshe karşı dava açmak için yazılı bildirimin alınmasından itibaren genel olarak üç haftalık süre vardır. Somut durum için hemen danışmanlık alın."
+        },
+        {
+          "question": "Sona erdirme sözleşmesini imzalamadan inceleyebilir misiniz?",
+          "answer": "Evet. İmza öncesinde inceleme, sonuçları ve seçenekleri değerlendirme imkânı sağlar."
+        },
+        {
+          "question": "İşçi ve işverenleri temsil ediyor musunuz?",
+          "answer": "Her iki tarafın da iş hukukundan doğan menfaatlerini korumasına destek oluyoruz."
+        }
+      ]
+    },
+    {
+      "id": "familienrecht",
+      "title": "Aile hukuku ve boşanma",
+      "summary": "Ayrılık, nafaka, velayet ve malvarlığı konularında destek.",
+      "slug": "aile-hukuku-bosanma",
+      "intro": "Aile hukukuna ilişkin uyuşmazlıklar çoğu zaman duygusal açıdan yıpratıcıdır ve hukuki uzmanlığın yanı sıra çözüm odaklı danışmanlık gerektirir. Aile hukuku konularında mahkeme dışında ve mahkemede yanınızdayız.",
+      "subservices": [
+        {
+          "title": "Boşanma",
+          "text": "Ayrılıktan uzlaşma görüşmelerine ve mahkeme kararına kadar boşanma sürecinde destek.",
+          "anchor": "bosanma"
+        },
+        {
+          "title": "Nafaka",
+          "text": "Çocuk nafakası, ayrılık nafakası ve boşanma sonrası nafaka taleplerinin incelenmesi ve takibi.",
+          "anchor": "nafaka"
+        },
+        {
+          "title": "Velayet",
+          "text": "Velayet ve çocukla kişisel ilişki konularında temsil.",
+          "anchor": "velayet"
+        },
+        {
+          "title": "Edinilmiş mallara katılma",
+          "text": "Malvarlığının paylaşımı ve edinilmiş mallara katılma konusunda danışmanlık ve temsil.",
+          "anchor": "malvarligi"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Uzaktan danışmanlık mümkün mü?",
+          "answer": "Görüşmeler telefonla veya görüntülü yapılabilir. Mahkeme süreci yasal usul kurallarına tabidir."
+        },
+        {
+          "question": "Çocuk ve eş nafakası hakkında danışmanlık veriyor musunuz?",
+          "answer": "Evet; çocuk nafakası, ayrılık ve boşanma sonrası nafaka konularında danışmanlık veriyoruz."
+        },
+        {
+          "question": "Velayet ve kişisel ilişki konularında yardımcı oluyor musunuz?",
+          "answer": "Evet, velayet ve çocukla kişisel ilişki konularında danışmanlık ve temsil sağlıyoruz."
+        }
+      ]
+    },
+    {
+      "id": "mietrecht",
+      "title": "Kira hukuku",
+      "summary": "Kiracı ve ev sahiplerinin hak ve yükümlülükleri hakkında anlaşılır danışmanlık.",
+      "slug": "kira-hukuku",
+      "intro": "Kira hukuku kiracı ve ev sahiplerinin hak ve yükümlülüklerini düzenler. Önemli kira hukuku konularında mahkeme dışında ve mahkemede danışmanlık ve temsil sunuyoruz.",
+      "subservices": [
+        {
+          "title": "Kira sözleşmesi",
+          "text": "Kira sözleşmesinden doğan hakların incelenmesi, düzenlenmesi ve takibi.",
+          "anchor": "kira-sozlesmesi"
+        },
+        {
+          "title": "Kira indirimi",
+          "text": "Kiralanan taşınmazdaki ayıplar nedeniyle kira indirimi taleplerinin takibi.",
+          "anchor": "kira-indirimi"
+        },
+        {
+          "title": "Fesih",
+          "text": "Kira ilişkisinin olağan veya olağanüstü feshi hakkında danışmanlık ve temsil.",
+          "anchor": "fesih"
+        },
+        {
+          "title": "Yan giderler",
+          "text": "İşletme giderleri hesap dökümlerinin incelenmesi.",
+          "anchor": "yan-giderler"
+        },
+        {
+          "title": "Kira depozitosu",
+          "text": "Kira depozitosuna ilişkin taleplerin ileri sürülmesi veya reddi.",
+          "anchor": "depozito"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Yan gider hesaplarını inceliyor musunuz?",
+          "answer": "Evet. Hesap dökümlerini inceleyerek olası sonraki adımlar hakkında danışmanlık veriyoruz."
+        },
+        {
+          "question": "Evdeki ayıp nedeniyle kirayı düşürebilir miyim?",
+          "answer": "İndirimin mümkün olup olmadığı ve oranı somut koşullara bağlıdır. Ayıbın ve bildirimin incelenmesini sağlayın."
+        },
+        {
+          "question": "Kiracı ve ev sahiplerine danışmanlık veriyor musunuz?",
+          "answer": "Kira hukuku konularında danışmanlık sunuyoruz; somut dosyanın kabulü ayrıca değerlendirilir."
+        }
+      ]
+    },
+    {
+      "id": "strafrecht",
+      "title": "Ceza hukuku",
+      "summary": "Soruşturma ve ceza yargılamasında savunma.",
+      "slug": "ceza-hukuku",
+      "intro": "Ceza soruşturması kişisel ve mesleki açıdan önemli sonuçlar doğurabilir. Bu nedenle erken hukuki danışmanlık özellikle önemlidir. Soruşturma ve ceza yargılamasında savunma yapıyor, haklarınızın korunması için çalışıyoruz.",
+      "subservices": [
+        {
+          "title": "Ceza savunması",
+          "text": "Soruşturma ve mahkeme aşamasında danışmanlık ve savunma.",
+          "anchor": "savunma"
+        },
+        {
+          "title": "Ceza emri",
+          "text": "Ceza emirlerinin incelenmesi ve itiraz sürecinde temsil.",
+          "anchor": "ceza-emri"
+        },
+        {
+          "title": "Polis çağrısı",
+          "text": "Polis çağrısı ve soruşturma makamlarıyla iletişim hakkında danışmanlık.",
+          "anchor": "polis-cagrisi"
+        },
+        {
+          "title": "Dosya inceleme",
+          "text": "Dosyanın incelenmesi için başvuru, suçlamaların değerlendirilmesi ve kişiye özel savunma stratejisi.",
+          "anchor": "dosya"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Polisin çağrısına katılmak zorunda mıyım?",
+          "answer": "Katılma zorunluluğu, çağrıyı kimin yaptığı dâhil çeşitli koşullara bağlıdır. İfade vermeden önce hukuki danışmanlık alın."
+        },
+        {
+          "question": "Ceza emri aldıktan sonra ne yapmalıyım?",
+          "answer": "Kısa itiraz süresine dikkat edin ve kararı gecikmeden inceletin."
+        },
+        {
+          "question": "Dosya incelemesi ne zaman mümkündür?",
+          "answer": "Savunma, yasal koşullar çerçevesinde dosyaya erişim talep edebilir ve ardından suçlamaları değerlendirebilir."
+        }
+      ]
+    }
+  ],
+  "studySteps": [
+    {
+      "heading": "Öğrenim yolunu belirleme",
+      "text": "Eğitim geçmişinizi, dil bilginizi ve hedefinizi inceler; üniversite, Studienkolleg veya hazırlık dil kursu seçeneklerini görüşürüz."
+    },
+    {
+      "heading": "Başvuruları hazırlama",
+      "text": "Gerekli belgeleri toplar ve gerektiğinde üniversite portalları veya uni-assist üzerinden başvurulara destek oluruz."
+    },
+    {
+      "heading": "Finansmanı kanıtlama",
+      "text": "Bloke hesap veya taahhüt beyanı gibi finansman kanıtlarını görüşür ve somut vize işlemi için belgeleri inceleriz."
+    },
+    {
+      "heading": "Öğrenci vizesine hazırlanma",
+      "text": "Başvuru ve belgeleri inceler, ilgili temsilciliğin kurallarına göre randevu adımlarında destek oluruz."
+    },
+    {
+      "heading": "Gelişi planlama",
+      "text": "Vize kararından sonra Almanya'ya geliş ve öğrenime başlama için pratik adımları görüşürüz."
+    }
+  ]
+}
