@@ -105,6 +105,22 @@ export function ContactForm({
             publicKey: site.emailjs.publicKey,
           },
         );
+        if (site.emailjs.autoReplyTemplateId) {
+          try {
+            await emailjs.sendForm(
+              site.emailjs.serviceId,
+              site.emailjs.autoReplyTemplateId,
+              form,
+              {
+                publicKey: site.emailjs.publicKey,
+              },
+            );
+          } catch (error) {
+            // The enquiry was delivered; don't report it as failed just because
+            // the optional acknowledgement email could not be sent.
+            console.error("EmailJS auto-reply failed", error);
+          }
+        }
         try {
           window.localStorage.setItem(rateLimitKey, String(Date.now()));
         } catch {
