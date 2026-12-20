@@ -1,31 +1,68 @@
 <!doctype html>
 <html lang="de">
-  <body
-    style="font-family: Arial, sans-serif; color: #1d232a; line-height: 1.6"
-  >
-    <h1>Neue Kontaktanfrage – Kanzlei Keles</h1>
-    <dl>
-      <dt>Name</dt>
-      <dd>{{firstName}} {{lastName}}</dd>
-      <dt>E-Mail</dt>
-      <dd><a href="mailto:{{email}}">{{email}}</a></dd>
-      <dt>Telefon</dt>
-      <dd>{{phone}}</dd>
-      <dt>Rechtsgebiet</dt>
-      <dd>{{area}}</dd>
-      <dt>Betreff</dt>
-      <dd>{{subject}}</dd>
-      <dt>Bevorzugte Sprache</dt>
-      <dd>{{language}}</dd>
-      <dt>Datenschutzhinweis bestätigt</dt>
-      <dd>{{privacy}}</dd>
-    </dl>
-    <h2>Nachricht</h2>
-    <p style="white-space: pre-wrap">{{message}}</p>
-    <p style="color: #555; font-size: 12px">
-      Diese Anfrage ist über ein allgemeines Website-Formular eingegangen. Bitte
-      keine vertraulichen Unterlagen oder besonders sensiblen Informationen über
-      diesen Kanal anfordern oder versenden.
-    </p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neue Kontaktanfrage – Kanzlei Keles</title>
+    <style>
+      @media only screen and (max-width: 600px) {
+        .email-shell {
+          width: 100% !important;
+        }
+        .email-gutter {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f3f1ed; font-family: Arial, Helvetica, sans-serif; color: #1e2834;">
+    <div style="display: none; max-height: 0; overflow: hidden; opacity: 0;">
+      Neue Kontaktanfrage von {{firstName}} {{lastName}}: {{subject}}
+    </div>
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse: collapse; background-color: #f3f1ed;">
+      <tr>
+        <td align="center" style="padding: 32px 12px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600" class="email-shell" style="width: 600px; max-width: 600px; border-collapse: collapse; background-color: #ffffff; border: 1px solid #e7e3dc;">
+            <tr>
+              <td align="center" class="email-gutter" style="padding: 28px 40px 24px; border-bottom: 1px solid #eeeae4;">
+                <img src="https://res.cloudinary.com/afpwabxm/image/upload/v1797795776/logo.svg" width="116" height="70" alt="Kanzlei Keles" style="display:block;width:116px;height:auto;max-width:100%;margin:0 auto;border:0;" />
+                <p style="margin: 14px 0 0; color: #a18555; font-size: 11px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase;">Website-Kontaktanfrage</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="email-gutter" style="padding: 32px 40px 12px;">
+                <h1 style="margin: 0; color: #1e2834; font-family: Georgia, 'Times New Roman', serif; font-size: 26px; font-weight: normal; line-height: 1.25;">Neue Kontaktanfrage</h1>
+                <p style="margin: 12px 0 0; color: #5e6670; font-size: 14px; line-height: 1.6;">Eine Besucherin oder ein Besucher hat das Kontaktformular auf der Website ausgefüllt.</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="email-gutter" style="padding: 16px 40px 8px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse: collapse;">
+                  <tr><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #68717b; font-size: 13px; width: 150px;">Name</td><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #1e2834; font-size: 14px; font-weight: bold;">{{firstName}} {{lastName}}</td></tr>
+                  <tr><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #68717b; font-size: 13px;">E-Mail</td><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; font-size: 14px;"><a href="mailto:{{email}}" style="color: #1e2834; text-decoration: underline;">{{email}}</a></td></tr>
+                  <tr><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #68717b; font-size: 13px;">Telefon</td><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #1e2834; font-size: 14px;">{{phone}}</td></tr>
+                  <tr><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #68717b; font-size: 13px;">Rechtsgebiet</td><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #1e2834; font-size: 14px;">{{area}}</td></tr>
+                  <tr><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #68717b; font-size: 13px;">Bevorzugte Sprache</td><td style="padding: 11px 0; border-bottom: 1px solid #eeeae4; color: #1e2834; font-size: 14px;">{{language}}</td></tr>
+                  <tr><td style="padding: 11px 0; color: #68717b; font-size: 13px;">Datenschutzhinweis</td><td style="padding: 11px 0; color: #1e2834; font-size: 14px;">{{privacy}}</td></tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="email-gutter" style="padding: 18px 40px 32px;">
+                <p style="margin: 0 0 10px; color: #a18555; font-size: 11px; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase;">Betreff</p>
+                <p style="margin: 0 0 22px; color: #1e2834; font-size: 16px; font-weight: bold; line-height: 1.5;">{{subject}}</p>
+                <p style="margin: 0 0 10px; color: #a18555; font-size: 11px; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase;">Nachricht</p>
+                <div style="padding: 18px; background-color: #f8f7f4; border-left: 3px solid #a18555; color: #303942; font-size: 14px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere;">{{message}}</div>
+                <p style="margin: 22px 0 0; padding: 14px 16px; background-color: #f5f2ec; color: #5e6670; font-size: 12px; line-height: 1.6;">Diese Anfrage ging über ein allgemeines Website-Formular ein. Bitte fordern Sie über diesen Kanal keine vertraulichen Unterlagen oder besonders sensiblen Informationen an.</p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="padding: 18px 24px; background-color: #1e2834; color: #ffffff; font-size: 12px; line-height: 1.6;">Kanzlei Keles · Augsburg<br /><a href="https://www.kanzlei-keles.de" style="color: #d8c7a5; text-decoration: none;">www.kanzlei-keles.de</a></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
   </body>
 </html>

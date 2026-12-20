@@ -321,8 +321,8 @@ export function ContactForm({
       <p className="rounded-card border-champagne-500 bg-champagne-50 border-s-2 p-4 text-sm leading-6 text-neutral-800">
         {ui.noSensitive}
       </p>
-      <Button type="submit" disabled={busy}>
-        {busy ? "…" : ui.send}
+      <Button type="submit" disabled={busy || status === "sent"}>
+        {busy ? "…" : status === "sent" ? ui.success : ui.send}
       </Button>
       {status !== "idle" && (
         <m.p
