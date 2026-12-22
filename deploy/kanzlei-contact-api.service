@@ -1,0 +1,22 @@
+[Unit]
+Description=Kanzlei Keles Brevo contact API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/kanzlei/current
+EnvironmentFile=/etc/kanzlei/contact-api.env
+ExecStart=/usr/bin/node /var/www/kanzlei/current/server/contact.mjs
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/www/kanzlei
+
+[Install]
+WantedBy=multi-user.target

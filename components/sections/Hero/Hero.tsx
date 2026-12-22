@@ -9,9 +9,7 @@ import { Container, Heading, Text, ButtonLink, CornerMotif } from "@/components/
 import { AppIcon } from "@/components/ui";
 import { ArrowUpRight, Phone } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { motionTokens } from "@/lib/motion";
 import { useDirection } from "@/lib/direction";
-import { HEADER_HEIGHT } from "@/components/layout/Header";
 
 // Lazy-load the heavy slideshow component to reduce initial bundle
 const HeroSlideshow = dynamic(
@@ -44,11 +42,16 @@ export function Hero({ locale }: HeroProps) {
   useEffect(() => {
     const handleIntroDone = () => setLogoIntroDone(true);
     window.addEventListener("logo-intro-done", handleIntroDone);
-    // Also check if intro already completed or isn't playing
-    if ((window as unknown as { __LOGO_INTRO_DONE__?: boolean }).__LOGO_INTRO_DONE__) {
-      setLogoIntroDone(true);
-    }
-    return () => window.removeEventListener("logo-intro-done", handleIntroDone);
+    // Check asynchronously in case the intro event fired before this component mounted.
+    const checkFrame = window.requestAnimationFrame(() => {
+      if ((window as unknown as { __LOGO_INTRO_DONE__?: boolean }).__LOGO_INTRO_DONE__) {
+        handleIntroDone();
+      }
+    });
+    return () => {
+      window.cancelAnimationFrame(checkFrame);
+      window.removeEventListener("logo-intro-done", handleIntroDone);
+    };
   }, []);
 
   const shouldAnimate = jsReady && logoIntroDone && !reduceMotion;
@@ -115,9 +118,6 @@ export function Hero({ locale }: HeroProps) {
         locale={locale}
         reduceMotion={reduceMotion}
         rtl={rtl}
-        direction={direction}
-        jsReady={jsReady}
-        shouldAnimate={shouldAnimate}
       />
 
       {/* Desktop: Text content block on start side */}

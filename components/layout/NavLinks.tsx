@@ -61,7 +61,7 @@ export function NavLinks({
       indicatorX.set(rect.left - containerRect.left + (rtl ? rect.width : 0));
       indicatorWidth.set(1);
     },
-    [rtl]
+    [indicatorWidth, indicatorX, rtl]
   );
 
   return (
@@ -102,7 +102,7 @@ export function NavLinks({
               );
               if (isMega) onMegaTriggerHover?.();
             }}
-            onMouseLeave={(e) => {
+            onMouseLeave={() => {
               if (isMega) onMegaTriggerLeave?.();
             }}
             onFocus={(e) => {

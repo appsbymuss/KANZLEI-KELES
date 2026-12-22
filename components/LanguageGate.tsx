@@ -37,7 +37,7 @@ const copy: Record<
 
 export function LanguageGate() {
   const pathname = usePathname() ?? "/de/";
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(false);
   const [ready, setReady] = useState(false);
 
   const { currentLocale, targetPageKey, isSliderLab } = useMemo(() => {
@@ -58,21 +58,24 @@ export function LanguageGate() {
   }, [pathname]);
 
   useEffect(() => {
-    let savedLocale: string | null = null;
-    try {
-      savedLocale = window.localStorage.getItem(STORAGE_KEY);
-    } catch {
-      // Fall back to the tab's session storage on browsers that block local storage.
-    }
-    if (!savedLocale) {
+    const timer = window.setTimeout(() => {
+      let savedLocale: string | null = null;
       try {
-        savedLocale = window.sessionStorage.getItem(STORAGE_KEY);
+        savedLocale = window.localStorage.getItem(STORAGE_KEY);
       } catch {
-        // The visitor can still choose a language for this page view.
+        // Fall back to the tab's session storage on browsers that block local storage.
       }
-    }
-    setOpen(pathname === "/" || !locales.includes(savedLocale as Locale));
-    setReady(true);
+      if (!savedLocale) {
+        try {
+          savedLocale = window.sessionStorage.getItem(STORAGE_KEY);
+        } catch {
+          // The visitor can still choose a language for this page view.
+        }
+      }
+      setOpen(pathname === "/" || !locales.includes(savedLocale as Locale));
+      setReady(true);
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, [pathname]);
 
   useEffect(() => {
@@ -84,7 +87,7 @@ export function LanguageGate() {
     };
   }, [open]);
 
-  if (!open) return null;
+  if (!ready || !open) return null;
 
   const languageCopy = copy[currentLocale];
 

@@ -316,7 +316,7 @@
       "title": "Gizlilik bildirimi | Kanzlei Keles",
       "description": "Kanzlei Keles tarafından kişisel verilerin işlenmesi hakkında bilgi.",
       "heading": "Gizlilik bildirimi",
-      "intro": "TASLAK — yayımlanmadan önce avukat tarafından doğrulanmalıdır. Barındırma sağlayıcısı: [Hosting-Anbieter: noch zu ergänzen]. Sunucu kayıtlarının saklama süresi: [Speicherdauer: noch zu ergänzen]. İncelenen derlemede EmailJS ve Google Analytics 4 yapılandırılmamıştır; iletişim formu e-posta alternatifini gösterir. Sonradan etkinleştirmeye ilişkin bilgiler öneri niteliğindedir ve avukat tarafından doğrulanmalıdır.",
+      "intro": "TASLAK — yayımlanmadan önce avukat tarafından doğrulanmalıdır. Barındırma sağlayıcısı: [Hosting-Anbieter: noch zu ergänzen]. Sunucu kayıtlarının saklama süresi: [Speicherdauer: noch zu ergänzen]. İncelenen derlemede Brevo ve Google Analytics 4 yapılandırılmamıştır; iletişim formu e-posta alternatifini gösterir. Sonradan etkinleştirmeye ilişkin bilgiler öneri niteliğindedir ve avukat tarafından doğrulanmalıdır.",
       "items": [
         {
           "title": "Veri sorumlusu",
@@ -327,8 +327,8 @@
           "text": "Gerçek barındırma sağlayıcısı henüz seçilmemiştir. Siteye erişimde barındırma sağlayıcısı; IP adresi, tarih/saat, istenen dosyalar, tarayıcı, işletim sistemi, yönlendiren sayfa ve HTTP durum kodu dâhil teknik erişim verilerini siteyi sunmak ve güvenliğini sağlamak için işler. Sağlayıcı ve adresi: [Hosting-Anbieter: noch zu ergänzen]. Kayıtların silinme süresi: [Speicherdauer: noch zu ergänzen]. Hukuki dayanak ve veri işleme sözleşmesi, fiilen kullanılacak sağlayıcıya göre avukat tarafından doğrulanmalıdır."
         },
         {
-          "title": "İletişim ve EmailJS formu",
-          "text": "E-posta, telefon veya posta yoluyla iletişime geçmeniz hâlinde, talebi yanıtlamak için ilettiğiniz iletişim bilgileri ve içerik işlenir; gönüllü gönderilen belgeler özel nitelikli kişisel veri içerebilir. İletişim tek başına avukat-müvekkil ilişkisi kurmaz. Web formu ad, e-posta, isteğe bağlı telefon, hukuk alanı, konu, mesaj, tercih edilen dil ve gizlilik bildiriminin kabul bilgisini işler. İncelenen derlemede EmailJS bilgileri ayarlı olmadığından form mesaj göndermez. Sonradan etkinleştirilirse EmailJS olası veri işleyen olabilir; sözleşmesi, erişimler, veri akışları, olası ABD aktarımı ve aktarım dayanağı ile güvenceler avukatça önceden incelenmelidir. Taslak hukuki dayanak: vekâlet öncesi işlemler için GDPR md. 6/1-b, diğer hâllerde md. 6/1-f; özel nitelikli veriler yalnızca md. 9 şartlarında işlenir. Gizli belgeleri göndermeyin."
+          "title": "İletişim ve Brevo formu",
+          "text": "E-posta, telefon veya posta yoluyla iletişime geçmeniz hâlinde, talebi yanıtlamak için ilettiğiniz iletişim bilgileri ve içerik işlenir; gönüllü gönderilen belgeler özel nitelikli kişisel veri içerebilir. İletişim tek başına avukat-müvekkil ilişkisi kurmaz. Web formu ad, e-posta, isteğe bağlı telefon, hukuk alanı, konu, mesaj, tercih edilen dil ve gizlilik bildiriminin kabul bilgisini işler. İncelenen derlemede Brevo bilgileri ayarlı olmadığından form mesaj göndermez. Sonradan etkinleştirilirse Brevo olası veri işleyen olabilir; sözleşmesi, erişimler, veri akışları, olası ABD aktarımı ve aktarım dayanağı ile güvenceler avukatça önceden incelenmelidir. Taslak hukuki dayanak: vekâlet öncesi işlemler için GDPR md. 6/1-b, diğer hâllerde md. 6/1-f; özel nitelikli veriler yalnızca md. 9 şartlarında işlenir. Gizli belgeleri göndermeyin."
         },
         {
           "title": "WhatsApp",
@@ -344,11 +344,11 @@
         },
         {
           "title": "Alıcılar ve üçüncü ülke aktarımları",
-          "text": "Olası alıcılar barındırma ve BT sağlayıcıları, e-posta ve iletişim hizmetleri, teknik site hizmetleri, analiz sağlayıcıları (yalnızca onaydan sonra) ve yasal zorunluluk hâlinde kamu makamlarıdır. Veri işleyenlerle GDPR md. 28 uyarınca sözleşme yapılmalıdır. AEA dışına aktarımlar yalnızca GDPR Bölüm V uyarınca, örneğin yeterlilik kararı veya uygun güvenceler temelinde yapılabilir. Fiilen kullanılan her hizmet için temel belirtilmelidir: [aktarım dayanağı ve güvenceler incelenecek]. Mevcut derlemede EmailJS ve GA4 ayarlı değildir."
+          "text": "Olası alıcılar barındırma ve BT sağlayıcıları, e-posta ve iletişim hizmetleri, teknik site hizmetleri, analiz sağlayıcıları (yalnızca onaydan sonra) ve yasal zorunluluk hâlinde kamu makamlarıdır. Veri işleyenlerle GDPR md. 28 uyarınca sözleşme yapılmalıdır. AEA dışına aktarımlar yalnızca GDPR Bölüm V uyarınca, örneğin yeterlilik kararı veya uygun güvenceler temelinde yapılabilir. Fiilen kullanılan her hizmet için temel belirtilmelidir: [aktarım dayanağı ve güvenceler incelenecek]. Mevcut derlemede Brevo ve GA4 ayarlı değildir."
         },
         {
           "title": "Avukatlık sırrı",
-          "text": "Özellikle BRAO § 43a/2, BORA § 2 ve StGB § 203 kapsamındaki mesleki sır saklama yükümlülüğü geçerlidir; dış hizmet sağlayıcıların kullanılması hâlinde BRAO § 43e de dikkate alınmalıdır. EmailJS gibi üçüncü ülke form hizmetleri üzerinden hukuki taleplerin iletilmesi sır ve gizlilik açısından özel riskler doğurur. Kullanım öncesinde müvekkil sırları, sağlayıcı erişimi, gizlilik taahhütleri ve BRAO § 43e incelenmelidir. AB'de barındırılan form/e-posta veya kararlaştırılmış doğrudan ve şifreli bir kanal alternatif olarak değerlendirilmelidir."
+          "text": "Özellikle BRAO § 43a/2, BORA § 2 ve StGB § 203 kapsamındaki mesleki sır saklama yükümlülüğü geçerlidir; dış hizmet sağlayıcıların kullanılması hâlinde BRAO § 43e de dikkate alınmalıdır. Brevo gibi harici form ve e-posta hizmetleri üzerinden hukuki taleplerin iletilmesi gizlilik ve sır saklama açısından incelenmelidir. Kullanım öncesinde müvekkil sırları, sağlayıcı erişimi, gizlilik taahhütleri ve BRAO § 43e incelenmelidir. AB'de barındırılan form/e-posta veya kararlaştırılmış doğrudan ve şifreli bir kanal alternatif olarak değerlendirilmelidir."
         },
         {
           "title": "Haklar ve denetim makamı",

@@ -3,6 +3,8 @@
 import { cn } from "@/lib/cn";
 
 interface LogoProps {
+  /** Semantic theme variant passed through for styling and inspection. */
+  variant?: "light" | "dark";
   /** Size variant for responsive sizing */
   size?: "sm" | "md" | "lg" | "xl";
   /** Additional className */
@@ -24,6 +26,7 @@ interface LogoProps {
  * The original SVG files in /public remain untouched for favicon, OG, and structured data.
  */
 export function Logo({
+  variant = "dark",
   size = "md",
   className,
   ariaLabel = "Kanzlei Keles",
@@ -40,6 +43,7 @@ export function Logo({
     <svg
       role="img"
       aria-label={ariaLabel}
+      data-variant={variant}
       viewBox="0 0 3444 2076"
       className={cn(
         "shrink-0",

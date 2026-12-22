@@ -3,12 +3,11 @@
 import { useEffect, useRef, useState, useCallback, useMemo } from "react";
 import Image from "next/image";
 import * as m from "motion/react-m";
-import { useReducedMotion, useScroll, useTransform, useSpring, useMotionValue, useVelocity } from "motion/react";
+import { useReducedMotion, useScroll, useTransform, useSpring, useMotionValue, useMotionValueEvent } from "motion/react";
 import type { MotionValue } from "motion/react";
-import { heroSlides, AUTOPLAY_INTERVAL, TRANSITION_DURATION, KEN_BURNS_MAX_SCALE, INCOMING_INITIAL_SCALE, OUTGOING_SCALE, PARALLAX_FACTOR } from "@/content/hero";
+import { heroSlides, AUTOPLAY_INTERVAL, TRANSITION_DURATION, INCOMING_INITIAL_SCALE, OUTGOING_SCALE, PARALLAX_FACTOR } from "@/content/hero";
 import { HeroControls } from "./HeroControls";
 import { HeroProgress } from "./HeroProgress";
-import { useAutoplay } from "./useAutoplay";
 import { useDirection } from "@/lib/direction";
 import { motionTokens } from "@/lib/motion";
 import { cn } from "@/lib/cn";
@@ -21,9 +20,6 @@ interface HeroSlideshowProps {
   locale: Locale;
   reduceMotion: boolean;
   rtl: boolean;
-  direction: "ltr" | "rtl";
-  jsReady: boolean;
-  shouldAnimate: boolean;
 }
 
 // Per-slide Ken Burns configuration for cinematic consistency
@@ -39,9 +35,6 @@ export function HeroSlideshow({
   locale,
   reduceMotion,
   rtl,
-  direction,
-  jsReady,
-  shouldAnimate,
 }: HeroSlideshowProps) {
   const { sign } = useDirection(locale);
   const ui = content[locale].ui;
@@ -52,9 +45,15 @@ export function HeroSlideshow({
 
   // State
   const [activeIndex, setActiveIndex] = useState(0);
-  const [mountedSlides, setMountedSlides] = useState<Set<number>>(new Set([0]));
-  const [slideLoaded, setSlideLoaded] = useState<Set<number>>(new Set());
-  const [slideFailed, setSlideFailed] = useState<Set<number>>(new Set());
+  const mountedSlides = useMemo(
+    () =>
+      new Set([
+        activeIndex,
+        (activeIndex + 1) % count,
+        (activeIndex - 1 + count) % count,
+      ]),
+    [activeIndex, count],
+  );
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [isHovering, setIsHovering] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
@@ -63,20 +62,17 @@ export function HeroSlideshow({
   const [autoplayPaused, setAutoplayPaused] = useState(false);
   const [focusWithin, setFocusWithin] = useState(false);
   const [viewportWidth, setViewportWidth] = useState(0);
-  const [viewportHeight, setViewportHeight] = useState(0);
 
   // Refs
   const slideshowRef = useRef<HTMLDivElement>(null);
   const archRef = useRef<HTMLDivElement>(null);
   const transitionTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const kenBurnsTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const performanceRef = useRef({ frames: 0, lastTime: performance.now(), lowPerf: false });
+  const performanceRef = useRef({ frames: 0, lastTime: 0, lowPerf: false });
   const dragStartRef = useRef({ x: 0, time: 0, index: 0 });
   const velocityRef = useRef(0);
 
   // Motion values for premium transitions
   const dragProgress = useMotionValue(0);
-  const dragVelocity = useVelocity(dragProgress);
   const transitionProgress = useMotionValue(0);
   const parallaxOffset = useMotionValue(0);
 
@@ -163,12 +159,12 @@ export function HeroSlideshow({
   useEffect(() => {
     const update = () => {
       setViewportWidth(window.innerWidth);
-      setViewportHeight(window.innerHeight);
     };
-    update();
+    const frame = window.requestAnimationFrame(update);
     window.addEventListener("resize", update, { passive: true });
     window.addEventListener("orientationchange", update, { passive: true });
     return () => {
+      window.cancelAnimationFrame(frame);
       window.removeEventListener("resize", update);
       window.removeEventListener("orientationchange", update);
     };
@@ -180,6 +176,7 @@ export function HeroSlideshow({
     let frameId: number;
     const tick = (now: number) => {
       const perf = performanceRef.current;
+      if (perf.lastTime === 0) perf.lastTime = now;
       perf.frames++;
       if (now - perf.lastTime >= 1000) {
         perf.lowPerf = perf.frames < 50;
@@ -190,31 +187,15 @@ export function HeroSlideshow({
     };
     frameId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frameId);
-  }, [reduceMotion]);
+  }, [
+    kenBurnsRotation,
+    kenBurnsScale,
+    kenBurnsX,
+    kenBurnsY,
+    reduceMotion,
+  ]);
 
   // Preload strategy: active + next + previous
-  const preloadSlide = useCallback((index: number) => {
-    if (index < 0 || index >= count) return;
-    setMountedSlides((prev) => {
-      const next = new Set(prev);
-      next.add(index);
-      const toKeep = new Set([
-        activeIndex,
-        (activeIndex + 1) % count,
-        (activeIndex - 1 + count) % count,
-      ]);
-      for (const key of next) {
-        if (!toKeep.has(key)) next.delete(key);
-      }
-      return next;
-    });
-  }, [activeIndex, count]);
-
-  useEffect(() => {
-    preloadSlide((activeIndex + 1) % count);
-    preloadSlide((activeIndex - 1 + count) % count);
-  }, [activeIndex, preloadSlide, count]);
-
   // Ken Burns with per-slide cinematic choreography
   const startKenBurns = useCallback((index: number) => {
     if (reduceMotion || performanceRef.current.lowPerf) return;
@@ -232,7 +213,7 @@ export function HeroSlideshow({
     kenBurnsX.set(targetX);
     kenBurnsY.set(targetY);
     kenBurnsRotation.set(targetRotation);
-  }, [reduceMotion]);
+  }, [kenBurnsRotation, kenBurnsScale, kenBurnsX, kenBurnsY, reduceMotion]);
 
   useEffect(() => {
     if (!isTransitioning) {
@@ -240,26 +221,11 @@ export function HeroSlideshow({
     }
   }, [activeIndex, isTransitioning, startKenBurns]);
 
-  // Parallax on scroll (desktop only)
-  useEffect(() => {
-    if (reduceMotion || !isDesktop) return;
-    parallaxOffset.set(scrollParallaxY.get());
-  }, [scrollParallaxY.get(), reduceMotion, isDesktop]);
-
-  // Autoplay logic with proper cleanup
-  const autoplayPausedRef = useRef(autoplayPaused || reduceMotion || !isVisible || isHovering || isDragging || focusWithin || userInteracted);
-  autoplayPausedRef.current = autoplayPaused || reduceMotion || !isVisible || isHovering || isDragging || focusWithin || userInteracted;
-
-  const tickAutoplay = useCallback(() => {
-    if (autoplayPausedRef.current) return;
-    goToNext();
-  }, []);
-
-  useEffect(() => {
-    if (autoplayPausedRef.current || reduceMotion) return;
-    const timer = setTimeout(tickAutoplay, AUTOPLAY_INTERVAL);
-    return () => clearTimeout(timer);
-  }, [activeIndex, reduceMotion, tickAutoplay]);
+  // Parallax motion values are subscribed outside render to avoid reading them
+  // while React is rendering.
+  useMotionValueEvent(scrollParallaxY, "change", (latest) => {
+    if (!reduceMotion && isDesktop) parallaxOffset.set(latest);
+  });
 
   // Premium transition with spring physics
   const goTo = useCallback((index: number, fromInteraction = true) => {
@@ -280,10 +246,41 @@ export function HeroSlideshow({
       setIsTransitioning(false);
       startKenBurns(index);
     }, reduceMotion ? 200 : TRANSITION_DURATION);
-  }, [activeIndex, count, isTransitioning, reduceMotion]);
+  }, [activeIndex, count, isTransitioning, reduceMotion, transitionProgress, dragProgress, startKenBurns]);
 
   const goToNext = useCallback(() => goTo((activeIndex + 1) % count), [activeIndex, count, goTo]);
   const goToPrev = useCallback(() => goTo((activeIndex - 1 + count) % count), [activeIndex, count, goTo]);
+
+  useEffect(() => {
+    if (
+      autoplayPaused ||
+      reduceMotion ||
+      !isVisible ||
+      isHovering ||
+      isDragging ||
+      focusWithin ||
+      userInteracted ||
+      isTransitioning
+    ) {
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      goTo((activeIndex + 1) % count, false);
+    }, AUTOPLAY_INTERVAL);
+    return () => window.clearTimeout(timer);
+  }, [
+    activeIndex,
+    autoplayPaused,
+    count,
+    focusWithin,
+    goTo,
+    isDragging,
+    isHovering,
+    isTransitioning,
+    isVisible,
+    reduceMotion,
+    userInteracted,
+  ]);
 
   // Drag/Swipe with momentum
   const handlePointerDown = useCallback((e: React.PointerEvent) => {
@@ -295,7 +292,7 @@ export function HeroSlideshow({
     dragStartRef.current = { x: e.clientX, time: Date.now(), index: activeIndex };
     setIsDragging(true);
     setAutoplayPaused(true);
-  }, [reduceMotion]);
+  }, [activeIndex, reduceMotion]);
 
   const handlePointerMove = useCallback((e: React.PointerEvent) => {
     if (!isDragging) return;
@@ -303,7 +300,7 @@ export function HeroSlideshow({
     const threshold = Math.min(120, viewportWidth * 0.18);
     const progress = Math.max(-1, Math.min(1, delta / threshold));
     dragProgress.set(progress * sign);
-  }, [isDragging, sign, viewportWidth]);
+  }, [dragProgress, isDragging, sign, viewportWidth]);
 
   const handlePointerUp = useCallback((e: React.PointerEvent) => {
     if (!isDragging) return;
@@ -330,17 +327,19 @@ export function HeroSlideshow({
     }
     setIsDragging(false);
     setAutoplayPaused(false);
-  }, [isDragging, sign, viewportWidth, goToPrev, goToNext]);
+  }, [dragProgress, isDragging, sign, viewportWidth, goToPrev, goToNext]);
 
   // Keyboard navigation
   const handleKeyDown = useCallback((e: React.KeyboardEvent) => {
     if (!focusWithin) return;
     if (e.key === "ArrowRight") {
       e.preventDefault();
-      rtl ? goToPrev() : goToNext();
+      if (rtl) goToPrev();
+      else goToNext();
     } else if (e.key === "ArrowLeft") {
       e.preventDefault();
-      rtl ? goToNext() : goToPrev();
+      if (rtl) goToNext();
+      else goToPrev();
     } else if (e.key === " " || e.key === "Enter") {
       e.preventDefault();
       setAutoplayPaused((p) => !p);
@@ -477,7 +476,7 @@ export function HeroSlideshow({
               }}
               aria-hidden="true"
             >
-              {mountedSlides.has(activeIndex) && !slideFailed.has(activeIndex) && (
+              {mountedSlides.has(activeIndex) && (
                 <SlideImage
                   slide={activeSlide}
                   locale={locale}
@@ -502,7 +501,7 @@ export function HeroSlideshow({
             }}
             aria-hidden="true"
           >
-            {mountedSlides.has(activeIndex) && !slideFailed.has(activeIndex) && (
+            {mountedSlides.has(activeIndex) && (
               <SlideImage
                 slide={activeSlide}
                 locale={locale}
@@ -525,7 +524,7 @@ export function HeroSlideshow({
                 style={{ clipPath: "inset(0 0 0 0)" }}
                 aria-hidden="true"
               >
-                {mountedSlides.has((activeIndex + 1) % count) && !slideFailed.has((activeIndex + 1) % count) && (
+                {mountedSlides.has((activeIndex + 1) % count) && (
                   <SlideImage slide={nextSlide} locale={locale} rtl={rtl} priority={false} isActive={false} />
                 )}
               </div>
@@ -537,7 +536,7 @@ export function HeroSlideshow({
                 style={{ clipPath: "inset(0 0 0 0)" }}
                 aria-hidden="true"
               >
-                {mountedSlides.has((activeIndex - 1 + count) % count) && !slideFailed.has((activeIndex - 1 + count) % count) && (
+                {mountedSlides.has((activeIndex - 1 + count) % count) && (
                   <SlideImage slide={prevSlide} locale={locale} rtl={rtl} priority={false} isActive={false} />
                 )}
               </div>
@@ -553,7 +552,6 @@ export function HeroSlideshow({
           rtl={rtl}
           reduceMotion={reduceMotion}
           isTransitioning={isTransitioning}
-          transitionDuration={TRANSITION_DURATION}
           className={cn(
             "absolute bottom-4 left-1/2 -translate-x-1/2 z-20",
             "w-full max-w-[92vw] px-4",

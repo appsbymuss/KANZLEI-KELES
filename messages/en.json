@@ -316,7 +316,7 @@
       "title": "Privacy policy | Kanzlei Keles",
       "description": "Information about personal-data processing by Kanzlei Keles.",
       "heading": "Privacy policy",
-      "intro": "DRAFT — to be confirmed by the lawyer before publication. Hosting provider: [Hosting-Anbieter: noch zu ergänzen]. Server-log retention: [Speicherdauer: noch zu ergänzen]. In the reviewed build, EmailJS and Google Analytics 4 are not configured; the contact form provides an email fallback. Any details about later activation are proposals and must be confirmed by the lawyer.",
+      "intro": "DRAFT — to be confirmed by the lawyer before publication. Hosting provider: [Hosting-Anbieter: noch zu ergänzen]. Server-log retention: [Speicherdauer: noch zu ergänzen]. In the reviewed build, Brevo and Google Analytics 4 are not configured; the contact form provides an email fallback. Any details about later activation are proposals and must be confirmed by the lawyer.",
       "items": [
         {
           "title": "Controller",
@@ -327,8 +327,8 @@
           "text": "The actual hosting provider has not yet been selected. When the site is accessed, the host processes technically necessary access data, including IP address, date/time, requested files, browser, operating system, referrer and HTTP status code, to deliver and secure the site. Provider and address: [Hosting-Anbieter: noch zu ergänzen]. Log deletion: [Speicherdauer: noch zu ergänzen]. The legal basis and processor terms must be confirmed by the lawyer for the host actually used."
         },
         {
-          "title": "Contact and EmailJS form",
-          "text": "If you contact us by email, telephone or post, we process the contact details and information you provide to handle the enquiry; voluntarily supplied documents may contain special-category data. Contact alone does not create a lawyer-client relationship. The website form processes name, email, optional phone number, area of law, subject, message, preferred language and acknowledgement of the privacy notice. No EmailJS credentials are configured in the reviewed build, so the form does not send messages. If enabled later, EmailJS may act as a processor; its contract, access, data flows, any US transfer and the transfer basis and safeguards must be reviewed by the lawyer first. Draft legal basis: Art. 6(1)(b) GDPR for steps before a mandate and otherwise Art. 6(1)(f); special-category data only under Art. 9 GDPR conditions. Do not send confidential documents."
+          "title": "Contact and Brevo form",
+          "text": "If you contact us by email, telephone or post, we process the contact details and information you provide to handle the enquiry; voluntarily supplied documents may contain special-category data. Contact alone does not create a lawyer-client relationship. The website form processes name, email, optional phone number, area of law, subject, message, preferred language and acknowledgement of the privacy notice. No Brevo credentials are configured in the reviewed build, so the form does not send messages. If enabled later, Brevo may act as a processor; its contract, access, data flows, any US transfer and the transfer basis and safeguards must be reviewed by the lawyer first. Draft legal basis: Art. 6(1)(b) GDPR for steps before a mandate and otherwise Art. 6(1)(f); special-category data only under Art. 9 GDPR conditions. Do not send confidential documents."
         },
         {
           "title": "WhatsApp",
@@ -344,11 +344,11 @@
         },
         {
           "title": "Recipients and international transfers",
-          "text": "Potential recipients include hosting and IT providers, email and communications providers, technical website services, analytics providers (only after consent) and public authorities where legally required. Processors must be engaged under Art. 28 GDPR. Transfers outside the EEA may take place only under Chapter V GDPR, for example on the basis of an adequacy decision or appropriate safeguards. Add the basis for each service actually used: [review transfer basis and safeguards]. EmailJS and GA4 are not configured in the current build."
+          "text": "Potential recipients include hosting and IT providers, email and communications providers, technical website services, analytics providers (only after consent) and public authorities where legally required. Processors must be engaged under Art. 28 GDPR. Transfers outside the EEA may take place only under Chapter V GDPR, for example on the basis of an adequacy decision or appropriate safeguards. Add the basis for each service actually used: [review transfer basis and safeguards]. Brevo and GA4 are not configured in the current build."
         },
         {
           "title": "Professional confidentiality",
-          "text": "The professional duty of confidentiality applies, in particular under § 43a(2) BRAO, § 2 BORA and § 203 StGB; § 43e BRAO is relevant when engaging external service providers. Routing legal enquiries through a third-country form service such as EmailJS raises specific secrecy and confidentiality issues. Before use, review client secrets, provider access, confidentiality commitments and § 43e BRAO. An EU-hosted form/email service or an agreed direct, encrypted channel should be considered as an alternative."
+          "text": "The professional duty of confidentiality applies, in particular under § 43a(2) BRAO, § 2 BORA and § 203 StGB; § 43e BRAO is relevant when engaging external service providers. Routing legal enquiries through a external form and email service such as Brevo raises specific secrecy and confidentiality issues. Before use, review client secrets, provider access, confidentiality commitments and § 43e BRAO. An EU-hosted form/email service or an agreed direct, encrypted channel should be considered as an alternative."
         },
         {
           "title": "Rights and supervisory authority",

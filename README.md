@@ -3,7 +3,7 @@
 ## Assumptions and architecture
 
 - `https://www.kanzlei-keles.de` is an unconfirmed canonical-domain assumption. Set `NEXT_PUBLIC_SITE_URL` to the actual domain before building and update `deploy/nginx.conf` consistently.
-- The actual hosting provider, server-log retention period, EmailJS configuration and Google Analytics property were not supplied. Visible square-bracket placeholders remain in the legal draft. Analytics is disabled by default, and EmailJS is inactive until all three IDs are configured; the form then offers `mailto:` and WhatsApp alternatives.
+- The actual hosting provider, server-log retention period, Brevo sender verification and Google Analytics property require confirmation. Analytics is disabled by default. The form sends through the server-only Brevo API; production requires the VPS contact service and a verified Brevo sender.
 - German is the source language. EN/TR/AR are convenience translations; German legal copy is binding and all language versions require review by the lawyer before launch. Arabic uses RTL direction.
 - Styling uses Tailwind CSS v4 with its official PostCSS integration, CSS `@theme` tokens and a small typed component library in `components/ui/`.
 - Motion uses the `motion` package with LazyMotion/domAnimation, and Lucide React icons use individual named imports through `components/ui/AppIcon.tsx`.
@@ -16,7 +16,7 @@
 app/                     App Router routes, metadata, sitemap and robots
 app/[locale]/             Localized static routes
 components/               Reusable components, motion wrappers, UI primitives
-config/site.ts            Firm details, analytics and EmailJS flags
+config/site.ts            Firm details, analytics and contact endpoint
 messages/{de,en,tr,ar}.json Localized navigation, UI, page, service and FAQ data
 content/                  Zod schema and validated static message loader
 lib/                      Shared className and motion helpers
@@ -24,22 +24,20 @@ deploy/                   Nginx and SSH/rsync deployment examples
 docs/                     Launch and review checklist
 public/                   Fonts, PDF placeholder, vCard and host config
 scripts/                  Image optimization, export localization and generators
-templates/                Copyable EmailJS HTML template
+server/                   Server-only Brevo contact API
 ```
 
-Next.js 16 App Router uses `output: "export"`, `trailingSlash: true`, `images.unoptimized`, route `generateStaticParams`, static metadata, and Zod validation of each locale's `/messages` JSON. `npm run build` exports pre-rendered HTML to `out/`; it does not require a Node server in production. The root `/` file is a noindex static meta-refresh page with a link/noscript fallback; Nginx separately handles the root redirect.
+Next.js 16 App Router uses `output: "export"`, `trailingSlash: true`, `images.unoptimized`, route `generateStaticParams`, and static metadata. The pages are pre-rendered to `out/`; a separate minimal Node service handles only `/api/contact`, proxied by Nginx. The root `/` file is a noindex static meta-refresh page with a link/noscript fallback; Nginx separately handles the root redirect.
 
 ## Run locally
 
-Requires Node.js 20.9+ and npm.
+Requires Node.js 20.9+ and npm. Run the static site and contact API in separate terminals:
 
 ```sh
 npm ci
-npm run dev
 ```
 
-Copy `.env.example` to `.env.local` and set the verified site origin. EmailJS public key, service ID and template ID are public browser identifiers, not secrets. Do not enable analytics until its consent and privacy details have been reviewed. Current feature flags live in `config/site.ts`.
-
+Copy `.env.example` to `.env.local`. Keep `BREVO_API_KEY` server-only, set a sender address verified in Brevo, and use the local contact endpoint values shown in the example. Run `npm run dev` in one terminal and `npm run contact:dev` in another. Do not enable analytics until its consent and privacy details have been reviewed. The API key pasted into a chat should be rotated before production use.
 ## Content and extension
 
 - Edit `messages/{locale}.json` for page titles/descriptions, localized slugs, page copy, service summaries, sub-services, FAQ drafts, process steps, UI labels and download labels. Zod validation runs during import/build; each locale needs the same route keys and service IDs.
@@ -64,49 +62,31 @@ The audit checks all exported locale documents for exactly one H1, unique titles
 
 ## Contact form and confidentiality
 
-The contact form uses React Hook Form + Zod, EmailJS browser delivery, a hidden honeypot and a simple 30-second localStorage throttle. The throttle is client-side and can be bypassed; static export cannot provide server-side validation or abuse protection. The EmailJS template to copy into the service dashboard is `templates/emailjs-template.html`.
+The contact form uses React Hook Form + Zod, a hidden honeypot, a client-side 30-second convenience throttle, and server-side validation and in-memory rate limiting. A minimal Node service sends plain-text enquiries to Brevo’s transactional email API using a server-only API key. The recipient is the firm email address; the visitor address is set only as `replyTo`. SMTP and MCP credentials are not used.
 
-Do not request confidential files or sensitive case details through this form. Routing legal inquiries through a third-country form service raises confidentiality and secrecy questions under Â§ 43a(2) BRAO, Â§ 203 StGB and Â§ 43e BRAO. Before configuring EmailJS, have counsel review the processor relationship, access controls, contract, actual data flows, US-transfer basis and safeguards. An EU-hosted form or an agreed direct/encrypted channel is an alternative to assess. The plain email fallback is not represented as encrypted.
-
+Do not request confidential files or sensitive case details through this form. Before use, counsel must review Brevo’s processor role, contract, access controls, actual data flows, retention, transfer basis and safeguards, plus professional confidentiality requirements under § 43a(2) BRAO, § 203 StGB and § 43e BRAO. The sender address must be verified in Brevo. The plain email fallback is not represented as encrypted.
 ## Hosting and deployment
 
-The export cannot implement request-time middleware, server redirects/headers, API routes, runtime cookies, dynamic server behavior, server-side form handling, or Next image optimization. The Linux VPS/Nginx layer provides HTTPS, redirects, headers, compression, cache policy, error handling and static file serving. Replace `example.de` and certificate paths in `deploy/nginx.conf` before installing it. Its `map` directives belong in Nginx's `http {}` context. The config redirects HTTP to HTTPS, `www` to the chosen apex, and `/` to the supported leading `Accept-Language` locale (German by default); `public/_redirects` and `_headers` are host-specific starting points for Cloudflare Pages/Netlify.
+The website pages remain static exports; the contact API runs as a separate Node service on the Linux VPS. Nginx serves the export and proxies only `/api/contact` to `127.0.0.1:4000`. Static hosts such as Cloudflare Pages or Netlify need a separate serverless/API implementation and cannot use this VPS service configuration as-is. Replace `example.de` and certificate paths in `deploy/nginx.conf` before installing it. Its `map` directives belong in Nginx’s `http {}` context.
 
 ### Ubuntu/Debian VPS with Nginx and Certbot
 
-Point both domain records to the EU/German VPS. Initially install only the HTTP challenge server from `deploy/nginx.conf`, then issue the certificate:
+Install Nginx, Certbot and a supported Node.js runtime. Point both domain records to the VPS. Create the private environment file before first deployment:
 
 ```sh
-sudo apt update
-sudo apt install nginx certbot python3-certbot-nginx
-sudo mkdir -p /var/www/certbot /var/www/kanzlei/releases
-sudo nginx -t
-sudo systemctl reload nginx
-sudo certbot --nginx -d example.de -d www.example.de
-sudo systemctl enable --now certbot.timer
-sudo certbot renew --dry-run
+scp deploy/contact-api.env.example deploy@example.de:/tmp/contact-api.env.example
+ssh deploy@example.de 'sudo install -d -m 0750 /etc/kanzlei && sudo install -o root -g root -m 0600 /tmp/contact-api.env.example /etc/kanzlei/contact-api.env'
+ssh -t deploy@example.de 'sudoedit /etc/kanzlei/contact-api.env'
 ```
 
-After issuance, enable the HTTPS server blocks, replace `example.de`, set the document root to `/var/www/kanzlei/current`, and run:
+Set a newly rotated Brevo API key and a sender address already verified in Brevo. Keep this file out of the repository and restrict deploy-account sudo to the systemd operations required by `deploy/deploy.sh`. Initially install only the HTTP challenge server from `deploy/nginx.conf`, issue the certificate, then enable the HTTPS blocks and reload Nginx.
 
-```sh
-sudo nginx -t
-sudo systemctl reload nginx
-```
-
-`deploy/deploy.sh` runs `npm ci`, lint, typecheck and build, then rsyncs `out/` to a timestamped release and atomically switches the `current` symlink. Set `SERVER=deploy@example.de` and verify SSH permissions before running it. Retain the five newest releases for rollback. Nginx enables gzip; Brotli directives should only be enabled if the selected Nginx package has the Brotli module installed.
-
-For Cloudflare Pages/Netlify, use build command `npm ci && npm run lint && npm run typecheck && npm run build` and publish directory `out`. Verify that the provider applies its `_headers`/`_redirects`, TLS and cache rules as intended.
-
-## EmailJS template fields
-
-Configure the template with `firstName`, `lastName`, `email`, `phone`, `area`, `subject`, `language`, `privacy` and `message`. Use the template in `templates/emailjs-template.html`; verify escaped HTML output and recipient restrictions in EmailJS before enabling delivery.
-
+`deploy/deploy.sh` runs `npm ci`, lint, typecheck and build, uploads `out/` and the contact server to a timestamped release, atomically switches `current`, installs/reloads the systemd unit and checks its health. Set `SERVER=deploy@example.de`; the deployment account needs SSH/rsync access and permission to install the service unit, reload/restart it, and enable it. Retain the five newest releases for rollback. Nginx enables gzip; Brotli directives should only be enabled if the selected Nginx package has the module installed.
 ## Required review before launch
 
 - Confirm the domain and www/apex policy; set `NEXT_PUBLIC_SITE_URL` before export.
 - Replace `[Hosting-Anbieter: noch zu ergÃ¤nzen]`, `[Speicherdauer: noch zu ergÃ¤nzen]`, transfer-guarantee and other bracketed placeholders using verified operational details; update privacy text for the actual host, email, consent and analytics configuration.
-- Confirm whether EmailJS may be used for confidential legal inquiries; otherwise choose an EU-hosted alternative. Configure and test the service only after the confidentiality review.
+- Confirm Brevo sender verification and counsel approval of its confidentiality, processor, transfer and retention details before production use.
 - Keep `analytics.enabled` false until GA4, consent, privacy text and the configured measurement ID are lawyer-approved. With the flag false, both consent UI and analytics scripts are omitted.
 - Replace the PDF placeholder with the approved power of attorney. Confirm font licensing if a specific display font is desired.
 - Lawyer review all German service, FAQ, privacy and legal copy and all convenience translations. Verify the supplied DDG, professional rules, bar association, insurance and dispute-resolution disclosures.
@@ -116,4 +96,4 @@ Configure the template with `firstName`, `lastName`, `email`, `phone`, `area`, `
 
 ## Static-export limits
 
-Static export emits files only. It cannot dynamically redirect/serve headers, authenticate, keep secrets in browser code, enforce request-time rate limits, receive form posts without a third party, read request cookies, or create runtime pages. EmailJS is a browser-to-third-party call; if no credentials are configured, the form reports delivery failure and users can use the visible mailto/WhatsApp alternatives. Nginx or the static host must provide HTTPS, redirects, headers, caching and compression.
+Static export emits the website pages only. It cannot hold secrets or receive form submissions itself. The VPS contact service validates requests, applies a basic in-memory rate limit, and calls Brevo; the Nginx proxy and systemd unit must be deployed and running for submissions to work. A multi-instance or serverless deployment needs a shared rate limiter and a corresponding server-side endpoint.

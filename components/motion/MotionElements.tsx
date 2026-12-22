@@ -17,7 +17,6 @@ import { cn } from "@/lib/cn";
 import {
   motionTokens,
   revealVariants,
-  staggerItemVariants,
   staggerVariants,
 } from "@/lib/motion";
 import { useDirection } from "@/lib/direction";

@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export function useScrollDirection(threshold = 8) {
   const [direction, setDirection] = useState<"up" | "down">("up");
   const [lastScrollY, setLastScrollY] = useState(0);
-  const [ticking, setTicking] = useState(false);
+  const ticking = useRef(false);
 
   useEffect(() => {
     const update = () => {
@@ -16,12 +16,12 @@ export function useScrollDirection(threshold = 8) {
         setDirection(delta > 0 ? "down" : "up");
         setLastScrollY(scrollY);
       }
-      setTicking(false);
+      ticking.current = false;
     };
 
     const onScroll = () => {
-      if (!ticking) {
-        setTicking(true);
+      if (!ticking.current) {
+        ticking.current = true;
         window.requestAnimationFrame(update);
       }
     };

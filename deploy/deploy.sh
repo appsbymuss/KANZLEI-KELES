@@ -14,10 +14,14 @@ npm run build
 
 ssh "$SERVER" "mkdir -p '${REMOTE_RELEASE}'"
 rsync -az --delete ./out/ "${SERVER}:${REMOTE_RELEASE}/"
+ssh "$SERVER" "mkdir -p '${REMOTE_RELEASE}/server'"
+rsync -az ./server/contact.mjs "${SERVER}:${REMOTE_RELEASE}/server/contact.mjs"
 
 # Atomically switch the live symlink. Roll back by pointing current back to
 # /var/www/kanzlei/releases/<previous-release> and atomically renaming the link.
 ssh "$SERVER" "ln -sfn 'releases/${RELEASE}' '${REMOTE_BASE}/current.next' && mv -Tf '${REMOTE_BASE}/current.next' '${REMOTE_BASE}/current'"
+rsync -az deploy/kanzlei-contact-api.service "${SERVER}:${REMOTE_BASE}/contact-api.service"
+ssh "$SERVER" 'sudo install -m 0644 /var/www/kanzlei/contact-api.service /etc/systemd/system/kanzlei-contact-api.service && sudo systemctl daemon-reload && sudo systemctl enable --now kanzlei-contact-api && curl --fail --silent http://127.0.0.1:4000/health >/dev/null'
 
 # Keep only the five newest release directories.
 ssh "$SERVER" 'bash -s' <<'REMOTE_CLEANUP'

@@ -79,7 +79,6 @@ export const PARALLAX_FACTOR = 0.08;
  * Get localized alt text for a slide
  */
 export function getSlideAlt(locale: Locale, slide: HeroSlide): string {
-  const messages = (globalThis as unknown as { __MESSAGES__?: Record<string, unknown> }).__MESSAGES__;
   // This will be replaced by actual message lookup in the component
   return `hero.${slide.altKey}`;
 }

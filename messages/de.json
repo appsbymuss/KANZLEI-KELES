@@ -312,7 +312,7 @@
       "title": "Datenschutzerklärung | Kanzlei Keles",
       "description": "Informationen zur Verarbeitung personenbezogener Daten durch die Kanzlei Keles.",
       "heading": "Datenschutzerklärung",
-      "intro": "ENTWURF – vor Veröffentlichung durch die Rechtsanwältin zu bestätigen. Hosting-Anbieter: [Hosting-Anbieter: noch zu ergänzen]. Server-Logfile-Speicherdauer: [Speicherdauer: noch zu ergänzen]. Im geprüften Build sind EmailJS und Google Analytics 4 nicht konfiguriert; das Kontaktformular bietet den E-Mail-Fallback. Angaben zu einer späteren Aktivierung sind Vorschläge und durch die Rechtsanwältin zu bestätigen.",
+      "intro": "ENTWURF – vor Veröffentlichung durch die Rechtsanwältin zu bestätigen. Hosting-Anbieter: [Hosting-Anbieter: noch zu ergänzen]. Server-Logfile-Speicherdauer: [Speicherdauer: noch zu ergänzen]. Im geprüften Build sind Brevo und Google Analytics 4 nicht konfiguriert; das Kontaktformular bietet den E-Mail-Fallback. Angaben zu einer späteren Aktivierung sind Vorschläge und durch die Rechtsanwältin zu bestätigen.",
       "items": [
         {
           "title": "Verantwortliche Stelle",
@@ -324,7 +324,7 @@
         },
         {
           "title": "Kontaktaufnahme und Kontaktformular",
-          "text": "Bei Kontakt per E-Mail, Telefon oder Post verarbeiten wir Ihre mitgeteilten Kontaktdaten und den Inhalt zur Bearbeitung der Anfrage; freiwillig übermittelte Unterlagen können besondere Kategorien personenbezogener Daten enthalten. Die Kontaktaufnahme begründet kein Mandat. Das Website-Formular verarbeitet Name, E-Mail, optional Telefonnummer, Rechtsgebiet, Betreff, Nachricht, bevorzugte Sprache und die Bestätigung des Datenschutzhinweises. Im geprüften Build sind keine EmailJS-Zugangswerte konfiguriert; ein Versand über das Formular findet daher nicht statt. Bei späterer Aktivierung wäre EmailJS ein möglicher Auftragsverarbeiter; Vertrag, Zugriffe, Datenflüsse, eine mögliche US-Übermittlung sowie deren Grundlage und Garantien müssen vorab anwaltlich geprüft werden. Rechtsgrundlage als Entwurf: Art. 6 Abs. 1 lit. b DSGVO bei Mandatsanbahnung, sonst Art. 6 Abs. 1 lit. f DSGVO; besondere Kategorien nur nach den Voraussetzungen des Art. 9 DSGVO. Bitte keine vertraulichen Unterlagen übermitteln."
+          "text": "Bei Kontakt per E-Mail, Telefon oder Post verarbeiten wir Ihre mitgeteilten Kontaktdaten und den Inhalt zur Bearbeitung der Anfrage; freiwillig übermittelte Unterlagen können besondere Kategorien personenbezogener Daten enthalten. Die Kontaktaufnahme begründet kein Mandat. Das Website-Formular verarbeitet Name, E-Mail, optional Telefonnummer, Rechtsgebiet, Betreff, Nachricht, bevorzugte Sprache und die Bestätigung des Datenschutzhinweises. Im geprüften Build sind keine Brevo-Zugangswerte konfiguriert; ein Versand über das Formular findet daher nicht statt. Bei späterer Aktivierung wäre Brevo ein möglicher Auftragsverarbeiter; Vertrag, Zugriffe, Datenflüsse, eine mögliche US-Übermittlung sowie deren Grundlage und Garantien müssen vorab anwaltlich geprüft werden. Rechtsgrundlage als Entwurf: Art. 6 Abs. 1 lit. b DSGVO bei Mandatsanbahnung, sonst Art. 6 Abs. 1 lit. f DSGVO; besondere Kategorien nur nach den Voraussetzungen des Art. 9 DSGVO. Bitte keine vertraulichen Unterlagen übermitteln."
         },
         {
           "title": "WhatsApp",
@@ -340,11 +340,11 @@
         },
         {
           "title": "Empfänger und Drittlandübermittlungen",
-          "text": "Mögliche Empfänger sind Hosting- und IT-Dienstleister, E-Mail- und Kommunikationsanbieter, technische Website-Dienste, Analyseanbieter (nur nach Einwilligung) sowie Behörden bei gesetzlicher Verpflichtung. Auftragsverarbeiter müssen nach Art. 28 DSGVO eingebunden werden. Drittlandübermittlungen dürfen nur nach Art. 44 ff. DSGVO erfolgen, etwa auf Grundlage eines Angemessenheitsbeschlusses oder geeigneter Garantien. Die konkrete Grundlage für jeden tatsächlich eingesetzten Dienst ist zu ergänzen: [Drittlandgrundlage und Garantien prüfen]. Im aktuellen Build sind EmailJS und GA4 nicht konfiguriert."
+          "text": "Mögliche Empfänger sind Hosting- und IT-Dienstleister, E-Mail- und Kommunikationsanbieter, technische Website-Dienste, Analyseanbieter (nur nach Einwilligung) sowie Behörden bei gesetzlicher Verpflichtung. Auftragsverarbeiter müssen nach Art. 28 DSGVO eingebunden werden. Drittlandübermittlungen dürfen nur nach Art. 44 ff. DSGVO erfolgen, etwa auf Grundlage eines Angemessenheitsbeschlusses oder geeigneter Garantien. Die konkrete Grundlage für jeden tatsächlich eingesetzten Dienst ist zu ergänzen: [Drittlandgrundlage und Garantien prüfen]. Im aktuellen Build sind Brevo und GA4 nicht konfiguriert."
         },
         {
           "title": "Anwaltliche Verschwiegenheit",
-          "text": "Es gelten insbesondere § 43a Abs. 2 BRAO, § 2 BORA, § 203 StGB und bei externen Dienstleistern § 43e BRAO. Die Übermittlung anwaltlicher Anfragen über einen Drittland-Formulardienst wie EmailJS wirft besondere Verschwiegenheits- und Geheimnisschutzfragen auf. Vor Einsatz sind Mandantengeheimnisse, Dienstleisterzugriff, Vertraulichkeitsverpflichtungen und § 43e BRAO zu prüfen. EU-gehostetes Formular/E-Mail oder direkte, verschlüsselte Übermittlung sollte als Alternative geprüft werden."
+          "text": "Es gelten insbesondere § 43a Abs. 2 BRAO, § 2 BORA, § 203 StGB und bei externen Dienstleistern § 43e BRAO. Die Übermittlung anwaltlicher Anfragen über einen externen Form- und E-Mail-Dienst wie Brevo wirft besondere Verschwiegenheits- und Geheimnisschutzfragen auf. Vor Einsatz sind Mandantengeheimnisse, Dienstleisterzugriff, Vertraulichkeitsverpflichtungen und § 43e BRAO zu prüfen. EU-gehostetes Formular/E-Mail oder direkte, verschlüsselte Übermittlung sollte als Alternative geprüft werden."
         },
         {
           "title": "Rechte, Speicherdauer und Aufsicht",
@@ -352,7 +352,7 @@
         },
         {
           "title": "Weitere Hinweise",
-          "text": "Die Website verwendet TLS-Verschlüsselung. Es findet keine automatisierte Entscheidungsfindung nach Art. 22 DSGVO statt. Stand: November 2026. Abweichungen zwischen diesem Entwurf und der tatsächlich eingerichteten Website sind vor Veröffentlichung zu korrigieren; insbesondere Hosting, E-Mail, EmailJS, Analytics, Consent und Aufbewahrungsfristen."
+          "text": "Die Website verwendet TLS-Verschlüsselung. Es findet keine automatisierte Entscheidungsfindung nach Art. 22 DSGVO statt. Stand: November 2026. Abweichungen zwischen diesem Entwurf und der tatsächlich eingerichteten Website sind vor Veröffentlichung zu korrigieren; insbesondere Hosting, E-Mail, Brevo, Analytics, Consent und Aufbewahrungsfristen."
         }
       ],
       "faqs": []

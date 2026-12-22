@@ -40,6 +40,7 @@ export function Logo({
       size={size}
       className={cn("shrink-0", className)}
       ariaLabel={ariaLabel}
+      variant={variant}
       style={style}
     />
   );

@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect } from "react";
 import * as m from "motion/react-m";
 import { useReducedMotion, useMotionValue, useSpring } from "motion/react";
 import { cn } from "@/lib/cn";
 import type { Locale } from "@/config/site";
 import { content } from "@/content";
-import { AUTOPLAY_INTERVAL, TRANSITION_DURATION } from "@/content/hero";
+import { AUTOPLAY_INTERVAL } from "@/content/hero";
 
 interface HeroProgressProps {
   activeIndex: number;
@@ -15,7 +15,6 @@ interface HeroProgressProps {
   rtl: boolean;
   reduceMotion: boolean;
   isTransitioning: boolean;
-  transitionDuration: number;
   className?: string;
 }
 
@@ -26,7 +25,6 @@ export function HeroProgress({
   rtl,
   reduceMotion,
   isTransitioning,
-  transitionDuration,
   className,
 }: HeroProgressProps) {
   const ui = content[locale].ui;
@@ -39,41 +37,18 @@ export function HeroProgress({
   const progressSpring = useSpring(progress, springConfig);
 
   // Rolling counter digits
-  const [currentSlide, setCurrentSlide] = useState(activeIndex + 1);
-
-  // Start/reset progress animation
-  const startProgress = () => {
-    if (isReduced) {
-      progress.set(0);
-      progress.jump(1);
-      return;
-    }
-    progress.set(0);
-    // Animate to 1 over AUTOPLAY_INTERVAL via spring config
-    progress.set(1);
-  };
-
-  const resetProgress = () => {
-    progress.set(0);
-  };
+  const currentSlide = activeIndex + 1;
 
   // Update progress on slide change
   useEffect(() => {
     if (isTransitioning) {
-      resetProgress();
-    } else {
-      startProgress();
+      progress.set(0);
+      return;
     }
-  }, [activeIndex, isTransitioning]);
-
-  // Update counter with rolling animation
-  useEffect(() => {
-    setCurrentSlide(activeIndex + 1);
-  }, [activeIndex]);
-
-  // Segment fill direction
-  const fillDirection = rtl ? "right" : "left";
-  const segmentWidth = 100 / count;
+    progress.set(0);
+    if (isReduced) progress.jump(1);
+    else progress.set(1);
+  }, [activeIndex, isReduced, isTransitioning, progress]);
 
   return (
     <div

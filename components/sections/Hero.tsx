@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useReducedMotion } from 'motion/react';
 import {
   AnimatePresence,
@@ -19,11 +20,8 @@ const PHONE = '015254673186';
 const PHONE_CLEAN = '015254673186';
 
 const CLD = 'https://res.cloudinary.com/afpwabxm/image/upload';
-const WIDTHS = [640, 1024, 1600, 1920, 2400];
 const src = (file: string, w: number) =>
   `${CLD}/f_auto,q_auto,c_limit,w_${w}/v1797179622/${file}`;
-const srcSet = (file: string) =>
-  WIDTHS.map((w) => `${src(file, w)} ${w}w`).join(', ');
 
 // Enhanced slide data with per-slide content for overlay text
 const slides = [
@@ -45,7 +43,7 @@ const slides = [
     id: 'ausland',
     file: 'Hero-slider2.jpg',
     position: '50% 40%',
-    href: '/rechtsgebiete/auslaenderrecht',
+    href: '/auslaenderrecht',
     textAlign: 'start',
     overlay: {
       eyebrow: 'slides.ausland.eyebrow',
@@ -121,12 +119,10 @@ export function Hero({ locale }: { locale: Locale }) {
   const reduce = useReducedMotion();
 
   const [index, setIndex] = useState(0);
-  const [visited, setVisited] = useState<number[]>([0]);
   const [userPaused, setUserPaused] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
   const [inView, setInView] = useState(true);
-  const [mounted, setMounted] = useState(false);
 
   const rootRef = useRef<HTMLElement>(null);
   const touchX = useRef<number | null>(null);
@@ -163,7 +159,16 @@ export function Hero({ locale }: { locale: Locale }) {
         progress.set(0);
         setIndex(((i % total) + total) % total);
       }, reduceMotion ? 150 : 300);
-    }, [progress, total, reduceMotion]);
+    }, [
+      contentOpacity,
+      contentY,
+      index,
+      progress,
+      reduceMotion,
+      slideScale,
+      slideY,
+      total,
+    ]);
 
   // Single autoplay loop with requestAnimationFrame
   useEffect(() => {
@@ -186,14 +191,6 @@ export function Hero({ locale }: { locale: Locale }) {
     return () => cancelAnimationFrame(raf);
   }, [playing, progress, total]);
 
-  // Mount images progressively
-  useEffect(() => {
-    setVisited((v) => {
-      const s = new Set([...v, index, (index + 1) % total]);
-      return s.size === v.length ? v : Array.from(s);
-    });
-  }, [index, total]);
-
   // Pause when scrolled out of view
   useEffect(() => {
     const el = rootRef.current;
@@ -207,7 +204,7 @@ export function Hero({ locale }: { locale: Locale }) {
 
   // Content animation orchestration on progress change
   useMotionValueEvent(progress, 'change', (latest) => {
-    if (latest === 0 && mounted) {
+    if (latest === 0) {
       // New slide - animate in
       slideY.set(0);
       contentOpacity.set(1);
@@ -218,31 +215,11 @@ export function Hero({ locale }: { locale: Locale }) {
 
   // Initial mount
   useEffect(() => {
-    setMounted(true);
     // Initial content animation
     contentOpacity.set(1);
     contentY.set(0);
     overlayOpacity.set(1);
-  }, []);
-
-  // Initial visited
-  useEffect(() => {
-    setVisited((v) => {
-      const s = new Set([...v, index, (index + 1) % total]);
-      return s.size === v.length ? v : Array.from(s);
-    });
-  }, [index, total]);
-
-  // Intersection observer
-  useEffect(() => {
-    const el = rootRef.current;
-    if (!el) return;
-    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), {
-      threshold: 0.25,
-    });
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
+  }, [contentOpacity, contentY, overlayOpacity]);
 
   const step = (d: 1 | -1) => goTo(index + d);
 
@@ -263,9 +240,6 @@ export function Hero({ locale }: { locale: Locale }) {
   };
 
   // Text container alignment based on slide and RTL
-  const textAlignClass = rtl ? 'text-end' : 'text-start';
-  const textContainerClass = `max-w-3xl ${textAlignClass} ${rtl ? 'mr-auto' : 'ml-auto'}`;
-
   return (
     <section
       ref={rootRef}
@@ -286,7 +260,7 @@ export function Hero({ locale }: { locale: Locale }) {
       {/* Background Images Layer */}
       <div className="absolute inset-0 -z-10" aria-hidden="true">
         {slides.map((s, i) => {
-          if (!visited.includes(i)) return null;
+          if (![index, (index + 1) % total, (index - 1 + total) % total].includes(i)) return null;
           const active = i === index;
           return (
             <m.div
@@ -307,9 +281,10 @@ export function Hero({ locale }: { locale: Locale }) {
                 willChange: 'transform',
               }}
             >
-              <img
+              <Image
+                fill
+                unoptimized
                 src={src(s.file, 1920)}
-                srcSet={srcSet(s.file)}
                 sizes="100vw"
                 alt=""
                 decoding="async"
@@ -403,7 +378,7 @@ export function Hero({ locale }: { locale: Locale }) {
 
       {/* Content Layer - Text overlays on images - CENTERED */}
       <m.div
-        className="relative z-10 flex min-h-[inherit] max-w-7xl w-full flex-col justify-center items-center px-6 pb-40 pt-20 sm:px-10 lg:px-16"
+        className="relative z-10 mx-auto flex min-h-[inherit] w-full max-w-7xl flex-col items-center justify-center px-6 pb-40 pt-20 sm:px-10 lg:px-16"
         style={{
           opacity: contentOpacity,
           y: contentY,
@@ -416,16 +391,16 @@ export function Hero({ locale }: { locale: Locale }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.8, ease: EASE }}
-            className="max-w-3xl w-full text-center"
+            className="w-full max-w-6xl text-center"
             style={{
               y: slideY,
               scale: slideScale,
             }}
           >
             {/* Eyebrow with gold accent line - premium styling */}
-            <p className="mb-6 flex items-center justify-center gap-4 text-[11px] font-medium uppercase tracking-[0.24em] !text-paper rtl:tracking-normal">
+            <p className="mb-5 flex items-center justify-center gap-3 text-[clamp(0.625rem,1.2vw,0.75rem)] font-medium uppercase tracking-[0.16em] !text-paper sm:mb-6 sm:gap-4 sm:tracking-[0.24em] rtl:tracking-normal">
               <span
-                className="h-px w-16 bg-gradient-to-r from-gold-500 via-gold-300 to-gold-500"
+                className="h-px w-8 bg-gradient-to-r from-gold-500 via-gold-300 to-gold-500 sm:w-16"
                 aria-hidden="true"
               />
               {slideData.eyebrow}
@@ -433,7 +408,7 @@ export function Hero({ locale }: { locale: Locale }) {
 
             {/* Headline - premium serif with gold gradient accent word */}
             <h1
-              className="font-serif text-[clamp(2.8rem,8vw,7rem)] font-light leading-[1.02] tracking-tight [text-wrap:balance] rtl:font-arabic rtl:tracking-normal mb-8"
+              className="mx-auto mb-8 pb-[0.08em] font-serif text-[clamp(2.2rem,5.4vw,5rem)] font-light leading-[1.18] tracking-tight [text-wrap:balance] [hyphens:auto] sm:mb-10 rtl:font-arabic rtl:tracking-normal"
               dangerouslySetInnerHTML={{ __html: slideData.title }}
               style={{
                 // Gold gradient for <em> words
@@ -447,7 +422,7 @@ export function Hero({ locale }: { locale: Locale }) {
             />
 
             {/* Body text - premium readability - no navy, pure cream/gold */}
-            <p className="max-w-xl text-base leading-relaxed !text-paper sm:text-lg mb-10" style={{
+            <p className="mx-auto mb-8 max-w-[42ch] text-[clamp(1rem,1.3vw,1.125rem)] leading-[1.65] !text-paper sm:mb-10" style={{
               textShadow: '0 1px 20px rgba(0,0,0,0.3)',
               fontWeight: 300,
               letterSpacing: '0.01em',
@@ -460,7 +435,7 @@ export function Hero({ locale }: { locale: Locale }) {
               {/* Primary CTA - Premium button with shine effect */}
               <Link
                 href={`/${locale}${slide.href}`}
-                className={`group relative inline-flex items-center gap-3 bg-gradient-to-r from-gold-600 to-gold-500 px-10 py-4.5 text-xs font-medium uppercase tracking-[0.18em] text-white overflow-hidden transition-all duration-500 hover:from-gold-500 hover:to-gold-400 hover:shadow-[0_0_40px_rgba(154,125,79,0.4)] rtl:tracking-normal ${ring}`}
+                className={`group relative inline-flex items-center gap-2.5 overflow-hidden bg-gradient-to-r from-gold-600 to-gold-500 px-6 py-3.5 text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-white transition-all duration-500 hover:from-gold-500 hover:to-gold-400 hover:shadow-[0_0_40px_rgba(154,125,79,0.4)] sm:gap-3 sm:px-10 sm:py-4.5 sm:text-xs sm:tracking-[0.18em] rtl:tracking-normal ${ring}`}
               >
                 <span className="relative z-10 flex items-center gap-3">
                   {slideData.cta}

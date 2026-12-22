@@ -1,12 +1,10 @@
 "use client";
 
-import * as m from "motion/react-m";
 import { useReducedMotion } from "motion/react";
 import { Magnetic } from "@/components/motion/MotionElements";
 import { AppIcon } from "@/components/ui";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { motionTokens } from "@/lib/motion";
 import type { Locale } from "@/config/site";
 import { content } from "@/content";
 

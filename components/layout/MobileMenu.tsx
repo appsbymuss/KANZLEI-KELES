@@ -30,31 +30,6 @@ interface MobileMenuProps {
   triggerRef: React.RefObject<HTMLButtonElement | null>;
 }
 
-const serviceIcons: Record<
-  string,
-  React.ComponentType<{
-    size?: number;
-    strokeWidth?: number;
-    className?: string;
-  }>
-> = {
-  auslaenderrecht: () => <Globe2 />,
-  verkehrsrecht: () => <CarFront />,
-  arbeitsrecht: () => <BriefcaseBusiness />,
-  familienrecht: () => <HeartHandshake />,
-  mietrecht: () => <House />,
-  strafrecht: () => <Scale />,
-};
-
-import {
-  Globe2,
-  CarFront,
-  BriefcaseBusiness,
-  HeartHandshake,
-  House,
-  Scale,
-} from "lucide-react";
-
 export function MobileMenu({
   locale,
   isOpen,
@@ -103,7 +78,7 @@ export function MobileMenu({
       document.removeEventListener("keydown", handleKeyDown);
       document.body.style.overflow = "";
     };
-  }, [isOpen, onClose, triggerRef, services.length]);
+  }, [focusedIndex, isOpen, onClose, triggerRef, services.length]);
 
   useEffect(() => {
     if (isOpen && !reduceMotion) {
@@ -188,9 +163,7 @@ export function MobileMenu({
               <div className="border-champagne-500/20 my-4 border-t" />
 
               {services.map((service, index) => {
-                const IconComponent =
-                  serviceIcons[service.id] || (() => <Scale />);
-                const isExpanded = expandedService === service.id;
+                                const isExpanded = expandedService === service.id;
                 const linkIndex = index + 1;
                 return (
                   <div key={service.id} className="space-y-2">

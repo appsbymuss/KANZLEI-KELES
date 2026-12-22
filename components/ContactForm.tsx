@@ -1,10 +1,9 @@
 "use client";
 
-import emailjs from "@emailjs/browser";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
-import { useRef, useState } from "react";
+import { useState } from "react";
 import * as m from "motion/react-m";
 import { site, type Locale } from "@/config/site";
 import { content } from "@/content";
@@ -40,7 +39,6 @@ export function ContactForm({
   privacyUrl: string;
 }) {
   const ui = content[locale].ui;
-  const formRef = useRef<HTMLFormElement>(null);
   const [status, setStatus] = useState<"idle" | "sent" | "error">("idle");
   const [busy, setBusy] = useState(false);
   const {
@@ -63,9 +61,7 @@ export function ContactForm({
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     await handleSubmit(async (values) => {
-      const form = formRef.current;
       if (
-        !form ||
         !content[locale].services.some((service) => service.id === values.area)
       ) {
         setStatus("error");
@@ -88,39 +84,12 @@ export function ContactForm({
 
       setBusy(true);
       try {
-        if (
-          !site.emailjs.publicKey ||
-          !site.emailjs.serviceId ||
-          !site.emailjs.templateId
-        ) {
-          throw new Error(
-            "EmailJS is not configured; use the email fallback below.",
-          );
-        }
-        await emailjs.sendForm(
-          site.emailjs.serviceId,
-          site.emailjs.templateId,
-          form,
-          {
-            publicKey: site.emailjs.publicKey,
-          },
-        );
-        if (site.emailjs.autoReplyTemplateId) {
-          try {
-            await emailjs.sendForm(
-              site.emailjs.serviceId,
-              site.emailjs.autoReplyTemplateId,
-              form,
-              {
-                publicKey: site.emailjs.publicKey,
-              },
-            );
-          } catch (error) {
-            // The enquiry was delivered; don't report it as failed just because
-            // the optional acknowledgement email could not be sent.
-            console.error("EmailJS auto-reply failed", error);
-          }
-        }
+        const response = await fetch(site.contactApiUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(values),
+        });
+        if (!response.ok) throw new Error("Contact request failed");
         try {
           window.localStorage.setItem(rateLimitKey, String(Date.now()));
         } catch {
@@ -134,7 +103,6 @@ export function ContactForm({
           message: "",
           website: "",
         });
-        form.reset();
         setStatus("sent");
       } catch {
         setStatus("error");
@@ -146,7 +114,7 @@ export function ContactForm({
 
   const services = content[locale].services;
   return (
-    <form ref={formRef} className="grid gap-6" onSubmit={submit} noValidate>
+    <form className="grid gap-6" onSubmit={submit} noValidate>
       <Heading level="h2" className="text-2xl">
         {ui.formTitle}
       </Heading>

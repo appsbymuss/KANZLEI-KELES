@@ -15,13 +15,10 @@ export const site = {
     enabled: false,
     measurementId: process.env.NEXT_PUBLIC_GA_ID ?? "",
   },
-  emailjs: {
-    publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "",
-    serviceId: process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ?? "",
-    templateId: process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID ?? "",
-    autoReplyTemplateId:
-      process.env.NEXT_PUBLIC_EMAILJS_AUTO_REPLY_TEMPLATE_ID ?? "",
-  },
+  contactApiUrl:
+    process.env.NODE_ENV === "development"
+      ? (process.env.NEXT_PUBLIC_CONTACT_API_URL ?? "/api/contact")
+      : "/api/contact",
 } as const;
 
 export const locales = ["de", "en", "tr", "ar"] as const;

@@ -1,53 +1,31 @@
-# Static deployment (Nginx + Certbot)
+# Static site and contact API deployment (Nginx + Certbot)
 
-This project uses Next.js App Router with `output: "export"`; production serves files from `out/` and does not run a Next.js server. Keep the canonical host synchronized between `NEXT_PUBLIC_SITE_URL`, the Nginx server names, certificate names, and the values in `config/site.ts`. The source currently carries an unverified example domain; do not issue a certificate until the client confirms the real domain.
+The website remains a Next.js `output: "export"` static build. A small separate Node service provides the Brevo-backed `/api/contact` endpoint; Nginx serves static files and proxies that endpoint to `127.0.0.1:4000`. Keep the canonical host synchronized with `NEXT_PUBLIC_SITE_URL`, Nginx and the TLS certificate names.
 
-## Build
+## Local development
 
-```sh
-npm ci
-npm run lint
-npm run typecheck
-npm run build
-node scripts/audit-export.mjs
-```
+Run `npm run dev` and `npm run contact:dev` in separate terminals. Copy `.env.example` to `.env.local`, set `BREVO_API_KEY` to a server-only Brevo API key and set `BREVO_SENDER_EMAIL` to a verified Brevo sender. Do not use `NEXT_PUBLIC_` for secrets.
 
-The build optimizes any source images, runs `next build`, then localizes exported `<html lang>`/`dir` attributes. `out/` contains the static locale directories, assets, `404.html`, `sitemap.xml`, and `robots.txt`.
+## VPS setup
 
-## Nginx and HTTPS
-
-Use an EU/German VPS and point both apex and `www` DNS records to it. The supplied [Nginx configuration](../deploy/nginx.conf) contains a language map that must be included at Nginx `http {}` scope. Before installing, replace every example hostname and certificate path with the client-confirmed values. Begin with its HTTP challenge/redirect server only:
+Use an Ubuntu/Debian VPS with Nginx, Certbot, Node.js 20.9+ and npm. Replace example hostnames/certificate paths in [nginx.conf](../deploy/nginx.conf). The Nginx configuration has a language map and must be included at `http {}` scope. Install the API environment file before the first deploy:
 
 ```sh
-sudo apt update
-sudo apt install nginx certbot python3-certbot-nginx
-sudo mkdir -p /var/www/certbot /var/www/kanzlei/releases
-sudo nginx -t
-sudo systemctl reload nginx
-sudo certbot --nginx -d example.de -d www.example.de
-sudo systemctl enable --now certbot.timer
-sudo certbot renew --dry-run
+scp deploy/contact-api.env.example deploy@example.de:/tmp/contact-api.env.example
+ssh deploy@example.de 'sudo install -d -m 0750 /etc/kanzlei && sudo install -o root -g root -m 0600 /tmp/contact-api.env.example /etc/kanzlei/contact-api.env'
+ssh -t deploy@example.de 'sudoedit /etc/kanzlei/contact-api.env'
 ```
 
-After issuance, enable the HTTPS apex and `www` redirect servers from the supplied config, set the root to `/var/www/kanzlei/current`, and reload:
+Set a newly rotated `BREVO_API_KEY`, a sender email verified in Brevo, and the sender name. Do not commit or upload this env file. Confirm deploy-account permissions allow installing `/etc/systemd/system/kanzlei-contact-api.service`, running `systemctl daemon-reload` and enabling/restarting that service.
 
-```sh
-sudo nginx -t
-sudo systemctl reload nginx
-```
+Follow the existing Nginx/Certbot steps in the repository README. The API listens only on loopback, and Nginx proxies `/api/contact` with the original host and forwarding headers. The service unit runs as `www-data` with filesystem protections enabled.
 
-Nginx handles HTTPS, redirects, CSP/security headers, gzip, immutable `/_next/static/` caching, and custom 404 responses. Optional Brotli directives are commented out; enable them only when the Nginx build includes `ngx_brotli`. Validate CSP against the final EmailJS origins and only the post-consent GA4 script/network requirements.
-
-## Upload
-
-Set `SERVER` to the deployment SSH target and run the existing release script:
+## Deploy
 
 ```sh
 SERVER=deploy@example.de bash deploy/deploy.sh
 ```
 
-It builds and uploads `out/` to a timestamped release, switches the `current` symlink, and keeps five releases for rollback. Confirm the deployment user has SSH and directory permissions first.
+The script runs `npm ci`, lint, typecheck and build, uploads `out/` and `server/contact.mjs`, switches the release symlink, installs/starts the systemd service and checks `/health`. The deploy account needs SSH/rsync plus the narrowly scoped `sudo` operations described above. Keep five releases for rollback.
 
-## Static-host alternative
-
-For Cloudflare Pages or Netlify, publish `out/`. Configure the build command as `npm ci && npm run lint && npm run typecheck && npm run build`; configure the host's redirect/header files and TLS to reproduce the Nginx behavior. Verify the root locale redirect, trailing-slash routes, security headers, CSP, and cache policy on the deployed host.
+Static hosts such as Cloudflare Pages/Netlify can still publish the pages, but need their own serverless contact endpoint; publishing `out/` alone does not enable form submissions.
