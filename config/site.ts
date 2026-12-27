@@ -12,8 +12,8 @@ export const site = {
   email: "kanzleikeles@gmail.com",
   whatsapp: "4915254673186",
   analytics: {
-    enabled: false,
-    measurementId: process.env.NEXT_PUBLIC_GA_ID ?? "",
+    enabled: true,
+    containerId: "GTM-KTLXF8LJ",
   },
   contactApiUrl:
     process.env.NODE_ENV === "development"

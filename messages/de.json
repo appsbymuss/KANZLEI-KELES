@@ -312,7 +312,7 @@
       "title": "Datenschutzerklärung | Kanzlei Keles",
       "description": "Informationen zur Verarbeitung personenbezogener Daten durch die Kanzlei Keles.",
       "heading": "Datenschutzerklärung",
-      "intro": "ENTWURF – vor Veröffentlichung durch die Rechtsanwältin zu bestätigen. Hosting-Anbieter: [Hosting-Anbieter: noch zu ergänzen]. Server-Logfile-Speicherdauer: [Speicherdauer: noch zu ergänzen]. Im geprüften Build sind Brevo und Google Analytics 4 nicht konfiguriert; das Kontaktformular bietet den E-Mail-Fallback. Angaben zu einer späteren Aktivierung sind Vorschläge und durch die Rechtsanwältin zu bestätigen.",
+      "intro": "ENTWURF – vor Veröffentlichung durch die Rechtsanwältin zu bestätigen. Hosting-Anbieter: [Hosting-Anbieter: noch zu ergänzen]. Server-Logfile-Speicherdauer: [Speicherdauer: noch zu ergänzen]. Im geprüften Build ist Google Tag Manager (GTM-KTLXF8LJ) eingerichtet und wird erst nach Analytics-Einwilligung geladen. Die tatsächlich ausgelösten Tags und Dienste sind anhand der Container-Konfiguration zu bestätigen. Das Kontaktformular bietet den E-Mail-Fallback.",
       "items": [
         {
           "title": "Verantwortliche Stelle",
@@ -332,15 +332,15 @@
         },
         {
           "title": "Cookies, Einwilligung und Google Analytics 4",
-          "text": "Im aktuellen Build ist Google Analytics 4 deaktiviert; es wird keine GA-Mess-ID geladen und es werden keine Analyse-Cookies gesetzt. Eine künftige Aktivierung ist nur nach vorheriger Einwilligung vorgesehen. Die bisherige Datenschutzfassung nennt § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO als mögliche Rechtsgrundlagen; dies ist vor Aktivierung anwaltlich zu prüfen. Eine Übermittlung an Google LLC in den USA kann abhängig von der Konfiguration nicht ausgeschlossen werden. Übermittlungsgrundlage und Garantien: [durch die Rechtsanwältin zu bestätigen]. Datenaufbewahrung: [Speicherdauer: noch zu ergänzen]."
+          "text": "Google Tag Manager (GTM-KTLXF8LJ) wird erst nach vorheriger Einwilligung in Analytics geladen. Die dadurch ausgelösten Tags, Cookies, Datenflüsse und Empfänger hängen von der Container-Konfiguration ab und sind vor Veröffentlichung zu prüfen. Die bisherige Datenschutzfassung nennt § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO als mögliche Rechtsgrundlagen; dies ist vor Veröffentlichung anwaltlich zu prüfen. Übermittlungsgrundlage, Garantien und Datenaufbewahrung: [durch die Rechtsanwältin anhand der Konfiguration zu bestätigen]."
         },
         {
           "title": "Einwilligungsverwaltung",
-          "text": "Einwilligungsverwaltung: Weil analytics.enabled derzeit false ist, sind Banner, Einstellungsdialog und Analytics-Skript vollständig deaktiviert. Die Website speichert derzeit keine Analytics-Einwilligung. Bei einer späteren Aktivierung soll die Auswahl (Einwilligung/Ablehnung und Zeitpunkt) im localStorage des Browsers unter „kanzlei-keles-consent-v1“ gespeichert und über die Cookie-Einstellungen änder- oder widerrufbar sein; es wird dabei kein Cookie gesetzt und keine serverseitige Einwilligungsakte geführt. Vor einer Aktivierung sind Anbieter, technische Umsetzung, Nachweisführung und Aufbewahrungsdauer anwaltlich zu prüfen: [Details und Speicherdauer zu bestätigen]. Das Kontaktformular speichert nach erfolgreichem Versand zusätzlich einen Zeitstempel für eine einfache 30-Sekunden-Browser-Drosselung; serverseitig wirkt diese nicht."
+          "text": "Einwilligungsverwaltung: Das Einwilligungsbanner und die Einstellungen sind aktiv. Die Auswahl (Einwilligung/Ablehnung und Zeitpunkt) wird im localStorage des Browsers unter „kanzlei-keles-consent-v1“ gespeichert und ist über die Cookie-Einstellungen änder- oder widerrufbar; es wird dabei kein Cookie gesetzt und keine serverseitige Einwilligungsakte geführt. Google Tag Manager wird nur bei Analytics-Einwilligung geladen. Anbieter, konkrete Tags und Aufbewahrungsdauer sind anhand der tatsächlichen Konfiguration anwaltlich zu prüfen: [Details und Speicherdauer zu bestätigen]. Das Kontaktformular speichert nach erfolgreichem Versand zusätzlich einen Zeitstempel für eine einfache 30-Sekunden-Browser-Drosselung; serverseitig wirkt diese nicht."
         },
         {
           "title": "Empfänger und Drittlandübermittlungen",
-          "text": "Mögliche Empfänger sind Hosting- und IT-Dienstleister, E-Mail- und Kommunikationsanbieter, technische Website-Dienste, Analyseanbieter (nur nach Einwilligung) sowie Behörden bei gesetzlicher Verpflichtung. Auftragsverarbeiter müssen nach Art. 28 DSGVO eingebunden werden. Drittlandübermittlungen dürfen nur nach Art. 44 ff. DSGVO erfolgen, etwa auf Grundlage eines Angemessenheitsbeschlusses oder geeigneter Garantien. Die konkrete Grundlage für jeden tatsächlich eingesetzten Dienst ist zu ergänzen: [Drittlandgrundlage und Garantien prüfen]. Im aktuellen Build sind Brevo und GA4 nicht konfiguriert."
+          "text": "Mögliche Empfänger sind Hosting- und IT-Dienstleister, E-Mail- und Kommunikationsanbieter, technische Website-Dienste, Analyseanbieter (nur nach Einwilligung) sowie Behörden bei gesetzlicher Verpflichtung. Auftragsverarbeiter müssen nach Art. 28 DSGVO eingebunden werden. Drittlandübermittlungen dürfen nur nach Art. 44 ff. DSGVO erfolgen. Die konkrete Grundlage ist für jeden Dienst zu ergänzen: [Drittlandgrundlage und Garantien prüfen]. Google Tag Manager (GTM-KTLXF8LJ) ist eingerichtet; die darin konfigurierten Tags und Dienste sind gesondert zu prüfen."
         },
         {
           "title": "Anwaltliche Verschwiegenheit",

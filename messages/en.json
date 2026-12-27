@@ -316,7 +316,7 @@
       "title": "Privacy policy | Kanzlei Keles",
       "description": "Information about personal-data processing by Kanzlei Keles.",
       "heading": "Privacy policy",
-      "intro": "DRAFT — to be confirmed by the lawyer before publication. Hosting provider: [Hosting-Anbieter: noch zu ergänzen]. Server-log retention: [Speicherdauer: noch zu ergänzen]. In the reviewed build, Brevo and Google Analytics 4 are not configured; the contact form provides an email fallback. Any details about later activation are proposals and must be confirmed by the lawyer.",
+      "intro": "DRAFT — to be confirmed by the lawyer before publication. Hosting provider: [Hosting-Anbieter: noch zu ergänzen]. Server-log retention: [Speicherdauer: noch zu ergänzen]. Google Tag Manager (GTM-KTLXF8LJ) is configured and loads only after analytics consent. The tags and services it runs must be confirmed against the container configuration. The contact form provides an email fallback.",
       "items": [
         {
           "title": "Controller",
@@ -336,15 +336,15 @@
         },
         {
           "title": "Consent and Google Analytics 4",
-          "text": "Google Analytics 4 is disabled in the current build: no GA measurement ID is loaded and no analytics cookies are set. Any future activation is intended to occur only after prior consent. The existing privacy draft names § 25(1) TDDDG and Art. 6(1)(a) GDPR as possible legal bases; the lawyer must verify these before activation. Depending on configuration, a transfer to Google LLC in the US cannot be ruled out. Transfer basis and safeguards: [to be confirmed by the lawyer]. Retention: [Speicherdauer: noch zu ergänzen]."
+          "text": "Google Tag Manager (GTM-KTLXF8LJ) loads only after prior analytics consent. The tags, cookies, data flows and recipients it activates depend on the container configuration and must be reviewed before publication. The existing privacy draft names § 25(1) TDDDG and Art. 6(1)(a) GDPR as possible legal bases; the lawyer must verify these before publication. Transfer basis, safeguards and retention: [to be confirmed by the lawyer against the configuration]."
         },
         {
           "title": "Consent management",
-          "text": "Consent management: because analytics.enabled is currently false, the banner, settings dialog and analytics script are all disabled. The site currently stores no analytics-consent choice. If enabled later, the choice (acceptance/rejection and timestamp) is intended to be stored in browser localStorage under “kanzlei-keles-consent-v1” and to be changeable or withdrawable in Cookie Settings; this does not set a cookie or create a server-side consent record. The provider, implementation, evidence and retention period must be reviewed by the lawyer before activation: [details and retention to be confirmed]. After successful form delivery, the form also stores a timestamp for a simple 30-second browser throttle; this is not server-side protection."
+          "text": "Consent management: the consent banner and settings are active. The choice (acceptance/rejection and timestamp) is stored in browser localStorage under “kanzlei-keles-consent-v1” and can be changed or withdrawn in Cookie Settings; this does not set a cookie or create a server-side consent record. Google Tag Manager loads only with analytics consent. The actual tags, provider details and retention must be reviewed by the lawyer against the deployed configuration: [details and retention to be confirmed]. After successful form delivery, the form also stores a timestamp for a simple 30-second browser throttle; this is not server-side protection."
         },
         {
           "title": "Recipients and international transfers",
-          "text": "Potential recipients include hosting and IT providers, email and communications providers, technical website services, analytics providers (only after consent) and public authorities where legally required. Processors must be engaged under Art. 28 GDPR. Transfers outside the EEA may take place only under Chapter V GDPR, for example on the basis of an adequacy decision or appropriate safeguards. Add the basis for each service actually used: [review transfer basis and safeguards]. Brevo and GA4 are not configured in the current build."
+          "text": "Potential recipients include hosting and IT providers, email and communications providers, technical website services, analytics providers (only after consent) and public authorities where legally required. Processors must be engaged under Art. 28 GDPR. Transfers outside the EEA may take place only under Chapter V GDPR. Add the basis for each service actually used: [review transfer basis and safeguards]. Google Tag Manager (GTM-KTLXF8LJ) is configured; its tags and services must be reviewed separately."
         },
         {
           "title": "Professional confidentiality",
