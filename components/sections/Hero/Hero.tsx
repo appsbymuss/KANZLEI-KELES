@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useReducedMotion } from "motion/react";
 import dynamic from "next/dynamic";
-import type { Locale } from "@/config/site";
+import { site, type Locale } from "@/config/site";
 import { content } from "@/content";
 import { Container, Heading, Text, ButtonLink, CornerMotif } from "@/components/ui";
 import { AppIcon } from "@/components/ui";
@@ -189,7 +189,9 @@ export function Hero({ locale }: HeroProps) {
 
               {/* Primary CTA — premium */}
               <ButtonLink
-                href={content[locale].routes.contact}
+                href={site.calendlyUrl}
+                target="_blank"
+                rel="noreferrer"
                 variant="primary"
                 size="lg"
                 className={cn(

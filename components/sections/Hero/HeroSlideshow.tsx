@@ -11,7 +11,7 @@ import { HeroProgress } from "./HeroProgress";
 import { useDirection } from "@/lib/direction";
 import { motionTokens } from "@/lib/motion";
 import { cn } from "@/lib/cn";
-import type { Locale } from "@/config/site";
+import { site, type Locale } from "@/config/site";
 import { content } from "@/content";
 import { Container, Heading, Text, ButtonLink, AppIcon } from "@/components/ui";
 import { ArrowUpRight, Phone } from "lucide-react";
@@ -625,7 +625,9 @@ export function HeroSlideshow({
                 </Text>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <ButtonLink
-                    href={content[locale].routes.contact}
+                    href={site.calendlyUrl}
+                    target="_blank"
+                    rel="noreferrer"
                     variant="primary"
                     size="lg"
                     className={cn(

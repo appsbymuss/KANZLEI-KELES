@@ -11,6 +11,7 @@ export const site = {
   phone: "+49 1525 4673186",
   email: "kanzleikeles@gmail.com",
   whatsapp: "4915254673186",
+  calendlyUrl: "https://calendly.com/kanzleikeles/30min",
   analytics: {
     enabled: true,
     containerId: "GTM-KTLXF8LJ",

@@ -88,7 +88,9 @@ export function Footer({ locale }: { locale: Locale }) {
         <div className="flex flex-col items-start gap-5">
           <LanguageSwitcher locale={locale} variant="footer" />
           <ButtonLink
-            href={getLocalizedPath(locale, "contact")}
+            href={site.calendlyUrl}
+            target="_blank"
+            rel="noreferrer"
             variant="primary"
             size="sm"
           >

@@ -346,7 +346,9 @@ export function MobileMenu({
               </div>
 
               <ButtonLink
-                href={getLocalizedPath(locale, "contact")}
+                href={site.calendlyUrl}
+                target="_blank"
+                rel="noreferrer"
                 variant="primary"
                 size="lg"
                 className="mt-4 w-full"

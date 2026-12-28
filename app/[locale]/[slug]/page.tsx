@@ -382,7 +382,9 @@ export default async function ContentPage({ params }: Props) {
               </Reveal>
               <ButtonLink
                 variant="primary"
-                href={getLocalizedPath(locale, "contact")}
+                href={site.calendlyUrl}
+                target="_blank"
+                rel="noreferrer"
               >
                 {data.nav.appointment}{" "}
                 <AppIcon
@@ -421,7 +423,9 @@ export default async function ContentPage({ params }: Props) {
                       <div className="flex flex-wrap gap-2">
                         <ButtonLink
                           size="sm"
-                          href={getLocalizedPath(exampleLocale, "contact")}
+                          href={site.calendlyUrl}
+                          target="_blank"
+                          rel="noreferrer"
                         >
                           {sample.nav.appointment}
                         </ButtonLink>
@@ -460,7 +464,11 @@ export default async function ContentPage({ params }: Props) {
                     <AppIcon icon={Scale} size={20} strokeWidth={1.75} />
                   </IconWrapper>
                   <Magnetic>
-                    <ButtonLink href={getLocalizedPath(locale, "contact")}>
+                    <ButtonLink
+                      href={site.calendlyUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
                       {data.nav.appointment}
                     </ButtonLink>
                   </Magnetic>
@@ -701,7 +709,9 @@ export default async function ContentPage({ params }: Props) {
                       <div className="flex flex-wrap gap-2">
                         <ButtonLink
                           size="sm"
-                          href={getLocalizedPath(exampleLocale, "contact")}
+                          href={site.calendlyUrl}
+                          target="_blank"
+                          rel="noreferrer"
                         >
                           {example.nav.appointment}
                         </ButtonLink>
@@ -727,7 +737,11 @@ export default async function ContentPage({ params }: Props) {
                   description={data.ui.appointmentIntro}
                 />
                 <div className="flex flex-wrap items-center gap-4">
-                  <ButtonLink href={getLocalizedPath(locale, "contact")}>
+                  <ButtonLink
+                    href={site.calendlyUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
                     {data.nav.appointment}
                   </ButtonLink>
                   <Magnetic>
@@ -805,7 +819,9 @@ export default async function ContentPage({ params }: Props) {
             </div>
             <ButtonLink
               variant="primary"
-              href={getLocalizedPath(locale, "contact")}
+              href={site.calendlyUrl}
+              target="_blank"
+              rel="noreferrer"
             >
               {data.nav.appointment}
             </ButtonLink>

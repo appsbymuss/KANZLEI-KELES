@@ -5,7 +5,7 @@ import Link from "next/link";
 import * as m from "motion/react-m";
 import { useReducedMotion, useScroll, useTransform } from "motion/react";
 import type { Locale } from "@/config/site";
-import { content, getLocalizedPath } from "@/content";
+import { content } from "@/content";
 import { site } from "@/config/site";
 import { ButtonLink, Container } from "@/components/ui";
 import { AppIcon } from "@/components/ui";
@@ -88,7 +88,9 @@ export function MobileActionBar({ locale }: { locale: Locale }) {
           <span className="hidden sm:inline">WhatsApp</span>
         </Link>
         <ButtonLink
-          href={getLocalizedPath(locale, "contact")}
+          href={site.calendlyUrl}
+          target="_blank"
+          rel="noreferrer"
           variant="primary"
           size="sm"
           className="flex-1 max-w-[160px]"

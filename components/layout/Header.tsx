@@ -308,7 +308,9 @@ export function Header({ locale }: { locale: Locale }) {
             <LanguageSwitcher locale={locale} />
 
             <ButtonLink
-              href={getLocalizedPath(locale, "contact")}
+              href={site.calendlyUrl}
+              target="_blank"
+              rel="noreferrer"
               variant="primary"
               size="sm"
               className="ms-2"

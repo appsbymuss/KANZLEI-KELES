@@ -97,7 +97,9 @@ export function HomePageClient({ locale, data }: HomePageClientProps) {
           </Reveal>
           <ButtonLink
             variant="secondary"
-            href={getLocalizedPath(locale, "contact")}
+            href={site.calendlyUrl}
+            target="_blank"
+            rel="noreferrer"
           >
             {data.nav.appointment}{" "}
             <AppIcon
