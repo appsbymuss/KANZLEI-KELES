@@ -15,7 +15,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
-    "new:service": "tsx scripts/new-service.ts"
+    "new:service": "tsx scripts/new-service.ts",
+    "deploy": "bash ./deploy/deploy_build_to_server.sh"
   },
   "dependencies": {
     "@fontsource-variable/cormorant-garamond": "^5.3.1",
