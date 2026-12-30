@@ -14,7 +14,7 @@ export const site = {
   calendlyUrl: "https://calendly.com/kanzleikeles/30min",
   analytics: {
     enabled: true,
-    containerId: "GTM-KTLXF8LJ",
+    containerId: "GTM-WLZPJWVD",
   },
   contactApiUrl:
     process.env.NODE_ENV === "development"

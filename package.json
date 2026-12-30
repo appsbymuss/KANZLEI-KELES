@@ -8,7 +8,7 @@
     ]
   },
   "scripts": {
-    "dev": "next dev",
+    "dev": "node scripts/dev.mjs",
     "contact:dev": "node --env-file=.env.local server/contact.mjs",
     "build": "node scripts/optimize-images.mjs && next build && node scripts/localize-export.mjs",
     "lint": "eslint .",

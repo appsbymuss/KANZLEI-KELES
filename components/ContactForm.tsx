@@ -84,9 +84,28 @@ export function ContactForm({
 
       setBusy(true);
       try {
+        const csrfResponse = await fetch(`${site.contactApiUrl}/csrf`, {
+          method: "GET",
+          credentials: "include",
+        });
+        if (!csrfResponse.ok) throw new Error("CSRF token request failed");
+        const csrfPayload: unknown = await csrfResponse.json();
+        const csrfToken =
+          csrfPayload &&
+          typeof csrfPayload === "object" &&
+          "csrfToken" in csrfPayload &&
+          typeof csrfPayload.csrfToken === "string"
+            ? csrfPayload.csrfToken
+            : "";
+        if (!csrfToken) throw new Error("CSRF token missing");
+
         const response = await fetch(site.contactApiUrl, {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          credentials: "include",
+          headers: {
+            "Content-Type": "application/json",
+            "X-CSRF-Token": csrfToken,
+          },
           body: JSON.stringify(values),
         });
         if (!response.ok) throw new Error("Contact request failed");

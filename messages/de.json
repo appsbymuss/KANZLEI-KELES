@@ -216,7 +216,115 @@
           "text": "Mein juristischer Werdegang führte mich über die Friedrich-Alexander-Universität Erlangen-Nürnberg und die Universität Augsburg ins Referendariat in Augsburg. Heute berate und vertrete ich Mandantinnen und Mandanten bundesweit."
         }
       ],
-      "faqs": []
+      "faqs": [],
+      "faqVerifiedLabel": "Von Rechtsanwältin Huriye Keles geprüft",
+      "faqSections": [
+        {
+          "heading": "Allgemeine Fragen zur Kanzlei",
+          "faqs": [
+            {
+              "question": "Ist die Kanzlei bundesweit tätig?",
+              "answer": "Ja, die Kanzlei Keles betreut Mandanten bundesweit und vertritt deren Interessen sowohl außergerichtlich als auch gerichtlich. Eine Beratung und Zusammenarbeit ist auch über größere Entfernungen hinweg möglich."
+            },
+            {
+              "question": "Übernimmt meine Rechtsschutzversicherung die Anwaltskosten?",
+              "answer": "Ob Ihre Rechtsschutzversicherung die Anwaltskosten übernimmt, hängt von Ihrem Versicherungsvertrag, dem versicherten Rechtsgebiet und den Umständen Ihres Falls ab. Gerne stellen wir für Sie eine Deckungsanfrage bei Ihrer Rechtsschutzversicherung und klären, ob Versicherungsschutz besteht."
+            }
+          ]
+        },
+        {
+          "heading": "Strafrecht",
+          "faqs": [
+            {
+              "question": "Was kann ich gegen einen Strafbefehl tun?",
+              "answer": "Gegen einen Strafbefehl können Sie innerhalb von zwei Wochen nach dessen Zustellung Einspruch einlegen. Wird diese Frist versäumt, wird der Strafbefehl grundsätzlich rechtskräftig. Daher empfiehlt es sich, frühzeitig anwaltlichen Rat einzuholen, um die Erfolgsaussichten eines Einspruchs und die geeignete Verteidigungsstrategie zu prüfen."
+            },
+            {
+              "question": "Wann erfolgt ein Eintrag ins Führungszeugnis?",
+              "answer": "Nicht jede strafrechtliche Verurteilung führt automatisch zu einem Eintrag im Führungszeugnis. Eine Geldstrafe von bis zu 90 Tagessätzen wird beispielsweise grundsätzlich nicht in das einfache Führungszeugnis aufgenommen, sofern keine weitere Strafe im Bundeszentralregister eingetragen ist und keine gesetzliche Ausnahme vorliegt. Entscheidend sind insbesondere die Art der Straftat, die Höhe der Strafe und etwaige weitere Verurteilungen."
+            },
+            {
+              "question": "Ich habe eine Vorladung von der Polizei erhalten – muss ich erscheinen?",
+              "answer": "Als Beschuldigter sind Sie grundsätzlich nicht verpflichtet, einer polizeilichen Vorladung Folge zu leisten. Sie haben zudem das Recht, zur Sache zu schweigen. Bei Vorladungen durch die Staatsanwaltschaft oder das Gericht sowie bei bestimmten Zeugenladungen gelten andere Regelungen. Es empfiehlt sich, vor einer Aussage anwaltlichen Rat einzuholen und gegebenenfalls zunächst Akteneinsicht zu beantragen."
+            }
+          ]
+        },
+        {
+          "heading": "Ausländerrecht",
+          "faqs": [
+            {
+              "question": "Was kann ich tun, wenn die Ausländerbehörde nicht reagiert?",
+              "answer": "Wenn die Ausländerbehörde über Ihren Antrag längere Zeit nicht entscheidet, stehen Ihnen verschiedene rechtliche Möglichkeiten zur Verfügung. Unter bestimmten Voraussetzungen kann nach Ablauf von drei Monaten eine Untätigkeitsklage gemäß § 75 VwGO erhoben werden. In dringenden Fällen kommt auch gerichtlicher Eilrechtsschutz in Betracht."
+            },
+            {
+              "question": "Kann ich trotz Trennung oder Scheidung in Deutschland bleiben?",
+              "answer": "Eine Trennung oder Scheidung führt nicht automatisch zum Verlust Ihres Aufenthaltsrechts. Unter bestimmten Voraussetzungen können Sie ein eigenständiges Aufenthaltsrecht erwerben, insbesondere wenn die eheliche Lebensgemeinschaft mindestens drei Jahre rechtmäßig in Deutschland bestanden hat. Auch bei einer kürzeren Ehedauer können besondere Härtefälle oder andere Aufenthaltsmöglichkeiten berücksichtigt werden."
+            },
+            {
+              "question": "Wann kann ich eine unbefristete Aufenthaltserlaubnis erhalten?",
+              "answer": "Eine Niederlassungserlaubnis kann grundsätzlich nach fünf Jahren mit einer Aufenthaltserlaubnis erteilt werden, sofern die weiteren gesetzlichen Voraussetzungen erfüllt sind. Hierzu zählen unter anderem die Sicherung des Lebensunterhalts, ausreichende Deutschkenntnisse und entsprechende Rentenversicherungsbeiträge. Für bestimmte Personengruppen, insbesondere Fachkräfte und Inhaber einer Blauen Karte EU, gelten teilweise kürzere Fristen."
+            },
+            {
+              "question": "Was kann ich tun, wenn mein Visum abgelehnt wurde?",
+              "answer": "Eine Visumablehnung bedeutet nicht zwangsläufig, dass eine Einreise nach Deutschland ausgeschlossen ist. Je nach Sachlage besteht die Möglichkeit, gegen die Ablehnung Klage beim Verwaltungsgericht Berlin zu erheben oder einen neuen Visumantrag zu stellen. Wir prüfen die Ablehnungsgründe und beraten Sie hinsichtlich des weiteren Vorgehens unter Berücksichtigung der maßgeblichen Fristen."
+            },
+            {
+              "question": "Kann ich meinen Aufenthaltstitel wechseln?",
+              "answer": "Ein Wechsel des Aufenthaltszwecks ist unter bestimmten Voraussetzungen möglich, beispielsweise vom Studium in eine Beschäftigung oder Ausbildung. Ob ein solcher Wechsel zulässig ist, hängt von Ihrem derzeitigen Aufenthaltstitel, dem angestrebten Aufenthaltszweck und den gesetzlichen Voraussetzungen ab. Eine rechtzeitige Prüfung kann helfen, aufenthaltsrechtliche Nachteile zu vermeiden."
+            },
+            {
+              "question": "Was kann ich tun, wenn mein Einbürgerungsantrag nicht bearbeitet wird?",
+              "answer": "Wird über Ihren Einbürgerungsantrag über einen längeren Zeitraum nicht entschieden, kann unter bestimmten Voraussetzungen eine Untätigkeitsklage erhoben werden. Wir prüfen, ob die Voraussetzungen hierfür vorliegen, und unterstützen Sie bei der Durchsetzung Ihrer Rechte gegenüber der zuständigen Einbürgerungsbehörde."
+            }
+          ]
+        },
+        {
+          "heading": "Arbeitsrecht",
+          "faqs": [
+            {
+              "question": "Ich wurde gekündigt – was muss ich jetzt tun?",
+              "answer": "Nach Erhalt einer Kündigung sollten Sie zeitnah anwaltlichen Rat einholen. Für die Erhebung einer Kündigungsschutzklage gilt grundsätzlich eine Frist von drei Wochen ab Zugang der schriftlichen Kündigung. Darüber hinaus sollten Sie sich rechtzeitig bei der Agentur für Arbeit arbeitsuchend melden, um mögliche finanzielle Nachteile zu vermeiden."
+            },
+            {
+              "question": "Habe ich einen Anspruch auf eine Abfindung?",
+              "answer": "Ein allgemeiner gesetzlicher Anspruch auf eine Abfindung besteht bei einer Kündigung nicht. Dennoch kann in vielen Fällen im Rahmen außergerichtlicher Verhandlungen oder eines gerichtlichen Vergleichs eine Abfindung erzielt werden. Ob und in welcher Höhe eine Abfindung in Betracht kommt, hängt von den Umständen des jeweiligen Arbeitsverhältnisses ab."
+            },
+            {
+              "question": "Muss ich einen Aufhebungsvertrag unterschreiben?",
+              "answer": "Nein. Ein Aufhebungsvertrag setzt das Einverständnis beider Vertragsparteien voraus. Eine vorschnelle Unterzeichnung kann erhebliche rechtliche und finanzielle Nachteile mit sich bringen, insbesondere eine Sperrzeit beim Arbeitslosengeld. Daher sollte ein Aufhebungsvertrag vor der Unterzeichnung anwaltlich geprüft werden."
+            },
+            {
+              "question": "Kann ich gegen ein schlechtes Arbeitszeugnis vorgehen?",
+              "answer": "Arbeitnehmer haben Anspruch auf ein wahrheitsgemäßes und wohlwollend formuliertes Arbeitszeugnis. Enthält dieses unzutreffende Angaben, unangemessene Bewertungen oder unzulässige Formulierungen, kann ein Anspruch auf Berichtigung bestehen. Wir prüfen Ihr Arbeitszeugnis und unterstützen Sie bei der Durchsetzung Ihrer Ansprüche."
+            }
+          ]
+        },
+        {
+          "heading": "Mietrecht",
+          "faqs": [
+            {
+              "question": "Darf mein Vermieter mir wegen Eigenbedarfs kündigen?",
+              "answer": "Eine Eigenbedarfskündigung ist grundsätzlich zulässig, wenn der Vermieter die Wohnung für sich selbst, seine Familienangehörigen oder Angehörige seines Haushalts benötigt. Dabei müssen jedoch gesetzliche Voraussetzungen, Formvorschriften und Kündigungsfristen eingehalten werden. In bestimmten Härtefällen können Mieter der Kündigung widersprechen."
+            },
+            {
+              "question": "Was kann ich tun, wenn mein Mieter die Miete nicht zahlt?",
+              "answer": "Bei ausbleibenden Mietzahlungen können Vermieter die offenen Forderungen außergerichtlich oder gerichtlich geltend machen. Abhängig von der Höhe und Dauer der Mietrückstände kann auch eine ordentliche oder fristlose Kündigung des Mietverhältnisses in Betracht kommen. Wir unterstützen Sie bei der Prüfung und Durchsetzung Ihrer Ansprüche."
+            },
+            {
+              "question": "Was kann ich tun, wenn meine Mietkaution nicht zurückgezahlt wird?",
+              "answer": "Nach Beendigung des Mietverhältnisses steht dem Vermieter eine angemessene Prüfungsfrist zu. Bestehen anschließend keine berechtigten Forderungen, ist die Mietkaution einschließlich gegebenenfalls angefallener Zinsen zurückzuzahlen. Wird die Kaution unberechtigt einbehalten, kann der Rückzahlungsanspruch außergerichtlich und gerichtlich durchgesetzt werden."
+            },
+            {
+              "question": "Wann darf ich die Miete mindern?",
+              "answer": "Eine Mietminderung kommt grundsätzlich in Betracht, wenn ein erheblicher Mangel die vertragsgemäße Nutzung der Wohnung beeinträchtigt, beispielsweise bei Schimmel, einem Heizungsausfall oder erheblichen Lärmbelästigungen. Der Mangel sollte dem Vermieter unverzüglich angezeigt werden. Da eine unberechtigte oder zu hohe Mietminderung rechtliche Risiken birgt, empfiehlt sich eine vorherige anwaltliche Prüfung."
+            },
+            {
+              "question": "Kann ich gegen eine fehlerhafte Nebenkostenabrechnung vorgehen?",
+              "answer": "Ja. Mieter haben das Recht, ihre Nebenkostenabrechnung zu überprüfen und Einsicht in die zugrunde liegenden Belege zu verlangen. Einwendungen gegen die Abrechnung müssen grundsätzlich innerhalb von zwölf Monaten nach deren Erhalt geltend gemacht werden. Wir prüfen Ihre Nebenkostenabrechnung und unterstützen Sie bei der Abwehr unberechtigter Nachforderungen."
+            }
+          ]
+        }
+      ]
     },
     "about": {
       "title": "Über mich | Rechtsanwältin Huriye Keles",
@@ -312,7 +420,7 @@
       "title": "Datenschutzerklärung | Kanzlei Keles",
       "description": "Informationen zur Verarbeitung personenbezogener Daten durch die Kanzlei Keles.",
       "heading": "Datenschutzerklärung",
-      "intro": "ENTWURF – vor Veröffentlichung durch die Rechtsanwältin zu bestätigen. Hosting-Anbieter: [Hosting-Anbieter: noch zu ergänzen]. Server-Logfile-Speicherdauer: [Speicherdauer: noch zu ergänzen]. Im geprüften Build ist Google Tag Manager (GTM-KTLXF8LJ) eingerichtet und wird erst nach Analytics-Einwilligung geladen. Die tatsächlich ausgelösten Tags und Dienste sind anhand der Container-Konfiguration zu bestätigen. Das Kontaktformular bietet den E-Mail-Fallback.",
+      "intro": "ENTWURF – vor Veröffentlichung durch die Rechtsanwältin zu bestätigen. Hosting-Anbieter: [Hosting-Anbieter: noch zu ergänzen]. Server-Logfile-Speicherdauer: [Speicherdauer: noch zu ergänzen]. Im geprüften Build ist Google Tag Manager (GTM-WLZPJWVD) eingerichtet und wird erst nach Analytics-Einwilligung geladen. Die tatsächlich ausgelösten Tags und Dienste sind anhand der Container-Konfiguration zu bestätigen. Das Kontaktformular bietet den E-Mail-Fallback.",
       "items": [
         {
           "title": "Verantwortliche Stelle",
@@ -332,7 +440,7 @@
         },
         {
           "title": "Cookies, Einwilligung und Google Analytics 4",
-          "text": "Google Tag Manager (GTM-KTLXF8LJ) wird erst nach vorheriger Einwilligung in Analytics geladen. Die dadurch ausgelösten Tags, Cookies, Datenflüsse und Empfänger hängen von der Container-Konfiguration ab und sind vor Veröffentlichung zu prüfen. Die bisherige Datenschutzfassung nennt § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO als mögliche Rechtsgrundlagen; dies ist vor Veröffentlichung anwaltlich zu prüfen. Übermittlungsgrundlage, Garantien und Datenaufbewahrung: [durch die Rechtsanwältin anhand der Konfiguration zu bestätigen]."
+          "text": "Google Tag Manager (GTM-WLZPJWVD) wird erst nach vorheriger Einwilligung in Analytics geladen. Die dadurch ausgelösten Tags, Cookies, Datenflüsse und Empfänger hängen von der Container-Konfiguration ab und sind vor Veröffentlichung zu prüfen. Die bisherige Datenschutzfassung nennt § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO als mögliche Rechtsgrundlagen; dies ist vor Veröffentlichung anwaltlich zu prüfen. Übermittlungsgrundlage, Garantien und Datenaufbewahrung: [durch die Rechtsanwältin anhand der Konfiguration zu bestätigen]."
         },
         {
           "title": "Einwilligungsverwaltung",
@@ -340,7 +448,7 @@
         },
         {
           "title": "Empfänger und Drittlandübermittlungen",
-          "text": "Mögliche Empfänger sind Hosting- und IT-Dienstleister, E-Mail- und Kommunikationsanbieter, technische Website-Dienste, Analyseanbieter (nur nach Einwilligung) sowie Behörden bei gesetzlicher Verpflichtung. Auftragsverarbeiter müssen nach Art. 28 DSGVO eingebunden werden. Drittlandübermittlungen dürfen nur nach Art. 44 ff. DSGVO erfolgen. Die konkrete Grundlage ist für jeden Dienst zu ergänzen: [Drittlandgrundlage und Garantien prüfen]. Google Tag Manager (GTM-KTLXF8LJ) ist eingerichtet; die darin konfigurierten Tags und Dienste sind gesondert zu prüfen."
+          "text": "Mögliche Empfänger sind Hosting- und IT-Dienstleister, E-Mail- und Kommunikationsanbieter, technische Website-Dienste, Analyseanbieter (nur nach Einwilligung) sowie Behörden bei gesetzlicher Verpflichtung. Auftragsverarbeiter müssen nach Art. 28 DSGVO eingebunden werden. Drittlandübermittlungen dürfen nur nach Art. 44 ff. DSGVO erfolgen. Die konkrete Grundlage ist für jeden Dienst zu ergänzen: [Drittlandgrundlage und Garantien prüfen]. Google Tag Manager (GTM-WLZPJWVD) ist eingerichtet; die darin konfigurierten Tags und Dienste sind gesondert zu prüfen."
         },
         {
           "title": "Anwaltliche Verschwiegenheit",

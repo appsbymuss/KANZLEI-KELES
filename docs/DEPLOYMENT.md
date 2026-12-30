@@ -4,7 +4,7 @@ The website remains a Next.js `output: "export"` static build. A small separate 
 
 ## Local development
 
-Run `npm run dev` and `npm run contact:dev` in separate terminals. Copy `.env.example` to `.env.local`, set `BREVO_API_KEY` to a server-only Brevo API key and set `BREVO_SENDER_EMAIL` to a verified Brevo sender. Do not use `NEXT_PUBLIC_` for secrets.
+Copy `.env.example` to `.env.local`, set `BREVO_API_KEY` to a server-only Brevo API key and set `BREVO_SENDER_EMAIL` to a verified Brevo sender. `npm run dev` starts the website and local contact API together; `npm run contact:dev` can still be used separately. Do not use `NEXT_PUBLIC_` for secrets.
 
 ## VPS setup
 
@@ -16,7 +16,7 @@ ssh deploy@example.de 'sudo install -d -m 0750 /etc/kanzlei && sudo install -o r
 ssh -t deploy@example.de 'sudoedit /etc/kanzlei/contact-api.env'
 ```
 
-Set a newly rotated `BREVO_API_KEY`, a sender email verified in Brevo, and the sender name. Do not commit or upload this env file. Confirm deploy-account permissions allow installing `/etc/systemd/system/kanzlei-contact-api.service`, running `systemctl daemon-reload` and enabling/restarting that service.
+Set a newly rotated `BREVO_API_KEY`, a sender email verified in Brevo, and the sender name. The defaults use transactional template 1 for the firm notification and template 2 for the visitor acknowledgement; change `BREVO_RECEIVE_TEMPLATE_ID` or `BREVO_AUTO_REPLY_TEMPLATE_ID` if your Brevo template IDs differ. Both templates must be active and use the parameters `firstName`, `lastName`, `fullName`, `email`, `phone`, `area`, `language`, `subject` and `message`. Keep `CONTACT_REQUIRE_HTTPS=true` in production; Nginx forwards `X-Forwarded-Proto: https` to the loopback-only service. The form obtains an `HttpOnly`, `Secure`, `SameSite=Strict` CSRF cookie over HTTPS before submitting. Do not commit or upload this env file. Confirm deploy-account permissions allow installing `/etc/systemd/system/kanzlei-contact-api.service`, running `systemctl daemon-reload` and enabling/restarting that service.
 
 Follow the existing Nginx/Certbot steps in the repository README. The API listens only on loopback, and Nginx proxies `/api/contact` with the original host and forwarding headers. The service unit runs as `www-data` with filesystem protections enabled.
 

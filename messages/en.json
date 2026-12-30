@@ -316,7 +316,7 @@
       "title": "Privacy policy | Kanzlei Keles",
       "description": "Information about personal-data processing by Kanzlei Keles.",
       "heading": "Privacy policy",
-      "intro": "DRAFT — to be confirmed by the lawyer before publication. Hosting provider: [Hosting-Anbieter: noch zu ergänzen]. Server-log retention: [Speicherdauer: noch zu ergänzen]. Google Tag Manager (GTM-KTLXF8LJ) is configured and loads only after analytics consent. The tags and services it runs must be confirmed against the container configuration. The contact form provides an email fallback.",
+      "intro": "DRAFT — to be confirmed by the lawyer before publication. Hosting provider: [Hosting-Anbieter: noch zu ergänzen]. Server-log retention: [Speicherdauer: noch zu ergänzen]. Google Tag Manager (GTM-WLZPJWVD) is configured and loads only after analytics consent. The tags and services it runs must be confirmed against the container configuration. The contact form provides an email fallback.",
       "items": [
         {
           "title": "Controller",
@@ -336,7 +336,7 @@
         },
         {
           "title": "Consent and Google Analytics 4",
-          "text": "Google Tag Manager (GTM-KTLXF8LJ) loads only after prior analytics consent. The tags, cookies, data flows and recipients it activates depend on the container configuration and must be reviewed before publication. The existing privacy draft names § 25(1) TDDDG and Art. 6(1)(a) GDPR as possible legal bases; the lawyer must verify these before publication. Transfer basis, safeguards and retention: [to be confirmed by the lawyer against the configuration]."
+          "text": "Google Tag Manager (GTM-WLZPJWVD) loads only after prior analytics consent. The tags, cookies, data flows and recipients it activates depend on the container configuration and must be reviewed before publication. The existing privacy draft names § 25(1) TDDDG and Art. 6(1)(a) GDPR as possible legal bases; the lawyer must verify these before publication. Transfer basis, safeguards and retention: [to be confirmed by the lawyer against the configuration]."
         },
         {
           "title": "Consent management",
@@ -344,7 +344,7 @@
         },
         {
           "title": "Recipients and international transfers",
-          "text": "Potential recipients include hosting and IT providers, email and communications providers, technical website services, analytics providers (only after consent) and public authorities where legally required. Processors must be engaged under Art. 28 GDPR. Transfers outside the EEA may take place only under Chapter V GDPR. Add the basis for each service actually used: [review transfer basis and safeguards]. Google Tag Manager (GTM-KTLXF8LJ) is configured; its tags and services must be reviewed separately."
+          "text": "Potential recipients include hosting and IT providers, email and communications providers, technical website services, analytics providers (only after consent) and public authorities where legally required. Processors must be engaged under Art. 28 GDPR. Transfers outside the EEA may take place only under Chapter V GDPR. Add the basis for each service actually used: [review transfer basis and safeguards]. Google Tag Manager (GTM-WLZPJWVD) is configured; its tags and services must be reviewed separately."
         },
         {
           "title": "Professional confidentiality",

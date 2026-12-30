@@ -31,13 +31,13 @@ Next.js 16 App Router uses `output: "export"`, `trailingSlash: true`, `images.un
 
 ## Run locally
 
-Requires Node.js 20.9+ and npm. Run the static site and contact API in separate terminals:
+Requires Node.js 20.9+ and npm. Run both the static site and contact API together:
 
 ```sh
 npm ci
 ```
 
-Copy `.env.example` to `.env.local`. Keep `BREVO_API_KEY` server-only, set a sender address verified in Brevo, and use the local contact endpoint values shown in the example. Run `npm run dev` in one terminal and `npm run contact:dev` in another. Do not enable analytics until its consent and privacy details have been reviewed. The API key pasted into a chat should be rotated before production use.
+Copy `.env.example` to `.env.local`. Keep `BREVO_API_KEY` server-only, set a sender address verified in Brevo, and use the local contact endpoint values shown in the example. `npm run dev` starts both the Next.js site and the contact API; `npm run contact:dev` remains available to run the API separately. Do not enable analytics until its consent and privacy details have been reviewed. The API key pasted into a chat should be rotated before production use.
 ## Content and extension
 
 - Edit `messages/{locale}.json` for page titles/descriptions, localized slugs, page copy, service summaries, sub-services, FAQ drafts, process steps, UI labels and download labels. Zod validation runs during import/build; each locale needs the same route keys and service IDs.
@@ -62,7 +62,7 @@ The audit checks all exported locale documents for exactly one H1, unique titles
 
 ## Contact form and confidentiality
 
-The contact form uses React Hook Form + Zod, a hidden honeypot, a client-side 30-second convenience throttle, and server-side validation and in-memory rate limiting. A minimal Node service sends plain-text enquiries to Brevo’s transactional email API using a server-only API key. The recipient is the firm email address; the visitor address is set only as `replyTo`. SMTP and MCP credentials are not used.
+The contact form uses React Hook Form + Zod, a hidden honeypot, a client-side 30-second convenience throttle, and server-side validation and in-memory rate limiting. It obtains a short-lived CSRF token in an `HttpOnly`, `SameSite=Strict` cookie and sends the matching token in its POST header. Production requires HTTPS and uses the `Secure` `__Host-` cookie; local development keeps HTTPS enforcement off. A minimal Node service sends the firm notification with Brevo transactional template 1 and the visitor acknowledgement with template 2, using a server-only API key. Both templates receive `firstName`, `lastName`, `fullName`, `email`, `phone`, `area`, `language`, `subject` and `message` parameters. Template IDs can be changed with `BREVO_RECEIVE_TEMPLATE_ID` and `BREVO_AUTO_REPLY_TEMPLATE_ID`. SMTP and MCP credentials are not used.
 
 Do not request confidential files or sensitive case details through this form. Before use, counsel must review Brevo’s processor role, contract, access controls, actual data flows, retention, transfer basis and safeguards, plus professional confidentiality requirements under § 43a(2) BRAO, § 203 StGB and § 43e BRAO. The sender address must be verified in Brevo. The plain email fallback is not represented as encrypted.
 ## Hosting and deployment

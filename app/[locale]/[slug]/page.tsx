@@ -665,10 +665,28 @@ export default async function ContentPage({ params }: Props) {
           </Container>
         </section>
       )}
-      {!service && page?.faqs.length ? (
+      {!service && page && (page.faqs.length || page.faqSections.length) ? (
         <section className="bg-neutral-100 px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
           <Container>
-            <Accordion items={page.faqs} />
+            <Reveal className="mb-8 max-w-3xl">
+              <Heading>{data.ui.faqHeading}</Heading>
+              <MotionRule />
+              {page.faqVerifiedLabel && (
+                <Badge className="mt-5">{page.faqVerifiedLabel}</Badge>
+              )}
+            </Reveal>
+            {page.faqSections.map((section) => (
+              <div
+                className="rounded-card border-line bg-paper mb-6 border p-5 shadow-sm sm:p-8"
+                key={section.heading}
+              >
+                <Heading level="h3" className="mb-5">
+                  {section.heading}
+                </Heading>
+                <Accordion items={section.faqs} />
+              </div>
+            ))}
+            {page.faqs.length > 0 && <Accordion items={page.faqs} />}
           </Container>
         </section>
       ) : null}

@@ -169,6 +169,17 @@ export const contentSchema = z.object({
       faqs: z
         .array(z.object({ question: z.string(), answer: z.string() }))
         .default([]),
+      faqSections: z
+        .array(
+          z.object({
+            heading: z.string().min(1),
+            faqs: z
+              .array(z.object({ question: z.string(), answer: z.string() }))
+              .min(1),
+          }),
+        )
+        .default([]),
+      faqVerifiedLabel: z.string().optional(),
     }),
   ),
   services: z

@@ -1,9 +1,14 @@
 import { createServer } from "node:http";
+import { randomBytes, timingSafeEqual } from "node:crypto";
 
 const port = Number(process.env.CONTACT_PORT ?? 4000);
 const maxBodyBytes = 12_000;
 const rateWindowMs = 10 * 60 * 1000;
 const maxRequestsPerWindow = 3;
+const receiveTemplateId = Number(process.env.BREVO_RECEIVE_TEMPLATE_ID ?? 1);
+const autoReplyTemplateId = Number(process.env.BREVO_AUTO_REPLY_TEMPLATE_ID ?? 2);
+const requireHttps = process.env.CONTACT_REQUIRE_HTTPS === "true";
+const csrfCookieName = requireHttps ? "__Host-contact-csrf" : "contact-csrf";
 const rateLimits = new Map();
 const allowedOrigins = new Set(
   (process.env.CONTACT_ALLOWED_ORIGINS ?? "")
@@ -40,6 +45,31 @@ function isEmail(value) {
 
 function clean(value, maxLength) {
   return typeof value === "string" ? value.trim().slice(0, maxLength) : "";
+}
+
+function getCookie(request, name) {
+  const cookies = request.headers.cookie ?? "";
+  for (const part of cookies.split(";")) {
+    const separator = part.indexOf("=");
+    if (separator < 0) continue;
+    if (part.slice(0, separator).trim() === name) {
+      return part.slice(separator + 1).trim();
+    }
+  }
+  return "";
+}
+
+function validCsrfToken(request) {
+  const cookieToken = getCookie(request, csrfCookieName);
+  const headerToken = request.headers["x-csrf-token"];
+  if (
+    !/^[a-f0-9]{64}$/.test(cookieToken) ||
+    typeof headerToken !== "string" ||
+    !/^[a-f0-9]{64}$/.test(headerToken)
+  ) {
+    return false;
+  }
+  return timingSafeEqual(Buffer.from(cookieToken), Buffer.from(headerToken));
 }
 
 function allowedOrigin(origin, request) {
@@ -93,12 +123,31 @@ function takeRateLimit(ip) {
 const server = createServer(async (request, response) => {
   const requestUrl = new URL(request.url ?? "/", "http://localhost");
   const origin = request.headers.origin;
-  const originAllowed = allowedOrigin(origin, request);
+  const isCsrfRequest = requestUrl.pathname === "/api/contact/csrf";
+  const isContactRequest =
+    requestUrl.pathname === "/api/contact" || isCsrfRequest;
+  const originAllowed =
+    allowedOrigin(origin, request) || (isCsrfRequest && !origin);
 
-  if (request.method === "OPTIONS" && requestUrl.pathname === "/api/contact") {
+  if (
+    requireHttps &&
+    isContactRequest &&
+    request.headers["x-forwarded-proto"] !== "https"
+  ) {
+    return send(response, 426, { error: "HTTPS required" });
+  }
+
+  if (originAllowed && origin) {
+    response.setHeader("Access-Control-Allow-Origin", origin);
+    response.setHeader("Access-Control-Allow-Credentials", "true");
+    response.setHeader("Vary", "Origin");
+  }
+
+  if (request.method === "OPTIONS" && isContactRequest) {
     if (!originAllowed) return send(response, 403, { error: "Forbidden" });
     response.writeHead(204, {
-      "Access-Control-Allow-Headers": "Content-Type",
+      "Access-Control-Allow-Credentials": "true",
+      "Access-Control-Allow-Headers": "Content-Type, X-CSRF-Token",
       "Access-Control-Allow-Methods": "POST, OPTIONS",
       "Access-Control-Allow-Origin": origin,
       "Access-Control-Max-Age": "600",
@@ -107,15 +156,28 @@ const server = createServer(async (request, response) => {
     return response.end();
   }
 
+  if (request.method === "GET" && isCsrfRequest) {
+    if (!originAllowed) return send(response, 403, { error: "Forbidden" });
+    const csrfToken = randomBytes(32).toString("hex");
+    const secure = requireHttps ? "; Secure" : "";
+    response.setHeader(
+      "Set-Cookie",
+      `${csrfCookieName}=${csrfToken}; Path=/; HttpOnly; SameSite=Strict; Max-Age=1800${secure}`,
+    );
+    return send(response, 200, { csrfToken });
+  }
+
   if (request.method === "GET" && requestUrl.pathname === "/health") {
     return send(response, 200, { ok: true });
   }
-  if (request.method !== "POST" || requestUrl.pathname !== "/api/contact") {
+  if (request.method !== "POST" || !isContactRequest) {
     return send(response, 404, { error: "Not found" });
   }
+  if (isCsrfRequest) return send(response, 405, { error: "Method not allowed" });
   if (!originAllowed) return send(response, 403, { error: "Forbidden" });
-  response.setHeader("Access-Control-Allow-Origin", origin);
-  response.setHeader("Vary", "Origin");
+  if (!validCsrfToken(request)) {
+    return send(response, 403, { error: "Invalid CSRF token" });
+  }
 
   let values;
   try {
@@ -180,22 +242,19 @@ const server = createServer(async (request, response) => {
   }
 
   const senderName = process.env.BREVO_SENDER_NAME ?? "Kanzlei Keles";
-  const textContent = [
-    "Neue Kontaktanfrage ueber das Kanzlei-Keles-Kontaktformular",
-    "",
-    `Name: ${firstName} ${lastName}`,
-    `E-Mail: ${email}`,
-    `Telefon: ${phone || "-"}`,
-    `Rechtsgebiet: ${area}`,
-    `Sprache: ${language}`,
-    `Datenschutzhinweis bestaetigt: ${values.privacy}`,
-    "",
-    `Betreff: ${subject}`,
-    "",
+  const templateParams = {
+    firstName,
+    lastName,
+    fullName: `${firstName} ${lastName}`,
+    email,
+    phone,
+    area,
+    language,
+    subject,
     message,
-  ].join("\n");
+  };
 
-  try {
+  async function sendTemplate({ templateId, to, replyTo }) {
     const brevoResponse = await fetch("https://api.brevo.com/v3/smtp/email", {
       method: "POST",
       headers: {
@@ -205,15 +264,54 @@ const server = createServer(async (request, response) => {
       },
       body: JSON.stringify({
         sender: { email: senderEmail, name: senderName },
-        to: [{ email: "kanzleikeles@gmail.com", name: "Kanzlei Keles" }],
-        replyTo: { email, name: `${firstName} ${lastName}` },
-        subject: `Kontaktanfrage: ${subject}`,
-        textContent,
+        to: [to],
+        ...(replyTo ? { replyTo } : {}),
+        templateId,
+        params: templateParams,
       }),
       signal: AbortSignal.timeout(10_000),
     });
-    if (!brevoResponse.ok) {
-      console.error("Brevo rejected a contact message.", brevoResponse.status);
+    return { accepted: brevoResponse.ok, status: brevoResponse.status };
+  }
+
+  try {
+    const deliveries = [
+      {
+        name: "receive",
+        request: {
+          templateId: receiveTemplateId,
+          to: { email: "kanzleikeles@gmail.com", name: "Kanzlei Keles" },
+          replyTo: { email, name: `${firstName} ${lastName}` },
+        },
+      },
+      {
+        name: "auto-reply",
+        request: {
+          templateId: autoReplyTemplateId,
+          to: { email, name: `${firstName} ${lastName}` },
+          replyTo: { email: senderEmail, name: senderName },
+        },
+      },
+    ];
+    const results = await Promise.allSettled(
+      deliveries.map(({ request }) => sendTemplate(request)),
+    );
+    if (
+      results.some(
+        (result) => result.status === "rejected" || !result.value.accepted,
+      )
+    ) {
+      console.error(
+        "Brevo template delivery failed.",
+        results.map((result, index) =>
+          result.status === "fulfilled"
+            ? {
+                template: deliveries[index].name,
+                status: result.value.status,
+              }
+            : { template: deliveries[index].name, error: result.reason?.name },
+        ),
+      );
       return send(response, 502, { error: "Contact delivery failed" });
     }
     return send(response, 200, { ok: true });

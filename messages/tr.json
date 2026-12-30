@@ -316,7 +316,7 @@
       "title": "Gizlilik bildirimi | Kanzlei Keles",
       "description": "Kanzlei Keles tarafından kişisel verilerin işlenmesi hakkında bilgi.",
       "heading": "Gizlilik bildirimi",
-      "intro": "TASLAK — yayımlanmadan önce avukat tarafından doğrulanmalıdır. Barındırma sağlayıcısı: [Hosting-Anbieter: noch zu ergänzen]. Sunucu kayıtlarının saklama süresi: [Speicherdauer: noch zu ergänzen]. Google Tag Manager (GTM-KTLXF8LJ) yapılandırılmıştır ve yalnızca analiz onayından sonra yüklenir. Çalıştırdığı etiket ve hizmetler kapsayıcı yapılandırmasına göre doğrulanmalıdır. İletişim formu e-posta alternatifini sunar.",
+      "intro": "TASLAK — yayımlanmadan önce avukat tarafından doğrulanmalıdır. Barındırma sağlayıcısı: [Hosting-Anbieter: noch zu ergänzen]. Sunucu kayıtlarının saklama süresi: [Speicherdauer: noch zu ergänzen]. Google Tag Manager (GTM-WLZPJWVD) yapılandırılmıştır ve yalnızca analiz onayından sonra yüklenir. Çalıştırdığı etiket ve hizmetler kapsayıcı yapılandırmasına göre doğrulanmalıdır. İletişim formu e-posta alternatifini sunar.",
       "items": [
         {
           "title": "Veri sorumlusu",
@@ -336,7 +336,7 @@
         },
         {
           "title": "Onay ve Google Analytics 4",
-          "text": "Google Tag Manager (GTM-KTLXF8LJ) yalnızca önceden analiz onayı verildikten sonra yüklenir. Etkinleştirdiği etiketler, çerezler, veri akışları ve alıcılar kapsayıcı yapılandırmasına bağlıdır ve yayımdan önce incelenmelidir. Gizlilik taslağındaki hukuki dayanaklar avukatça doğrulanmalıdır. Aktarım dayanağı, güvenceler ve saklama süresi: [yapılandırmaya göre avukat tarafından doğrulanacak]."
+          "text": "Google Tag Manager (GTM-WLZPJWVD) yalnızca önceden analiz onayı verildikten sonra yüklenir. Etkinleştirdiği etiketler, çerezler, veri akışları ve alıcılar kapsayıcı yapılandırmasına bağlıdır ve yayımdan önce incelenmelidir. Gizlilik taslağındaki hukuki dayanaklar avukatça doğrulanmalıdır. Aktarım dayanağı, güvenceler ve saklama süresi: [yapılandırmaya göre avukat tarafından doğrulanacak]."
         },
         {
           "title": "Onay yönetimi",
@@ -344,7 +344,7 @@
         },
         {
           "title": "Alıcılar ve üçüncü ülke aktarımları",
-          "text": "Olası alıcılar barındırma ve BT sağlayıcıları, e-posta ve iletişim hizmetleri, teknik site hizmetleri, analiz sağlayıcıları (yalnızca onaydan sonra) ve yasal zorunluluk hâlinde kamu makamlarıdır. Veri işleyenlerle GDPR md. 28 uyarınca sözleşme yapılmalıdır. AEA dışına aktarımlar GDPR Bölüm V uyarınca yapılmalıdır. Fiilen kullanılan her hizmetin dayanağı belirtilmelidir: [aktarım dayanağı ve güvenceler incelenecek]. Google Tag Manager (GTM-KTLXF8LJ) yapılandırılmıştır; içindeki etiket ve hizmetler ayrıca incelenmelidir."
+          "text": "Olası alıcılar barındırma ve BT sağlayıcıları, e-posta ve iletişim hizmetleri, teknik site hizmetleri, analiz sağlayıcıları (yalnızca onaydan sonra) ve yasal zorunluluk hâlinde kamu makamlarıdır. Veri işleyenlerle GDPR md. 28 uyarınca sözleşme yapılmalıdır. AEA dışına aktarımlar GDPR Bölüm V uyarınca yapılmalıdır. Fiilen kullanılan her hizmetin dayanağı belirtilmelidir: [aktarım dayanağı ve güvenceler incelenecek]. Google Tag Manager (GTM-WLZPJWVD) yapılandırılmıştır; içindeki etiket ve hizmetler ayrıca incelenmelidir."
         },
         {
           "title": "Avukatlık sırrı",
